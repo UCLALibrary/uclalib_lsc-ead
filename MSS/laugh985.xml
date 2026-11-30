@@ -1,168 +1,49 @@
-<?xml version='1.0' encoding='utf-8'?>
-<ead>
- 
- 
- 
- 
- 
- <eadheader repositoryencoding="iso15511" countryencoding="iso3166-1" dateencoding="iso8601" scriptencoding="iso15924" audience="internal" langencoding="iso639-2b" findaidstatus="edited-full-draft"><eadid xmlns:cdlpath="http://www.cdlib.org/path/" countrycode="us" identifier="ark:/13030/tf5k4006zb" mainagencycode="CLU-SC" publicid="PUBLIC &quot;-//University of California, Los&#10;Angeles::Library::Dept. of Special Collections//TEXT&#10;(US::CLU-SC::985::Helen Matthewson Laughlin Papers)//EN&quot; &quot;laugh985.sgm&quot;" cdlpath:parent="ark:/13030/tf129008pn" cdlpath:grandparent="ark:/13030/tf8z09p95s">laugh985.xml</eadid><filedesc>
- <titlestmt>
- <titleproper>Finding Aid for the Helen Matthewson Laughlin Papers, 1920-1950</titleproper><titleproper type="filing">Laughlin (Helen M.) Papers</titleproper>
- <author>Processed by Manuscripts Division staff; machine-readable finding aid created by Caroline Cubé.</author>
- </titlestmt>
- <publicationstmt>
- <publisher>UCLA Library, Department of Special Collections</publisher>
- <address>
- <addressline>Manuscripts Division</addressline>
- <addressline>Room A1713, Charles E. Young Research Library</addressline>
- <addressline>Box 951575</addressline>
- <addressline>Los Angeles, CA 90095-1575</addressline>
- <addressline>Email: spec-coll@library.ucla.edu</addressline>
- <addressline>URL: http://www.library.ucla.edu/libraries/special/scweb/</addressline>
- </address>
- <date calendar="gregorian" era="ce">© 1999</date>
- <p>The Regents of the University of California. All rights reserved.</p>
- </publicationstmt>
- </filedesc><profiledesc>
- <creation>Machine-readable finding aid derived from card-file by rekeying, <date calendar="gregorian" era="ce">September 1999</date>. Front matter gathered from MARC record. Supplementary revision supplied by Caroline Cubé.</creation>
- <langusage>Description is in <language>English.</language></langusage>
- </profiledesc><revisiondesc>
- <change>
- <date calendar="gregorian" era="ce" normal="20040323">March 23, 2004</date>
- <item>PUBLIC "-//University of California, Los
-Angeles::Library::Dept. of Special Collections//TEXT
-(US::CLU-SC::985::Helen Matthewson Laughlin Papers)//EN" "laugh985.sgm" converted from EAD 1.0 to 2002 by v1to02.cdl.xsl (2004-09-16).</item>
- </change>
- </revisiondesc></eadheader>
- <frontmatter>
- <titlepage>
- <titleproper>Finding Aid for the Helen Matthewson Laughlin Papers, 1920-1950</titleproper>
- <num>Collection number: 985</num>
- <publisher>UCLA Library, Department of Special Collections
-<lb/>Manuscripts Division
-<lb/><extptr linktype="simple" show="embed" actuate="onload"/><lb/>Los Angeles, CA</publisher>
- <list type="simple">
- <head>Contact Information</head>
- <item>Manuscripts Division</item>
- <item>UCLA Library, Department of Special Collections</item>
- <item>Room A1713, Charles E. Young Research Library</item>
- <item>Box 951575</item>
- <item>Los Angeles, CA 90095-1575</item>
- <item>Telephone: 310/825-4988 (10:00 a.m. - 4:45 p.m., Pacific 
-Time)</item>
- <item>Email: spec-coll@library.ucla.edu</item>
- <item>URL: http://www.library.ucla.edu/libraries/special/scweb/</item>
- </list>
- <list type="deflist">
- <defitem>
- <label>Processed by:</label>
- <item>Manuscripts Division staff, December 1967</item>
- </defitem>
- <defitem>
- <label>Encoded by:</label>
- <item>Caroline Cubé</item>
- </defitem>
- <defitem>
- <label>Online finding aid edited by:</label>
- <item>Josh FIala, August 2002</item>
- </defitem>
- </list>
- <p>© 1999 The Regents of the University of California. All rights reserved.</p>
- </titlepage>
- </frontmatter>
- <archdesc level="collection" id="archdesc-1.3">
- <did id="did-1.8.1">
- <head>Descriptive Summary</head>
- <unittitle label="Title">Helen Matthewson Laughlin Papers, </unittitle>
-<unitdate calendar="gregorian" era="ce" type="inclusive">1920-1950</unitdate>
- <unitid label="Collection number" countrycode="US" repositorycode="CLUSC">985</unitid>
- <origination label="Creator">
- <persname source="aacr2" role="subject">Laughlin, Helen Matthewson</persname>
- </origination>
- <physdesc label="Extent">
- <extent>2 oversize boxes</extent>
- </physdesc>
- <repository label="Repository">
- <corpname>University of California, Los Angeles. Library. <subarea>Department of Special Collections.</subarea></corpname>
- <address>
- <addressline>Los Angeles, California 90095-1575</addressline>
- </address>
- </repository>
- <abstract label="Abstract">Helen Mattheson Laughlin (1883-1960) was the Dean of Women at UCLA. She supervised the working conditions and standards of pay for the many women working part time at the university and was active in providing a housing service and vocational counseling for them as well. The collection consists of scrapbooks compiled by Laughlin relating to her career as UCLA Dean of Women.</abstract>
- <physloc label="Physical location">Stored off-site at SRLF. Advance notice is required for access to the collection. Please contact the UCLA Library, Department of Special Collections Reference Desk for paging information.</physloc>
- <langmaterial label="Language">
- <language langcode="eng">English.</language>
- </langmaterial>
- </did>
- <descgrp type="admininfo" id="descgrp-1.8.2">
- <head>Administrative Information</head>
- <userestrict>
- <head>Restrictions on Use and Reproduction</head>
- <p>Property rights to the physical object belong to the UCLA Library, Department of Special Collections. Literary rights, including copyright, are retained by the creators and their heirs. It is the responsibility of the researcher to determine who holds the copyright and pursue the
-copyright owner or his or her heir for permission to publish where The UC Regents do not hold the copyright.</p>
- </userestrict>
- <accessrestrict>
- <head>Restrictions on Access</head>
- <p>COLLECTION STORED OFF-SITE AT SRLF: Advance notice required for access.</p>
- </accessrestrict>
- <altformavail>
- <head>Additional Physical Form Available</head>
- <p>A copy of the original version of this online finding aid is available at the UCLA Department of Special Collections for in-house consultation and may be obtained for a fee. Please contact:</p>
- <p>
- <list type="simple">
- <item>Public Services Division</item>
- <item>UCLA Library, Department of Special Collections</item>
- <item>Room A1713, Charles E. Young Research Library</item>
- <item>Box 951575</item>
- <item>Los Angeles, CA 90095-1575</item>
- <item>Telephone: 310/825-4988 (10:00 a.m. - 4:45 p.m., Pacific 
-Time)</item>
- <item>Email: spec-coll@library.ucla.edu</item>
- </list>
- </p>
- </altformavail>
- <prefercite>
- <head>Preferred Citation</head>
- <p>[Identification of item], Helen Matthewson Laughlin Papers (Collection 985). Department of Special Collections, Charles E. Young Research Library, University of California, Los Angeles.</p>
- </prefercite>
-<odd>
-<head>UCLA Catalog Record ID</head>
-<p> UCLA Catalog Record ID: <extref actuate="onrequest" show="new" href="http://catalog.library.ucla.edu/vwebv/holdingsInfo?bibId=1973071">1973071</extref></p>
-</odd>
- </descgrp>
- <bioghist id="bioghist-1.8.3">
- <head>Biography</head>
- <p>Laughlin was born on February 2, 1883 in Dunedin, South Island, New Zealand; came to California; in 1910 became an instructor in physical education at the Los Angeles State Normal School; in 1914 she served as head of practice teaching and Dean of Women, and continued in the latter position when the school became the Southern Branch of the University of California and then UCLA; as Dean, she was active in providing a housing service and vocational counseling, and supervising the working conditions and standards of pay for the many women who were working part time; founded the Helen Matthewson Club, the oldest cooperative college women's club in the country; helped in the establishment and growth of sororities; was active in the community as director of the Red Cross, an active member of the Girl Scouts of America, and as a member of the Republican Women's Club of California; served as a delegate to several Republican conventions; she died on August 26, 1960 in Los Angeles.</p>
- </bioghist>
- <scopecontent id="scopecontent-1.8.4">
- <head>Scope and Content</head>
- <p>Collection consists of scrapbooks compiled by Laughlin relating to her career as UCLA Dean of Women. </p>
- </scopecontent>
- <controlaccess id="controlaccess-1.8.5">
- <head>Indexing Terms</head>
- <p>The following terms have been used to index the description of this collection in the library's online public access catalog.</p>
- <persname source="aacr2" encodinganalog="600" role="subject">Laughlin, Helen Matthewson--Archives.</persname>
- <corpname source="lcnaf" encodinganalog="610" role="subject">University of California, Los Angeles--Faculty--Archives.</corpname>
- <occupation source="lcsh" encodinganalog="650">Deans of women--California--Los Angeles--Archives.</occupation>
- <genreform source="aat" encodinganalog="655">Scrapbooks. </genreform>
- </controlaccess>
- <dsc type="in-depth" id="dsc-1.8.6" score="2" C-ORDER="1" MAX-C-ORDER="3">
- <head>Container List</head>
- <note>
- <p>
- <emph render="italic">Description derived from in-house card file.</emph>
- </p>
- </note>
- <c01 id="c01-1.8.6.3" score="2" C-ORDER="3">
- <did>
- <origination> Laughlin, Helen Matthewson</origination>
- <unittitle>Scrapbooks, <unitdate calendar="gregorian" era="ce">ca. 1920-1950</unitdate></unittitle>
- <physdesc> (2 oversize boxes)</physdesc>
- </did>
- <scopecontent>
- <p>Compiled by Helen Matthewson Laughlin concerning her career as Dean of Women, University of California, Los Angeles.</p>
- </scopecontent>
- </c01>
- </dsc>
- </archdesc>
+<?xml version="1.0" encoding="utf-8"?>
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:isbn:1-931666-22-9 https://www.loc.gov/ead/ead.xsd"><eadheader countryencoding="iso3166-1" dateencoding="iso8601" findaidstatus="edited-partial-draft" langencoding="iso639-2b" repositoryencoding="iso15511"><eadid countrycode="US" mainagencycode="US-CLU-SC" url="https://oac.cdlib.org/findaid/ark:/13030/tf5k4006zb/">laugh985.xml</eadid><filedesc><titlestmt><titleproper type="filing">Laughlin (Helen M.) papers</titleproper><titleproper>Finding Aid for the Helen Matthewson Laughlin Papers <num>LSC.0985</num></titleproper><author>Finding aid prepared by Manuscripts Division staff, December 1967; front matter and EAD XML code edited by Caroline Cubé, 2026.</author></titlestmt><publicationstmt><publisher>UCLA Library Special Collections</publisher><p><date>Online finding aid last updated 2026 November 30.</date></p><address><addressline>Room A1713, Charles E. Young Research Library</addressline><addressline>Box 951575</addressline><addressline>Los Angeles, CA 90095-1575</addressline><addressline>Business Number: 310-825-4988</addressline><addressline>Fax Number: 310-206-1864</addressline><addressline>AskLSC@library.ucla.edu</addressline><addressline>URL: <extptr xlink:href="https://www.library.ucla.edu/visit/locations/library-special-collections/" xlink:show="new" xlink:title="https://www.library.ucla.edu/visit/locations/library-special-collections/" xlink:type="simple"/></addressline></address><p>Finding aid description and metadata in this record are licensed under a Creative Commons Public Domain Designation (CC0 1.0 Universal). See <extref xlink:actuate="onRequest" xlink:show="new" xlink:href="https://n2t.net/ark:/21198/r2q81b7n">LSC's Metadata Rights Statement</extref> for more information.</p></publicationstmt></filedesc><profiledesc><creation>This finding aid was produced using ArchivesSpace on <date>2026-11-30 12:17:04 -0800</date>.</creation><langusage>Finding aid is in English.</langusage><descrules>Describing Archives: A Content Standard</descrules></profiledesc></eadheader><archdesc level="collection">
+  <did>
+    <repository>
+      <corpname>UCLA Library Special Collections</corpname>
+    </repository>
+    <unittitle>Helen Matthewson Laughlin papers</unittitle>
+    <origination label="Creator">
+      <persname rules="aacr" source="local">Laughlin, Helen Matthewson</persname>
+    </origination>
+    <unitid>LSC.0985</unitid>
+    <physdesc altrender="whole">
+      <extent altrender="materialtype spaceoccupied">2 oversize boxes</extent>
+    </physdesc>
+    <unitdate datechar="creation" normal="1920/1950" type="inclusive">1920-1950</unitdate>
+    <abstract id="aspace_5ebd298c16df9d174cb143a02371590b" label="Abstract">Helen Mattheson Laughlin (1883-1960) was the Dean of Women at UCLA. She supervised the working conditions and standards of pay for the many women working part time at the university and was active in providing a housing service and vocational counseling for them as well. The collection consists of scrapbooks compiled by Laughlin relating to her career as UCLA Dean of Women.</abstract>
+    <physloc id="aspace_b94d86fd18fb7334961602e37a6a46ea" label="Physical location">Stored off-site. All requests to access special collections material must be made in advance using the request button located on this page.</physloc>
+    <langmaterial id="aspace_c22184122894dc312509c99e98e90b6e">Materials are in English.</langmaterial>
+  </did>
+  <accessrestrict id="aspace_6f56be3e6199de682f493f65c18227df">
+    <head>Restrictions on Access</head>
+<p>Open for research. All requests to access special collections materials must be made in advance using the request button located on this page.</p>  </accessrestrict>
+  <userestrict id="aspace_ef12e49f1d1c8c4e91f1054f060d1c72">
+    <head>Restrictions on Use and Reproduction</head>
+<p>Property rights to the physical objects belong to UCLA Library Special Collections. All other rights, including copyright, are retained by the creators and their heirs. It is the responsibility of the researcher to determine who holds the copyright and pursue the copyright owner or his or her heir for permission to publish where The UC Regents do not hold the copyright.</p>  </userestrict>
+  <prefercite id="aspace_6a2f49b4946c6cc1fdf2d3b845042048">
+    <head>Preferred Citation</head>
+<p>[Identification of item], Helen Matthewson Laughlin Papers (Collection 985). UCLA Library Special Collections, Charles E. Young Research Library, University of California, Los Angeles.</p>  </prefercite>
+  <processinfo id="aspace_002f36025b8f4ab4052973265a763e8b">
+    <head>Processing Information</head>
+<p>Processed by Manuscripts Division staff, December 1967.</p><p>Collections are processed to a variety of levels depending on the work necessary to make them usable, their perceived user interest and research value, availability of staff and resources, and competing priorities. Library Special Collections provides a standard level of preservation and access for all collections and, when time and resources permit, conducts more intensive processing. These materials have been arranged and described according to national and local standards and best practices.</p><p>We are committed to providing ethical, inclusive, and anti-racist description of the materials we steward, and to remediating existing description of our materials that contains language that may be offensive or cause harm. We invite you to submit feedback about how our collections are described, and how they could be described more accurately, by filling out the form located on our website: <extref xlink:actuate="onRequest" xlink:show="new" xlink:href="https://n2t.net/ark:/21198/r2zs2tnj">Report Problematic Content and Description in UCLA's Library Collections and Archives.</extref></p>  </processinfo>
+  <odd id="aspace_0f030d25696a79fbb11d89de02ede260">
+    <head>UCLA Catalog Record ID</head>
+<p>UCLA Catalog Record ID: <extref xlink:actuate="onRequest" xlink:show="new" xlink:href="https://search.library.ucla.edu/permalink/01UCS_LAL/17p22dp/alma9919730713606533">9919730713606533</extref></p>  </odd>
+  <bioghist id="aspace_29426287aadee18b85f4bd15f2afcfec">
+    <head>Biography</head>
+<p>Laughlin was born on February 2, 1883 in Dunedin, South Island, New Zealand; came to California; in 1910 became an instructor in physical education at the Los Angeles State Normal School; in 1914 she served as head of practice teaching and Dean of Women, and continued in the latter position when the school became the Southern Branch of the University of California and then UCLA; as Dean, she was active in providing a housing service and vocational counseling, and supervising the working conditions and standards of pay for the many women who were working part time; founded the Helen Matthewson Club, the oldest cooperative college women's club in the country; helped in the establishment and growth of sororities; was active in the community as director of the Red Cross, an active member of the Girl Scouts of America, and as a member of the Republican Women's Club of California; served as a delegate to several Republican conventions; she died on August 26, 1960 in Los Angeles.</p>  </bioghist>
+  <scopecontent id="aspace_2f3337a7238e1232ef462752c9abfb45">
+    <head>Scope and Content</head>
+<p>Collection consists of scrapbooks compiled by Laughlin relating to her career as UCLA Dean of Women.</p>  </scopecontent>
+  <controlaccess>
+    <genreform source="aat">Scrapbooks.</genreform>
+    <occupation source="lcsh">Deans of women -- California -- Los Angeles -- Archives.</occupation>
+    <persname source="local">Laughlin, Helen Matthewson--Archives.</persname>
+    <corpname rules="rda" source="naf">University of California, Los Angeles--Faculty -- Archives</corpname>
+  </controlaccess>
+  <dsc><c01 id="aspace_ref11_nsz" level="file"><did><unittitle>Scrapbooks</unittitle><unitdate datechar="creation" normal="1920/1950" type="inclusive">ca. 1920-1950</unitdate><physdesc id="aspace_4f8568e563d5a2cd707e3387a6dead70" label="General Physical Description note">(2 oversize boxes)</physdesc><container altrender="flat box (13.5d 3h 15.5w)" id="aspace_a870c217e2e2843aac8c4649c51b4472" label="Mixed Materials" type="box">1</container><container altrender="flat box (13.5d 3h 15.5w)" id="aspace_1a1aab4ca3237d6b97185394166fcc74" label="Mixed Materials" type="box">2</container></did><processinfo id="aspace_391cdc32412bd4b7b780da33488012fc"><head>Processing Information</head><p><emph render="italic">Description derived from in-house card file.</emph></p></processinfo><scopecontent id="aspace_c68c0e7eb4da56777d06d15e9758cdb0"><head>Scope and Content</head><p>Compiled by Helen Matthewson Laughlin concerning her career as Dean of Women, University of California, Los Angeles.</p></scopecontent></c01></dsc>
+</archdesc>
 </ead>
