@@ -1,0 +1,251 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ead>
+ 
+ 
+ 
+ 
+ 
+ <eadheader repositoryencoding="iso15511" countryencoding="iso3166-1" dateencoding="iso8601" scriptencoding="iso15924" audience="internal" langencoding="iso639-2b" findaidstatus="edited-full-draft"><eadid xmlns:cdlpath="http://www.cdlib.org/path/" countrycode="us" identifier="ark:/13030/kt6489p10t" mainagencycode="CLU-SC" publicid="PUBLIC &quot;-//University of California, Los&#10;Angeles::Library::Dept. of Special Collections//TEXT&#10;(US::CLU-SC::1219::Collection of Material on Roof Climbing Around Cambridge University)//EN&quot; &quot;roof1219.sgm&quot;" cdlpath:parent="ark:/13030/tf129008pn" cdlpath:grandparent="ark:/13030/tf8z09p95s">roof1219.xml</eadid><filedesc>
+ <titlestmt>
+ <titleproper>Finding Aid for the Collection of Material on Roof Climbing Around Cambridge University, ca. 1900-1986</titleproper><titleproper type="filing">Roof Climbing Around Cambridge University - Collection of Material</titleproper>
+ <author>Processed by Simon Elliott; machine-readable finding aid created by Caroline Cubé</author>
+ </titlestmt>
+ <publicationstmt>
+ <publisher>UCLA Library, Department of Special Collections</publisher>
+ <address>
+ <addressline>Manuscripts Division</addressline>
+ <addressline>Room A1713, Charles E. Young Research Library</addressline>
+ <addressline>Box 951575</addressline>
+ <addressline>Los Angeles, CA 90095-1575</addressline>
+ <addressline>Email: spec-coll@library.ucla.edu</addressline>
+ <addressline>URL: http://www.library.ucla.edu/libraries/special/scweb/</addressline>
+ </address>
+ <date calendar="gregorian" era="ce">© 2002</date>
+ <p>The Regents of the University of California. All rights reserved.</p>
+ </publicationstmt>
+ </filedesc><profiledesc>
+ <creation>Machine-readable finding aid derived from database containing container list structure and data, encoding added via MS Access or other database program, <date calendar="gregorian" era="ce">2003</date>. Frontmatter gathered from MARC record. Supplementary encoding and revision supplied by Caroline Cubé.</creation>
+ <langusage>Description is in <language>English.</language></langusage>
+ </profiledesc><revisiondesc>
+ <change>
+ <date calendar="gregorian" era="ce" normal="20040323">March 23, 2004</date>
+ <item>PUBLIC "-//University of California, Los
+Angeles::Library::Dept. of Special Collections//TEXT
+(US::CLU-SC::1219::Collection of Material on Roof Climbing Around Cambridge University)//EN" "roof1219.sgm" converted from EAD 1.0 to 2002 by v1to02.cdl.xsl (2004-09-16).</item>
+ </change>
+ </revisiondesc></eadheader>
+ <frontmatter>
+ <titlepage>
+ <titleproper>Finding Aid for the Collection of Material on Roof Climbing Around Cambridge University, ca. 1900-1986</titleproper>
+ <num>Collection number: 1219</num>
+ <publisher>UCLA Library, Department of Special Collections
+<lb/>Manuscripts Division
+<lb/><extptr linktype="simple" show="embed" actuate="onload"/><lb/>Los Angeles, CA</publisher>
+ <list type="simple">
+ <head>Contact Information</head>
+ <item>Manuscripts Division</item>
+ <item>UCLA Library, Department of Special Collections</item>
+ <item>Room A1713, Charles E. Young Research Library</item>
+ <item>Box 951575</item>
+ <item>Los Angeles, CA 90095-1575</item>
+ <item>Telephone: 310/825-4988 (10:00 a.m. - 4:45 p.m., Pacific 
+Time)</item>
+ <item>Email: spec-coll@library.ucla.edu</item>
+ <item>URL: http://www.library.ucla.edu/libraries/special/scweb/</item>
+ </list>
+ <list type="deflist">
+ <defitem>
+ <label>Processed by:</label>
+ <item>Simon Elliott, April 2003</item>
+ </defitem>
+ <defitem>
+ <label>Encoded by:</label>
+ <item>Caroline Cubé</item>
+ </defitem>
+ <defitem>
+ <label>Online finding aid edited by:</label>
+ <item>Josh Fiala, May 2003</item>
+ </defitem>
+ </list>
+ <p>© 2002 The Regents of the University of California. All rights reserved.</p>
+ </titlepage>
+ </frontmatter>
+ <archdesc level="collection" id="archdesc-1.3">
+ <did id="did-1.8.1">
+ <head>Descriptive Summary</head>
+ <unittitle label="Title">Collection of Material on Roof Climbing Around Cambridge University, </unittitle>
+<unitdate calendar="gregorian" era="ce" type="inclusive">ca. 1900-1986</unitdate>
+ <unitid label="Collection number" countrycode="US" repositorycode="CLUSC">1219</unitid>
+ <physdesc label="Extent">
+ <extent>1 oversize box</extent>
+ </physdesc>
+ <repository label="Repository">
+ <corpname>University of California, Los Angeles. Library. <subarea>Department of Special Collections.</subarea></corpname>
+ <address>
+ <addressline>Los Angeles, California 90095-1575</addressline>
+ </address>
+ </repository>
+ <abstract label="Abstract">Robert Yost is a professor emeritus in the Philosophy Department at the University of California Los Angeles. He describes his collection as being due to a bizarre interest and that he has been fascinated unaccountably in the subject for many years. The collection contains probably the five most important texts on roof climbing and a small amount of correspondence related to this topic.</abstract>
+ <physloc label="Physical location">Stored off-site at SRLF. Advance notice is required for access to the collection. Please contact the UCLA Library, Department of Special Collections Reference Desk for paging information.</physloc>
+ <langmaterial label="Language">
+ <language langcode="eng">English.</language>
+ </langmaterial>
+ </did>
+ <descgrp type="admininfo" id="descgrp-1.8.2">
+ <head>Administrative Information</head>
+ <userestrict>
+ <head>Restrictions on Use and Reproduction</head>
+ <p>Property rights to the physical object belong to the UCLA Library, Department of Special Collections. Literary rights, including copyright, are retained by the creators and their heirs. It is the responsibility of the researcher to determine who holds the copyright and pursue the
+copyright owner or his or her heir for permission to publish where The UC Regents do not hold the copyright.</p>
+ </userestrict>
+ <accessrestrict>
+ <head>Restrictions on Access</head>
+ <p>COLLECTION STORED OFF-SITE AT SRLF: Advance notice required for access.</p>
+ </accessrestrict>
+ <altformavail>
+ <head>Additional Physical Form Available</head>
+ <p>A copy of the original version of this online finding aid is available at the UCLA Department of Special Collections for in-house consultation and may be obtained for a fee. Please contact:</p>
+ <p>
+ <list type="simple">
+ <item>Public Services Division</item>
+ <item>UCLA Library, Department of Special Collections</item>
+ <item>Room A1713, Charles E. Young Research Library</item>
+ <item>Box 951575</item>
+ <item>Los Angeles, CA 90095-1575</item>
+ <item>Telephone: 310/825-4988 (10:00 a.m. - 4:45 p.m., Pacific 
+Time)</item>
+ <item>Email: spec-coll@library.ucla.edu</item>
+ </list>
+ </p>
+ </altformavail>
+ <acqinfo>
+ <head>Provenance/Source of Acquisition</head>
+ <p>Gift of Robert Yost, 2002.</p>
+ </acqinfo>
+ <prefercite>
+ <head>Preferred Citation</head>
+ <p>[Identification of item], Collection of Material on Roof Climbing Around Cambridge University (Collection 1219). Department of Special Collections, Charles E. Young Research Library, University of California, Los Angeles.</p>
+ </prefercite>
+<odd>
+<head>UCLA Catalog Record ID</head>
+<p> UCLA Catalog Record ID: <extref actuate="onrequest" show="new" href="http://catalog.library.ucla.edu/vwebv/holdingsInfo?bibId=4787882">4787882</extref></p>
+</odd>
+ </descgrp>
+ <bioghist id="bioghist-1.8.3">
+ <head>Biography</head>
+ <p>Robert Yost is a professor emeritus in the Philosophy Department at the University of California Los Angeles, specializing in metaphysics, epistemology and the history of philosophy. He describes his collection as being due to a bizarre interest and that he has been fascinated unaccountably in the subject for many years.</p>
+ </bioghist>
+ <scopecontent id="scopecontent-1.8.4">
+ <head>Scope and Content</head>
+ <p>This small collection contains probably the five most important texts on the subject; it also contains a small amount of correspondence related to this topic.</p>
+ </scopecontent>
+ <controlaccess id="controlaccess-1.8.5">
+ <head>Indexing Terms</head>
+ <p>The following terms have been used to index the description of this collection in the library's online public access catalog.</p>
+ <subject source="lcsh" encodinganalog="650">Roofs--England--Cambridge--Climbing--Archival resources.</subject>
+ <persname encodinganalog="700">Yost, R.M.--collector.</persname>
+ </controlaccess>
+ <dsc type="in-depth" id="dsc-1.8.6" score="1" C-ORDER="1" MAX-C-ORDER="15">
+ <head>Container List</head>
+ <c01 level="file" id="c01-1.8.6.2" score="1" C-ORDER="2">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <container label="Folder" type="Folder">1</container>
+ <unittitle>Wall and roof climbing by author of <title linktype="simple">The roof-climber's guide to Trinity</title>. Eton College: Spottiswoode and Company Limited. <unitdate calendar="gregorian" era="ce">1903.</unitdate></unittitle>
+ <physdesc> (Photocopy).</physdesc>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.3" score="1" C-ORDER="3">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <container label="Folder" type="Folder">2</container>
+ <unittitle>Climbing in Cambridge in <title linktype="simple">Oxford and Cambridge mountaineering</title>. <unitdate calendar="gregorian" era="ce">1921.</unitdate> </unittitle>
+ <physdesc> pp.84-89 (Photocopy).</physdesc>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.4" score="1" C-ORDER="4">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <container label="Folder" type="Folder">3</container>
+ <unittitle>A novel climb in Cambridge by Nocturne. <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> (Photocopy).</physdesc>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.5" score="1" C-ORDER="5">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <container label="Folder" type="Folder">4</container>
+ <unittitle>Alpine sports in Cambridge. 5 parts in successive issues of <title linktype="simple">The Cambridge review</title>. <unitdate calendar="gregorian" era="ce">April 25-May 24, 1924.</unitdate></unittitle>
+ <physdesc> 2 copies (Photocopy).</physdesc>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.6" score="1" C-ORDER="6">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <container label="Folder" type="Folder">5</container>
+ <unittitle>Correspondence about roof climbing. <unitdate calendar="gregorian" era="ce">1928, 1957, 1976 &amp; 1982.</unitdate></unittitle>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.7" score="1" C-ORDER="7">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <container label="Folder" type="Folder">6</container>
+ <unittitle><title linktype="simple">Roof climber's guide to Trinity</title> [by Geoffrey Winthrop Young]. Cambridge: W.P. Spaulding. <unitdate calendar="gregorian" era="ce">1900(?).</unitdate></unittitle>
+ <physdesc> (Photocopy).</physdesc>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.8" score="1" C-ORDER="8">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <container label="Folder" type="Folder">7</container>
+ <unittitle><title linktype="simple">The roof climber's guide to St. John's</title>. Cambridge: Metcalfe and Company. <unitdate calendar="gregorian" era="ce">1921.</unitdate></unittitle>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.9" score="1" C-ORDER="9">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <container label="Folder" type="Folder">8</container>
+ <unittitle>Newspaper clipping on King's College Chapel climb and magazine clipping on climbing in Yosemite. <unitdate calendar="gregorian" era="ce">June 8, 1965 &amp; September 1986.</unitdate></unittitle>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.10" score="1" C-ORDER="10">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <container label="Folder" type="Folder">9</container>
+ <unittitle>Correspondence between Robert Yost and Jack Longland. <unitdate calendar="gregorian" era="ce">1986.</unitdate></unittitle>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.11" score="2" C-ORDER="11">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <container label="Folder" type="Folder">10</container>
+ <unittitle>Correspondence between Robert Yost and others. <unitdate calendar="gregorian" era="ce">1985-1986.</unitdate></unittitle>
+ </did>
+ <scopecontent>
+ <p><emph render="italic">re</emph> roof climbing in Cambridge.</p>
+ </scopecontent>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.12" score="1" C-ORDER="13">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <container label="Folder" type="Folder">11</container>
+ <unittitle>Obituaries for George Winthrop Young. <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.13" score="1" C-ORDER="14">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <container label="Folder" type="Folder">12</container>
+ <unittitle><title linktype="simple">The night climbers of Cambridge</title> by Whipplesnaith [Noel Howard Symington?]. London: Chatto and Windus. <unitdate calendar="gregorian" era="ce">1937.</unitdate></unittitle>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.14" score="1" C-ORDER="15">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <container label="Folder" type="Folder">13</container>
+ <unittitle>Cambridge nightclimbing by Hederatus. London: Chatto &amp; Windus. <unitdate calendar="gregorian" era="ce">1970.</unitdate></unittitle>
+ </did>
+ </c01>
+ </dsc>
+ </archdesc>
+</ead>
