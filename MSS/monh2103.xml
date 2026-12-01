@@ -1,0 +1,2355 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ead>
+ 
+ 
+ 
+ 
+ 
+ <eadheader repositoryencoding="iso15511" countryencoding="iso3166-1" dateencoding="iso8601" scriptencoding="iso15924" audience="internal" langencoding="iso639-2b" findaidstatus="edited-full-draft"><eadid xmlns:cdlpath="http://www.cdlib.org/path/" countrycode="us" identifier="ark:/13030/kt2v19n83n" mainagencycode="CLU-SC" publicid="PUBLIC &quot;-//University of California, Los&#10;Angeles::Library::Dept. of Special Collections//TEXT&#10;(US::CLU-SC::2103::Fred Monhoff Papers)//EN&quot; &quot;monh2103.sgm&quot;" cdlpath:parent="ark:/13030/tf129008pn" cdlpath:grandparent="ark:/13030/tf8z09p95s">monh2103.xml</eadid><filedesc>
+ <titlestmt>
+ <titleproper>Finding Aid for the Fred Monhoff Papers, 1922-1970</titleproper><titleproper type="filing">Monhoff (Fred) Papers</titleproper>
+ <author>Processed by Manuscripts Division staff; machine-readable finding aid created by Caroline Cubé</author>
+ </titlestmt>
+ <publicationstmt>
+ <publisher>UCLA Library, Department of Special Collections</publisher>
+ <address>
+ <addressline>Manuscripts Division</addressline>
+ <addressline>Room A1713, Charles E. Young Research Library</addressline>
+ <addressline>Box 951575</addressline>
+ <addressline>Los Angeles, CA 90095-1575</addressline>
+ <addressline>Email: spec-coll@library.ucla.edu</addressline>
+ <addressline>URL: http://www.library.ucla.edu/libraries/special/scweb/</addressline>
+ </address>
+ <date calendar="gregorian" era="ce">© 2002</date>
+ <p>The Regents of the University of California. All rights reserved.</p>
+ </publicationstmt>
+ </filedesc><profiledesc>
+ <creation>Text converted and initial EAD tagging provided by Apex Data Services, <date calendar="gregorian" era="ce">May 1999</date>. Frontmatter gathered from MARC record. Supplementary encoding and revision supplied by Caroline Cubé.</creation>
+ <langusage>Description is in <language>English.</language></langusage>
+ </profiledesc><revisiondesc>
+ <change>
+ <date calendar="gregorian" era="ce" normal="20040323">March 23, 2004</date>
+ <item>PUBLIC "-//University of California, Los
+Angeles::Library::Dept. of Special Collections//TEXT
+(US::CLU-SC::2103::Fred Monhoff Papers)//EN" "monh2103.sgm" converted from EAD 1.0 to 2002 by v1to02.cdl.xsl (2004-09-16).</item>
+ </change>
+ </revisiondesc></eadheader>
+ <frontmatter>
+ <titlepage>
+ <titleproper>Finding Aid for the Fred Monhoff Papers, 1922-1970</titleproper>
+ <num>Collection number: 2103</num>
+ <publisher>UCLA Library, Department of Special Collections
+<lb/>Manuscripts Division
+<lb/><extptr linktype="simple" show="embed" actuate="onload"/><lb/>Los Angeles, CA</publisher>
+ <list type="simple">
+ <head>Contact Information</head>
+ <item>Manuscripts Division</item>
+ <item>UCLA Library, Department of Special Collections</item>
+ <item>Room A1713, Charles E. Young Research Library</item>
+ <item>Box 951575</item>
+ <item>Los Angeles, CA 90095-1575</item>
+ <item>Telephone: 310/825-4988 (10:00 a.m. - 4:45 p.m., Pacific 
+Time)</item>
+ <item>Email: spec-coll@library.ucla.edu</item>
+ <item>URL: http://www.library.ucla.edu/libraries/special/scweb/</item>
+ </list>
+ <list type="deflist">
+ <defitem>
+ <label>Processed by:</label>
+ <item>Manuscripts Division staff, 1995</item>
+ </defitem>
+ <defitem>
+ <label>Encoded by:</label>
+ <item>Caroline Cubé</item>
+ </defitem>
+ <defitem>
+ <label>Text converted and initial container list EAD tagging by:</label>
+ <item>Apex Data Services</item>
+ </defitem>
+ <defitem>
+ <label>Online finding aid edited by:</label>
+ <item>Josh Fiala, April 2002</item>
+ </defitem>
+ </list>
+ <p>© 2002 The Regents of the University of California. All rights reserved.</p>
+ </titlepage>
+ </frontmatter>
+ <archdesc level="collection" id="archdesc-1.3">
+ <did id="did-1.8.1">
+ <head>Descriptive Summary</head>
+ <unittitle label="Title">Fred Monhoff Papers, </unittitle>
+<unitdate calendar="gregorian" era="ce" type="inclusive">1922-1970</unitdate>
+ <unitid label="Collection number" countrycode="US" repositorycode="CLU-SC">2103</unitid>
+ <origination label="Creator">
+ <persname source="lcnaf" role="subject">Monhoff, Fred</persname>
+ </origination>
+ <physdesc label="Extent"><extent>2 boxes (1 linear ft.) </extent>
+<extent>12 cartons </extent>
+<extent>60 oversize boxes </extent>
+<extent>40 oversize folders</extent></physdesc>
+ <repository label="Repository">
+ <corpname>University of California, Los Angeles. Library. <subarea>Department of Special Collections.</subarea></corpname>
+ <address>
+ <addressline>Los Angeles, California 90095-1575</addressline>
+ </address>
+ </repository>
+ <abstract label="Abstract">Frederick Monhoff (1897- ) was a design instructor at the Otis Institute in Los Angeles, California (1926-50), lectured for UCLA Extension, and was a design architect for the Los Angeles county Architectural Divisions. The collection consists of material related to Monhoff's career as artist and architect.</abstract>
+ <physloc label="Physical location">Stored off-site at SRLF. Advance notice is required for access to the collection. Please contact the UCLA Library, Department of Special Collections Reference Desk for paging information.</physloc>
+ <langmaterial label="Language">
+ <language langcode="eng">English.</language>
+ </langmaterial>
+ </did>
+ <descgrp type="admininfo" id="descgrp-1.8.2">
+ <head>Administrative Information</head>
+ <userestrict>
+ <head>Restrictions on Use and Reproduction</head>
+ <p>Property rights to the physical object belong to the UCLA Library, Department of Special Collections. Literary rights, including copyright, are retained by the creators and their heirs. It is the responsibility of the researcher to determine who holds the copyright and pursue the
+copyright owner or his or her heir for permission to publish where The UC Regents do not hold the copyright.</p>
+ </userestrict>
+ <accessrestrict>
+ <head>Restrictions on Access</head>
+<p>COLLECTION STORED OFF-SITE AT SRLF: Open for research. Advance notice required for access. Contact the UCLA Library, Department of Special Collections Reference Desk for paging information.</p>
+ </accessrestrict>
+ <acqinfo>
+ <head>Provenance/Source of Acquisition</head>
+ <p>Gift of Mrs. Hildegard Flanner Monhoff, 1981.</p>
+ </acqinfo>
+ <prefercite>
+ <head>Preferred Citation</head>
+ <p>[Identification of item], Fred Monhoff Papers (Collection 2103). Department of Special Collections, Charles E. Young Research Library, University of California, Los Angeles.</p>
+ </prefercite>
+<odd>
+<head>UCLA Catalog Record ID</head>
+<p> UCLA Catalog Record ID: <extref actuate="onrequest" show="new" href="http://catalog.library.ucla.edu/vwebv/holdingsInfo?bibId=2470256">2470256</extref></p>
+</odd>
+ </descgrp>
+ <bioghist id="bioghist-1.8.3">
+ <head>Biography</head>
+ <p>Frederick Monhoff was born November 23, 1897, in New York City; received MA from the University of California; he was a design instructor at the Otis Institute in Los Angeles, California (1926-50); he also lectured for UCLA Extension; he was a design architect, Los Angeles county Architectural Divisions.</p>
+ </bioghist>
+ <scopecontent id="scopecontent-1.8.4">
+ <head>Scope and Content</head>
+ <p>Collection consists of material related to Monhoff's career as artist and architect. Includes architectural plans, drawings, photographs, renderings, lithographs, and correspondence.</p>
+ </scopecontent>
+ <controlaccess id="controlaccess-1.8.5">
+ <head>Indexing Terms</head>
+ <p>The following terms have been used to index the description of this collection in the library's online public access catalog.</p>
+<controlaccess>
+<head>Subjects</head>
+ <persname source="lcnaf" encodinganalog="600" role="subject">Monhoff, Fred--Archives.</persname>
+ <occupation source="lcsh" encodinganalog="650">Architects--California, Southern--Archival resources.</occupation>
+ <occupation source="lcsh" encodinganalog="650">Artists--California, Southern--Archival resources.</occupation>
+<controlaccess>
+<head>Genres and Forms of Material</head>
+ <genreform source="aat" encodinganalog="655">Photographs.</genreform>
+ <genreform source="rbgenr" encodinganalog="655">Architectural drawings.</genreform>
+</controlaccess>
+</controlaccess>
+</controlaccess>
+ <dsc type="in-depth" id="dsc-1.8.6" score="1" C-ORDER="1" MAX-C-ORDER="335">
+ <head>Container List</head>
+ <c01 level="series" id="c01-1.8.6.2" score="1" C-ORDER="2">
+ <did>
+ <unittitle>Projects Listed by Client Name, Project Number and Address</unittitle>
+ </did>
+ <c02 level="file" id="c02-1.8.6.2.2" score="1" C-ORDER="3">
+ <did>
+ <unittitle>Adamson, Mrs. E.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.2.2" score="1" C-ORDER="4">
+ <did>
+ <container label="Box" type="Box">92</container>
+ <unitid>Project number: 175</unitid>
+ <unittitle>No address. Toluca Lake Terrace, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 7 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.3" score="1" C-ORDER="5">
+ <did>
+ <unittitle>Anderson, Dr. Stewart</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.3.2" score="1" C-ORDER="6">
+ <did>
+ <container label="Box" type="Box">89</container>
+ <unitid>Project number: 184</unitid>
+ <unittitle>10231 Santa Monica Blvd., Los Angeles, <unitdate calendar="gregorian" era="ce">1955.</unitdate></unittitle>
+ <physdesc> 20 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.3.3" score="1" C-ORDER="7">
+ <did>
+ <container label="Box" type="Box">77</container>
+ <unitid>Project number: 190</unitid>
+ <unittitle>10225 Santa Monica Blvd., Los Angeles, <unitdate calendar="gregorian" era="ce">1954.</unitdate></unittitle>
+ <physdesc> 28 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.4" score="1" C-ORDER="8">
+ <did>
+ <unittitle>Andres, Mr./Mrs. Floyd</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.4.2" score="1" C-ORDER="9">
+ <did>
+ <container label="Box" type="Box"> 89</container>
+ <unitid>Project number: 184</unitid>
+ <unittitle>9th St. 1/8 mile south of Chapman Road, Garden Grove, <unitdate calendar="gregorian" era="ce">1945.</unitdate></unittitle>
+ <physdesc> 4 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.5" score="1" C-ORDER="10">
+ <did>
+ <unittitle>Atkinson, Mr./Mrs.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.5.2" score="1" C-ORDER="11">
+ <did>
+ <container label="Box" type="Box">81</container>
+ <unitid>Project number: 191</unitid>
+ <unittitle>No address, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 1 item.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.6" score="1" C-ORDER="12">
+ <did>
+ <unittitle>Ayres, Mr./Mrs. Fred A.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.6.2" score="1" C-ORDER="13">
+ <did>
+ <container label="Box" type="Box">99</container>
+ <unitid>Project number: 168</unitid>
+ <unittitle>Lot 8, Block 29, Belmont Heights, Long Beach, <unitdate calendar="gregorian" era="ce">1948.</unitdate></unittitle>
+ <physdesc> 5 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.7" score="1" C-ORDER="14">
+ <did>
+ <unittitle>Bennati, G.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.7.2" score="1" C-ORDER="15">
+ <did>
+ <container label="Box" type="Box">86</container>
+ <unitid>Project number: 189</unitid>
+ <unittitle>No address. Los Angeles, <unitdate calendar="gregorian" era="ce">1955.</unitdate></unittitle>
+ <physdesc> 1 item.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.8" score="1" C-ORDER="16">
+ <did>
+ <unittitle>Benson, Simon</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.8.2" score="1" C-ORDER="17">
+ <did>
+ <container label="Box" type="Box">82</container>
+ <unitid>Project number: 192</unitid>
+ <unittitle>No address, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 2 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.9" score="1" C-ORDER="18">
+ <did>
+ <unittitle>Berkov, Mr./Mrs. J.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.9.2" score="1" C-ORDER="19">
+ <did>
+ <container label="Box" type="Box">99</container>
+ <unitid>Project number: 168</unitid>
+ <unittitle>201 West Las Tunas, San Gabriel, <unitdate calendar="gregorian" era="ce">1946.</unitdate></unittitle>
+ <physdesc> 10 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.10" score="1" C-ORDER="20">
+ <did>
+ <unittitle>Biltmore Hotel</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.10.2" score="1" C-ORDER="21">
+ <did>
+ <container label="Box" type="Box">77</container>
+ <unitid>Project number: 190</unitid>
+ <unittitle>No address. Palm Springs, <unitdate calendar="gregorian" era="ce">1947.</unitdate></unittitle>
+ <physdesc> 3 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.11" score="1" C-ORDER="22">
+ <did>
+ <unittitle>Bonner, Mr./Mrs. A.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.11.2" score="1" C-ORDER="23">
+ <did>
+ <container label="Box" type="Box">100</container>
+ <unitid>Project number: 171</unitid>
+ <unittitle>2036 Montecito Drive, Glendale, <unitdate calendar="gregorian" era="ce">1935.</unitdate></unittitle>
+ <physdesc> 7 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.12" score="1" C-ORDER="24">
+ <did>
+ <unittitle>Boulevard Land Company</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.12.2" score="1" C-ORDER="25">
+ <did>
+ <container label="Box" type="Box">88</container>
+ <unitid>Project number: 172</unitid>
+ <unittitle>No address. Girard, <unitdate calendar="gregorian" era="ce">1928.</unitdate></unittitle>
+ <physdesc> 7 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.12.3" score="1" C-ORDER="26">
+ <did>
+ <container label="Box" type="Box">108</container>
+ <unitid>Project number: 184</unitid>
+ <unittitle>No address. Girard, <unitdate calendar="gregorian" era="ce">1928.</unitdate></unittitle>
+ <physdesc> 4 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.13" score="1" C-ORDER="27">
+ <did>
+ <unittitle>Brennan, Mr./Mrs. P.J.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.13.2" score="1" C-ORDER="28">
+ <did>
+ <container label="Box" type="Box">96</container>
+ <unitid>Project number: 178</unitid>
+ <unittitle>1101 Salisbury Street, Los Angeles, <unitdate calendar="gregorian" era="ce">1950.</unitdate></unittitle>
+ <physdesc> 6 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.14" score="1" C-ORDER="29">
+ <did>
+ <unittitle>Bunker, Mr./Mrs. Earle R.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.14.2" score="1" C-ORDER="30">
+ <did>
+ <container label="Box" type="Box">82</container>
+ <unitid>Project number: 192</unitid>
+ <unittitle>Lot 27, Tract 4682-132, S. El Molino Street, Alhambra, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 11 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.15" score="1" C-ORDER="31">
+ <did>
+ <unittitle>Bynum, Mr./Mrs. L.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.15.2" score="1" C-ORDER="32">
+ <did>
+ <container label="Box" type="Box">110</container>
+ <unitid>Project number: 173</unitid>
+ <unittitle>No address. Napa County, California, <unitdate calendar="gregorian" era="ce">1958.</unitdate></unittitle>
+ <physdesc> 4 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.16" score="1" C-ORDER="33">
+ <did>
+ <unittitle>Cadwallader, Mr./Mrs. C.V.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.16.2" score="1" C-ORDER="34">
+ <did>
+ <container label="Box" type="Box">83</container>
+ <unitid>Project number: 183</unitid>
+ <unittitle>No address. Vickers Drive, Montecito Park area, Glendale, <unitdate calendar="gregorian" era="ce">1953.</unitdate></unittitle>
+ <physdesc> 5 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.17" score="1" C-ORDER="35">
+ <did>
+ <unittitle>Camp Roosevelt</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.17.2" score="1" C-ORDER="36">
+ <did>
+ <container label="Box" type="Box">96</container>
+ <unitid>Project number: ?</unitid>
+ <unittitle>No address., San Jacinto Mountains, <unitdate calendar="gregorian" era="ce">1947.</unitdate></unittitle>
+ <physdesc> 18 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.17.3" score="1" C-ORDER="37">
+ <did>
+ <container label="Box" type="Box">92</container>
+ <unitid>Project number: 175</unitid>
+ <unittitle>524 E. Marigold Avenue, Altadena, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 3 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.18" score="1" C-ORDER="38">
+ <did>
+ <unittitle>Cannom, Mr./Mrs. L.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.18.2" score="1" C-ORDER="39">
+ <did>
+ <container label="Box" type="Box">110</container>
+ <unitid>Project number: 173</unitid>
+ <unittitle>Part of Lot 2, Phillip Norton Tract, Altadena, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 2 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.18.3" score="1" C-ORDER="40">
+ <did>
+ <container label="Box" type="Box">83</container>
+ <unitid>Project number: 183</unitid>
+ <unittitle>272 W. Jaxine Road, Altadena, <unitdate calendar="gregorian" era="ce">1953.</unitdate></unittitle>
+ <physdesc> 20 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.18.4" score="1" C-ORDER="41">
+ <did>
+ <container label="Box" type="Box">86</container>
+ <unitid>Project number: 189</unitid>
+ <unittitle>272 W. Jaxine Road, Altadena, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 1 item.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.19" score="1" C-ORDER="42">
+ <did>
+ <unittitle>Carlthorp School</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.19.2" score="1" C-ORDER="43">
+ <did>
+ <container label="Box" type="Box">85</container>
+ <unitid>Project number: 189</unitid>
+ <unittitle>438 San Vicente Boulevard, Santa Monica, <unitdate calendar="gregorian" era="ce">1952.</unitdate></unittitle>
+ <physdesc> 9 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.20" score="1" C-ORDER="44">
+ <did>
+ <unittitle>Cartwright, Mr./Mrs. K.O.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.20.2" score="1" C-ORDER="45">
+ <did>
+ <container label="Box" type="Box">83</container>
+ <unitid>Project number: 183</unitid>
+ <unittitle>1617 Pleasant Way, Pasadena, <unitdate calendar="gregorian" era="ce">1949.</unitdate></unittitle>
+ <physdesc> 2 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.20.3" score="1" C-ORDER="46">
+ <did>
+ <container label="Box" type="Box">88</container>
+ <unitid>Project number: 184</unitid>
+ <unittitle>1617 Pleasant Way, Pasadena, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 10 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.21" score="1" C-ORDER="47">
+ <did>
+ <unittitle>Chase, Mr./Mrs. L.K.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.21.2" score="1" C-ORDER="48">
+ <did>
+ <container label="Box" type="Box">104</container>
+ <unitid>Project number: 167</unitid>
+ <unittitle>McClay Ranch, San Fernando, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 8 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.22" score="1" C-ORDER="49">
+ <did>
+ <unittitle>Clarkson</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.22.2" score="1" C-ORDER="50">
+ <did>
+ <container label="Box" type="Box">86</container>
+ <unitid>Project number: 189</unitid>
+ <unittitle>No address, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 1 item.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.23" score="1" C-ORDER="51">
+ <did>
+ <unittitle>Clarkson, Mr./Mrs. Alick</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.23.2" score="1" C-ORDER="52">
+ <did>
+ <container label="Box" type="Box">87</container>
+ <unitid>Project number: 188</unitid>
+ <unittitle>Lots 1 and 2, Block 3, Tract no. 9465, Glendale, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 5 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.24" score="1" C-ORDER="53">
+ <did>
+ <unittitle>Connor, Mr./Mrs. Frank Jr.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.24.2" score="1" C-ORDER="54">
+ <did>
+ <container label="Box" type="Box">105</container>
+ <unitid>Project number: 167</unitid>
+ <unittitle>Lot 62, Tract 273, Dana Point, Orange County, <unitdate calendar="gregorian" era="ce">1947.</unitdate></unittitle>
+ <physdesc> 10 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.25" score="1" C-ORDER="55">
+ <did>
+ <unittitle>Department of Parks and Recreation</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.25.2" score="1" C-ORDER="56">
+ <did>
+ <container label="Box" type="Box">81</container>
+ <unitid>Project number: 191</unitid>
+ <unittitle>Dexter Park, No address, <unitdate calendar="gregorian" era="ce">1950.</unitdate></unittitle>
+ <physdesc> 1 item.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.26" score="1" C-ORDER="57">
+ <did>
+ <unittitle>Dodge, Mr./Mrs. R.M.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.26.2" score="1" C-ORDER="58">
+ <did>
+ <container label="Box" type="Box">76</container>
+ <unitid>Project number: 187</unitid>
+ <unittitle>1137 Prospect Ave., San Gabriel, <unitdate calendar="gregorian" era="ce">1946.</unitdate></unittitle>
+ <physdesc> 8 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.27" score="1" C-ORDER="59">
+ <did>
+ <unittitle>Eddy, Helen Jerome</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.27.2" score="1" C-ORDER="60">
+ <did>
+ <container label="Box" type="Box">82</container>
+ <unitid>Project number: 192</unitid>
+ <unittitle>No address. Palm Springs, <unitdate calendar="gregorian" era="ce">1934.</unitdate></unittitle>
+ <physdesc> 6 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.28" score="1" C-ORDER="61">
+ <did>
+ <unittitle>Elmwood Cemetery</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.28.2" score="1" C-ORDER="62">
+ <did>
+ <container label="Box" type="Box">80</container>
+ <unitid>Project number: 191</unitid>
+ <unittitle>Soldiers Memorial, No address. Litchfield, Illinois, <unitdate calendar="gregorian" era="ce">1960.</unitdate></unittitle>
+ <physdesc> 2 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.29" score="1" C-ORDER="63">
+ <did>
+ <unittitle>Elton, Mr./Mrs.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.29.2" score="1" C-ORDER="64">
+ <did>
+ <container label="Box" type="Box">107</container>
+ <unitid>Project number: ?</unitid>
+ <unittitle>No address, <unitdate calendar="gregorian" era="ce">1948.</unitdate></unittitle>
+ <physdesc> 4 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.29.3" score="1" C-ORDER="65">
+ <did>
+ <container label="Box" type="Box">103</container>
+ <unitid>Project number: 170</unitid>
+ <unittitle>110 Anita Drive, Pasadena, <unitdate calendar="gregorian" era="ce">1946.</unitdate></unittitle>
+ <physdesc> 8 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.30" score="1" C-ORDER="66">
+ <did>
+ <unittitle>Faris, Mr./Mrs. J.E.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.30.2" score="1" C-ORDER="67">
+ <did>
+ <container label="Box" type="Box">94</container>
+ <unitid>Project number: 180</unitid>
+ <unittitle>Lot 25, Tract 15167, Los Angeles <unitdate calendar="gregorian" era="ce">1951.</unitdate></unittitle>
+ <physdesc> 13 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.31" score="1" C-ORDER="68">
+ <did>
+ <unittitle>Fleming, Mrs. Vance</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.31.2" score="1" C-ORDER="69">
+ <did>
+ <container label="Box" type="Box">81</container>
+ <unitid>Project number: 191</unitid>
+ <unittitle>No address, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 2 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.31.3" score="1" C-ORDER="70">
+ <did>
+ <container label="Box" type="Box">93</container>
+ <unitid>Project number: 180</unitid>
+ <unittitle>2097 Mesa Drive, Santa Monica, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 7 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.32" score="1" C-ORDER="71">
+ <did>
+ <unittitle>Foster, Mr. L.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.32.2" score="1" C-ORDER="72">
+ <did>
+ <container label="Box" type="Box">86</container>
+ <unitid>Project number: 189</unitid>
+ <unittitle>Tract 1274, Lot 143, New Hall area, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 4 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.33" score="1" C-ORDER="73">
+ <did>
+ <unittitle>Freiler, Mr./Mrs.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.33.2" score="1" C-ORDER="74">
+ <did>
+ <container label="Box" type="Box">99</container>
+ <unitid>Project number: 168</unitid>
+ <unittitle>2624 Green Oaks Place, Los Angeles, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 7 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.34" score="1" C-ORDER="75">
+ <did>
+ <unittitle>Fuhrman, Mr.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.34.2" score="1" C-ORDER="76">
+ <did>
+ <container label="Box" type="Box">81</container>
+ <unitid>Project number: 191</unitid>
+ <unittitle>7219 Beverly Boulevard, no city, <unitdate calendar="gregorian" era="ce">1947.</unitdate></unittitle>
+ <physdesc> 1 item.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.35" score="1" C-ORDER="77">
+ <did>
+ <unittitle>Fuller, Mr./Mrs. Mark</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.35.2" score="1" C-ORDER="78">
+ <did>
+ <container label="Box" type="Box">110</container>
+ <unitid>Project number: 173</unitid>
+ <unittitle>1025 Avalon Place, South Pasadena, <unitdate calendar="gregorian" era="ce">1955.</unitdate></unittitle>
+ <physdesc> 3 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.36" score="1" C-ORDER="79">
+ <did>
+ <unittitle>Gettles, Miss Lelia</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.36.2" score="1" C-ORDER="80">
+ <did>
+ <container label="Box" type="Box">106</container>
+ <unitid>Project number: 174</unitid>
+ <unittitle>Lot 7, Block 1, La Jolla shores unit #1, San Diego, <unitdate calendar="gregorian" era="ce">1946.</unitdate></unittitle>
+ <physdesc> 6 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.37" score="1" C-ORDER="81">
+ <did>
+ <unittitle>Girling, Mr./Mrs. J.R.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.37.2" score="1" C-ORDER="82">
+ <did>
+ <container label="Box" type="Box">98</container>
+ <unitid>Project number: 177</unitid>
+ <unittitle>5405 Palm Drive, La Canada, <unitdate calendar="gregorian" era="ce">1941.</unitdate></unittitle>
+ <physdesc> 5 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.38" score="1" C-ORDER="83">
+ <did>
+ <unittitle>Gould, Raymond</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.38.2" score="1" C-ORDER="84">
+ <did>
+ <container label="Box" type="Box">82</container>
+ <unitid>Project number: 192</unitid>
+ <unittitle>830 S. Figueroa, no city, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 6 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.39" score="1" C-ORDER="85">
+ <did>
+ <unittitle>Granstrom, Mr./Mrs. C.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.39.2" score="1" C-ORDER="86">
+ <did>
+ <container label="Box" type="Box">102</container>
+ <unitid>Project number: 170</unitid>
+ <unittitle>630 Georgina Avenue, Santa Monica, <unitdate calendar="gregorian" era="ce">1949.</unitdate></unittitle>
+ <physdesc> 10 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.40" score="1" C-ORDER="87">
+ <did>
+ <unittitle>Green, Mr./Mrs. David</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.40.2" score="1" C-ORDER="88">
+ <did>
+ <container label="Box" type="Box">99</container>
+ <unitid>Project number: 168</unitid>
+ <unittitle>Lot 3, Part tract of P.H. Norton, Altadena, <unitdate calendar="gregorian" era="ce">1948.</unitdate></unittitle>
+ <physdesc> 3 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.41" score="1" C-ORDER="89">
+ <did>
+ <unittitle>Grover, Mr. C.F.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.41.2" score="1" C-ORDER="90">
+ <did>
+ <container label="Box" type="Box">106</container>
+ <unitid>Project number: 174</unitid>
+ <unittitle>N.W. 1/2 Lot 8, Tr. 2705-3180, Cadet Drive, no city, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 6 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.42" score="1" C-ORDER="91">
+ <did>
+ <unittitle>Haas, Mr./Mrs. J.B.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.42.2" score="1" C-ORDER="92">
+ <did>
+ <container label="Box" type="Box">78</container>
+ <unitid>Project number: 193</unitid>
+ <unittitle>2929 Coleridge Drive, Los Angeles, <unitdate calendar="gregorian" era="ce">1955.</unitdate></unittitle>
+ <physdesc> 16 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.43" score="1" C-ORDER="93">
+ <did>
+ <unittitle>Hale, Mr./Mrs. Mogran</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.43.2" score="1" C-ORDER="94">
+ <did>
+ <container label="Box" type="Box">77</container>
+ <unitid>Project number: 190</unitid>
+ <unittitle>14902 McKendree Avenue, Pacific Palisades, <unitdate calendar="gregorian" era="ce">1960.</unitdate></unittitle>
+ <physdesc> 23 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.44" score="1" C-ORDER="95">
+ <did>
+ <unittitle>Hardware Mutuals Insurance Company</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.44.2" score="1" C-ORDER="96">
+ <did>
+ <container label="Box" type="Box">94</container>
+ <unitid>Project number: 180</unitid>
+ <unittitle>724 S. Spring Street, no city, <unitdate calendar="gregorian" era="ce">1957.</unitdate></unittitle>
+ <physdesc> 20 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.45" score="1" C-ORDER="97">
+ <did>
+ <unittitle>Hay, Capt./Mrs. Muller</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.45.2" score="1" C-ORDER="98">
+ <did>
+ <container label="Box" type="Box">82</container>
+ <unitid>Project number: 196</unitid>
+ <unittitle>1215 Boston Street, Altadena, <unitdate calendar="gregorian" era="ce">1941.</unitdate></unittitle>
+ <physdesc> 4 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.46" score="1" C-ORDER="99">
+ <did>
+ <unittitle>Henrichs, Mr./Mrs. H.F.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.46.2" score="1" C-ORDER="100">
+ <did>
+ <container label="Box" type="Box">80</container>
+ <unitid>Project number: 191</unitid>
+ <unittitle>Press Building, Litchfield, Illinois, <unitdate calendar="gregorian" era="ce">1940.</unitdate></unittitle>
+ <physdesc> 1 item.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.46.3" score="1" C-ORDER="101">
+ <did>
+ <container label="Box" type="Box">80</container>
+ <unitid>Project number: 191</unitid>
+ <unittitle>No address., Litchfield, Illinois, <unitdate calendar="gregorian" era="ce">1959.</unitdate></unittitle>
+ <physdesc> 10 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.46.4" score="1" C-ORDER="102">
+ <did>
+ <container label="Box" type="Box">80</container>
+ <unitid>Project number: 191</unitid>
+ <unittitle>No address., Litchfield, Illinois, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 5 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.47" score="1" C-ORDER="103">
+ <did>
+ <unittitle>Hobart, Mr./Mrs.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.47.2" score="1" C-ORDER="104">
+ <did>
+ <container label="Box" type="Box">84</container>
+ <unitid>Project number: 183</unitid>
+ <unittitle>Lot 7 Tract 318, San Juan Capistrano, <unitdate calendar="gregorian" era="ce">1955.</unitdate></unittitle>
+ <physdesc> 10 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.48" score="1" C-ORDER="105">
+ <did>
+ <unittitle>Honor Farm</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.48.2" score="1" C-ORDER="106">
+ <did>
+ <container label="Box" type="Box">98</container>
+ <unitid>Project number: 177</unitid>
+ <unittitle>No address, <unitdate calendar="gregorian" era="ce">1953.</unitdate></unittitle>
+ <physdesc> 4 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.49" score="1" C-ORDER="107">
+ <did>
+ <unittitle>Hosler, Mr. Robert</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.49.2" score="1" C-ORDER="108">
+ <did>
+ <container label="Box" type="Box">110</container>
+ <unitid>Project number: 173</unitid>
+ <unittitle>8124 Coldwater Canyon Road, Hollywood, <unitdate calendar="gregorian" era="ce">1953.</unitdate></unittitle>
+ <physdesc> 4 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.49.3" score="1" C-ORDER="109">
+ <did>
+ <container label="Box" type="Box">110</container>
+ <unitid>Project number: 173</unitid>
+ <unittitle>7657 Coldwater Canyon Road, <unitdate calendar="gregorian" era="ce">1939.</unitdate></unittitle>
+ <physdesc> 8 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.49.4" score="1" C-ORDER="110">
+ <did>
+ <container label="Box" type="Box">109</container>
+ <unitid>Project number: 173</unitid>
+ <unittitle>25008 Malibu Road, portion of Rancho Topanga, Malibu, <unitdate calendar="gregorian" era="ce">1958.</unitdate></unittitle>
+ <physdesc> 12 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.49.5" score="1" C-ORDER="111">
+ <did>
+ <container label="Box" type="Box">109</container>
+ <unitid>Project number: 173</unitid>
+ <unittitle>7657 Coldwater Canyon Road, North Hollywood, <unitdate calendar="gregorian" era="ce">1953.</unitdate></unittitle>
+ <physdesc> 4 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.50" score="1" C-ORDER="112">
+ <did>
+ <unittitle>Huff, Mr./Mrs. Hal</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.50.2" score="1" C-ORDER="113">
+ <did>
+ <container label="Box" type="Box">93</container>
+ <unitid>Project number: 180</unitid>
+ <unittitle>Lot 16 Block E. Orange County, <unitdate calendar="gregorian" era="ce">1947.</unitdate></unittitle>
+ <physdesc> 5 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.51" score="1" C-ORDER="114">
+ <did>
+ <unittitle>Hull, Mr./Mrs. J.H.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.51.2" score="1" C-ORDER="115">
+ <did>
+ <container label="Box" type="Box">107</container>
+ <unitid>Project number: 172</unitid>
+ <unittitle>1515 N. Bundy Canyon Road, Los Angeles, <unitdate calendar="gregorian" era="ce">1945.</unitdate></unittitle>
+ <physdesc> 5 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.52" score="1" C-ORDER="116">
+ <did>
+ <unittitle>Humphreys, Mrs. C.B.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.52.2" score="1" C-ORDER="117">
+ <did>
+ <container label="Box" type="Box">89</container>
+ <unitid>Project number: 184</unitid>
+ <unittitle>720 S. Levering Avenue, Westwood, <unitdate calendar="gregorian" era="ce">1942.</unitdate></unittitle>
+ <physdesc> 6 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.53" score="1" C-ORDER="118">
+ <did>
+ <unittitle>Huntington, Mr./Mrs. G.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.53.2" score="1" C-ORDER="119">
+ <did>
+ <container label="Box" type="Box">81</container>
+ <unitid>Project number: 191</unitid>
+ <unittitle>Lot 52, Old Mill Road, San Marino, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 1 item.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.54" score="1" C-ORDER="120">
+ <did>
+ <unittitle>Irell, Mr./Mrs. L.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.54.2" score="1" C-ORDER="121">
+ <did>
+ <container label="Box" type="Box">106</container>
+ <unitid>Project number: 174</unitid>
+ <unittitle>Lot 15, Block 46, Pecks no. 2, Manhattan Beach, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 5 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.55" score="1" C-ORDER="122">
+ <did>
+ <unittitle>Jamain, Dr./Mrs.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.55.2" score="1" C-ORDER="123">
+ <did>
+ <container label="Box" type="Box">83</container>
+ <unitid>Project number: 183</unitid>
+ <unittitle>1975 Micheltorena Street, Los Angeles, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 3 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.56" score="1" C-ORDER="124">
+ <did>
+ <unittitle>Jolley, Mr./Mrs. I. Stanford</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.56.2" score="1" C-ORDER="125">
+ <did>
+ <container label="Box" type="Box">87</container>
+ <unitid>Project number: 178</unitid>
+ <unittitle>3021 Lake Glen Avenue, Los Angeles, <unitdate calendar="gregorian" era="ce">1947.</unitdate></unittitle>
+ <physdesc> 4 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.56.3" score="1" C-ORDER="126">
+ <did>
+ <container label="Box" type="Box">97</container>
+ <unitid>Project number: 188</unitid>
+ <unittitle>3021 Lake Glen Avenue, Los Angeles, <unitdate calendar="gregorian" era="ce">1947.</unitdate></unittitle>
+ <physdesc> 6 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.57" score="1" C-ORDER="127">
+ <did>
+ <unittitle>Kaplan, Dr./Mrs. H.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.57.2" score="1" C-ORDER="128">
+ <did>
+ <container label="Box" type="Box">105</container>
+ <unitid>Project number: 167</unitid>
+ <unittitle>12600 Addison Street, Los Angeles, <unitdate calendar="gregorian" era="ce">1947.</unitdate></unittitle>
+ <physdesc> 5 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.58" score="1" C-ORDER="129">
+ <did>
+ <unittitle>Kerr, Mr./Mrs. Howard</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.58.2" score="1" C-ORDER="130">
+ <did>
+ <container label="Box" type="Box">84</container>
+ <unitid>Project number: 183</unitid>
+ <unittitle>1521 Marendale Lane, Arcadia, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 10 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.59" score="1" C-ORDER="131">
+ <did>
+ <unittitle>King, Mr./Mrs. M.J.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.59.2" score="1" C-ORDER="132">
+ <did>
+ <container label="Box" type="Box">82</container>
+ <unitid>Project number: 192</unitid>
+ <unittitle>3521 N. Knoll Drive, North Hollywood, <unitdate calendar="gregorian" era="ce">1941.</unitdate></unittitle>
+ <physdesc> 6 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.60" score="1" C-ORDER="133">
+ <did>
+ <unittitle>Lapin, Mr./Mrs. E.E.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.60.2" score="1" C-ORDER="134">
+ <did>
+ <container label="Box" type="Box">87</container>
+ <unitid>Project number: 188</unitid>
+ <unittitle>11328 Charnock Road, West Los Angeles, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 7 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.61" score="1" C-ORDER="135">
+ <did>
+ <unittitle>Lesemann, Mr./Mrs.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.61.2" score="1" C-ORDER="136">
+ <did>
+ <container label="Box" type="Box">101</container>
+ <unitid>Project number: 171</unitid>
+ <unittitle>No address. Panorama Drive, La Crescenta, <unitdate calendar="gregorian" era="ce">1937.</unitdate></unittitle>
+ <physdesc> 5 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.62" score="1" C-ORDER="137">
+ <did>
+ <unittitle>Levin, Mr. Samuel H.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.62.2" score="1" C-ORDER="138">
+ <did>
+ <container label="Box" type="Box">85</container>
+ <unitid>Project number: 189</unitid>
+ <unittitle>Palm Springs Biltmore, Palm Springs, <unitdate calendar="gregorian" era="ce">1947.</unitdate></unittitle>
+ <physdesc> 6 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.63" score="1" C-ORDER="139">
+ <did>
+ <unittitle>Levin, Mr./Mrs. Robert</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.63.2" score="1" C-ORDER="140">
+ <did>
+ <container label="Box" type="Box">85</container>
+ <unitid>Project number: 189</unitid>
+ <unittitle>Via Grande Boulevard &amp; Taquits Avenue, Palm Springs.<unitdate calendar="gregorian" era="ce">1947.</unitdate></unittitle>
+ <physdesc> 11 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.64" score="1" C-ORDER="141">
+ <did>
+ <unittitle>Levy, Rasamond</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.64.2" score="1" C-ORDER="142">
+ <did>
+ <container label="Box" type="Box">107</container>
+ <unitid>Project number: 172</unitid>
+ <unittitle>6044 Calvin Avenue, Tarzana, <unitdate calendar="gregorian" era="ce">1948.</unitdate></unittitle>
+ <physdesc> 4 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.65" score="1" C-ORDER="143">
+ <did>
+ <unittitle>Longcroft, Mr./Mrs. Austin</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.65.2" score="1" C-ORDER="144">
+ <did>
+ <container label="Box" type="Box">79</container>
+ <unitid>Project number: 193</unitid>
+ <unittitle>No address. Hollywood, <unitdate calendar="gregorian" era="ce">1928.</unitdate></unittitle>
+ <physdesc> 8 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.66" score="1" C-ORDER="145">
+ <did>
+ <unittitle>Los Angeles County</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.66.2" score="1" C-ORDER="146">
+ <did>
+ <container label="Box" type="Box">109</container>
+ <unitid>Project number: 173</unitid>
+ <unittitle>Park Development--Dressing room decks, <unitdate calendar="gregorian" era="ce">1957.</unitdate></unittitle>
+ <physdesc> 8 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.67" score="1" C-ORDER="147">
+ <did>
+ <unittitle>Lovell, Dr. D.R.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.67.2" score="1" C-ORDER="148">
+ <did>
+ <container label="Box" type="Box">88</container>
+ <unitid>Project number: 184</unitid>
+ <unittitle>Lot 48, Los Feliz Knolls Tract, Los Angeles, <unitdate calendar="gregorian" era="ce">1927.</unitdate></unittitle>
+ <physdesc> 6 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.68" score="1" C-ORDER="149">
+ <did>
+ <unittitle>Lowman, Mr./Mrs. R.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.68.2" score="1" C-ORDER="150">
+ <did>
+ <container label="Box" type="Box">84</container>
+ <unitid>Project number: 183</unitid>
+ <unittitle>Lot 8, Tract 15103, Westbridge Place, Pasadena, <unitdate calendar="gregorian" era="ce">1954.</unitdate></unittitle>
+ <physdesc> 8 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.69" score="1" C-ORDER="151">
+ <did>
+ <unittitle>Main, Mr./Mrs. J.A.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.69.2" score="1" C-ORDER="152">
+ <did>
+ <container label="Box" type="Box">98</container>
+ <unitid>Project number: 177</unitid>
+ <unittitle>No address. Lucille Avenue, Los Angeles, <unitdate calendar="gregorian" era="ce">1946.</unitdate></unittitle>
+ <physdesc> 7 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.69.3" score="1" C-ORDER="153">
+ <did>
+ <container label="Box" type="Box">98</container>
+ <unitid>Project number: 177</unitid>
+ <unittitle>2278 Live Oak Drive, Hollywood, <unitdate calendar="gregorian" era="ce">1954.</unitdate></unittitle>
+ <physdesc> 9 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.69.4" score="1" C-ORDER="154">
+ <did>
+ <container label="Box" type="Box">86</container>
+ <unitid>Project number: 189</unitid>
+ <unittitle>2278 Live Oak Drive, Los Angeles, <unitdate calendar="gregorian" era="ce">1959.</unitdate></unittitle>
+ <physdesc> 11 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.70" score="1" C-ORDER="155">
+ <did>
+ <unittitle>Mears, Margaret</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.70.2" score="1" C-ORDER="156">
+ <did>
+ <container label="Box" type="Box">108</container>
+ <unitid>Project number: 172</unitid>
+ <unittitle>No address. Wellington Street, Linda Vista, Pasadena, <unitdate calendar="gregorian" era="ce">1938.</unitdate></unittitle>
+ <physdesc> 6 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.71" score="1" C-ORDER="157">
+ <did>
+ <unittitle>Michaels, Mr./Mrs. J.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.71.2" score="1" C-ORDER="158">
+ <did>
+ <container label="Box" type="Box">81</container>
+ <unitid>Project number: 191</unitid>
+ <unittitle>No address. Pasadena Vineyards, Yountville, Napa County, <unitdate calendar="gregorian" era="ce">1959.</unitdate></unittitle>
+ <physdesc> 1 item.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.72" score="1" C-ORDER="159">
+ <did>
+ <unittitle>Moore, Mr./Mrs. R.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.72.2" score="1" C-ORDER="160">
+ <did>
+ <container label="Box" type="Box">108</container>
+ <unitid>Project number:  92</unitid>
+ <unittitle>2280 Ronda Vista Drive, Los Angeles, <unitdate calendar="gregorian" era="ce">1936.</unitdate></unittitle>
+ <physdesc> 5 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.73" score="1" C-ORDER="161">
+ <did>
+ <unittitle>Morgan, Mr./Mrs. E.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.73.2" score="1" C-ORDER="162">
+ <did>
+ <container label="Box" type="Box">100</container>
+ <unitid>Project number: 171</unitid>
+ <unittitle>No address. Los Feliz Terrace, Hollywood, <unitdate calendar="gregorian" era="ce">1935.</unitdate></unittitle>
+ <physdesc> 15 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.74" score="1" C-ORDER="163">
+ <did>
+ <unittitle>Napa County</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.74.2" score="1" C-ORDER="164">
+ <did>
+ <container label="Box" type="Box">76</container>
+ <unitid>Project number: 187</unitid>
+ <unittitle>Napa County Fair Grounds, proposed new Arts &amp; Crafts Building, <unitdate calendar="gregorian" era="ce">1969.</unitdate></unittitle>
+ <physdesc> 7 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.75" score="1" C-ORDER="165">
+ <did>
+ <unittitle>No client</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.75.2" score="1" C-ORDER="166">
+ <did>
+ <container label="Box" type="Box">74</container>
+ <unitid>Project number: 181</unitid>
+ <unittitle>No further description given. </unittitle>
+</did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.75.3" score="1" C-ORDER="167">
+ <did>
+ <container label="Box" type="Box">55</container>
+ <unitid>Project number: 381</unitid>
+ <unittitle>No further description given. </unittitle>
+</did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.75.4" score="1" C-ORDER="168">
+ <did>
+ <container label="Box" type="Box">100</container>
+ <unitid>Project number: 171</unitid>
+ <unittitle>No address, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 2 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.75.5" score="1" C-ORDER="169">
+ <did>
+ <container label="Box" type="Box">100</container>
+ <unitid>Project number: 171</unitid>
+ <unittitle>No address, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 4 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.75.6" score="1" C-ORDER="170">
+ <did>
+ <container label="Box" type="Box">101</container>
+ <unitid>Project number: 171</unitid>
+ <unittitle>No address, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 5 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.75.7" score="1" C-ORDER="171">
+ <did>
+ <container label="Box" type="Box">101</container>
+ <unitid>Project number: 171</unitid>
+ <unittitle>No address, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 6 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.75.8" score="1" C-ORDER="172">
+ <did>
+ <container label="Box" type="Box">101</container>
+ <unitid>Project number: 171</unitid>
+ <unittitle>No address, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 3 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.75.9" score="1" C-ORDER="173">
+ <did>
+ <container label="Box" type="Box">108</container>
+ <unitid>Project number: 172</unitid>
+ <unittitle>No address, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 3 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.75.10" score="1" C-ORDER="174">
+ <did>
+ <container label="Box" type="Box">98</container>
+ <unitid>Project number: 177</unitid>
+ <unittitle>No address, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 2 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.75.11" score="1" C-ORDER="175">
+ <did>
+ <container label="Box" type="Box">95</container>
+ <unitid>Project number: 179</unitid>
+ <unittitle>No address, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 19 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.75.12" score="1" C-ORDER="176">
+ <did>
+ <container label="Box" type="Box">94</container>
+ <unitid>Project number: 180</unitid>
+ <unittitle>Building plans 741 S. Pacific Avenue, San Pedro, <unitdate calendar="gregorian" era="ce">1959.</unitdate></unittitle>
+ <physdesc> 4 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.75.13" score="1" C-ORDER="177">
+ <did>
+ <container label="Box" type="Box">85</container>
+ <unitid>Project number: 189</unitid>
+ <unittitle>No address. Girard, California, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 2 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.75.14" score="1" C-ORDER="178">
+ <did>
+ <container label="Box" type="Box">86</container>
+ <unitid>Project number: 189</unitid>
+ <unittitle>Oregon Street &amp; Cortez Street, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 4 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.75.15" score="1" C-ORDER="179">
+ <did>
+ <container label="Box" type="Box">86</container>
+ <unitid>Project number: 189</unitid>
+ <unittitle>724 S. Spring Street, Office for Corporation Building, <unitdate calendar="gregorian" era="ce">1952.</unitdate></unittitle>
+ <physdesc> 5 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.75.16" score="1" C-ORDER="180">
+ <did>
+ <container label="Box" type="Box">81</container>
+ <unitid>Project number: 191</unitid>
+ <unittitle>Apartment structure, 915 S. Hobart, no city, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 1 item.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.76" score="1" C-ORDER="181">
+ <did>
+ <unittitle>Nollenburger and Bennati</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.76.2" score="1" C-ORDER="182">
+ <did>
+ <container label="Box" type="Box">78</container>
+ <unitid>Project number: 193</unitid>
+ <unittitle>Lot 5, section 3, N. Line, Tract 2608, Burbank, <unitdate calendar="gregorian" era="ce">1951.</unitdate></unittitle>
+ <physdesc> 11 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.77" score="1" C-ORDER="183">
+ <did>
+ <unittitle>Papaleo, Mr./Mrs. A.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.77.2" score="1" C-ORDER="184">
+ <did>
+ <container label="Box" type="Box">87</container>
+ <unitid>Project number: 188</unitid>
+ <unittitle>6640 Whitley Terrace, Los Angeles, <unitdate calendar="gregorian" era="ce">1950.</unitdate></unittitle>
+ <physdesc> 13 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.78" score="1" C-ORDER="185">
+ <did>
+ <unittitle>Parker, Mr./Mrs. Haswell</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.78.2" score="1" C-ORDER="186">
+ <did>
+ <container label="Box" type="Box">84</container>
+ <unitid>Project number: 183</unitid>
+ <unittitle>Lot 2, Block 1373, Tract 6889, Palos Verdes Estates, <unitdate calendar="gregorian" era="ce">1947.</unitdate></unittitle>
+ <physdesc> 7 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.79" score="1" C-ORDER="187">
+ <did>
+ <unittitle>Peha, Dr./Mrs. L.J.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.79.2" score="1" C-ORDER="188">
+ <did>
+ <container label="Box" type="Box">102</container>
+ <unitid>Project number: 170</unitid>
+ <unittitle>1915 Durango Avenue, Los Angeles, <unitdate calendar="gregorian" era="ce">1951.</unitdate></unittitle>
+ <physdesc> 8 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.79.3" score="1" C-ORDER="189">
+ <did>
+ <container label="Box" type="Box">107</container>
+ <unitid>Project number: 172</unitid>
+ <unittitle>1915 Durango Avenue, Los Angeles, <unitdate calendar="gregorian" era="ce">1946.</unitdate></unittitle>
+ <physdesc> 6 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.80" score="1" C-ORDER="190">
+ <did>
+ <unittitle>Prosser, Mr./Mrs. W.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.80.2" score="1" C-ORDER="191">
+ <did>
+ <container label="Box" type="Box">81</container>
+ <unitid>Project number: 191</unitid>
+ <unittitle>Lot 31, Tract no. 1088, Rodeo Drive, Sunny Hills, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 1 item.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.81" score="1" C-ORDER="192">
+ <did>
+ <unittitle>Reps, Mr. Paul</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.81.2" score="1" C-ORDER="193">
+ <did>
+ <container label="Box" type="Box">108</container>
+ <unitid>Project number: 172</unitid>
+ <unittitle>Lot 87, tract 5216 Montrose, Parkdale Place, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 2 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.82" score="1" C-ORDER="194">
+ <did>
+ <unittitle>Richards, A.J.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.82.2" score="1" C-ORDER="195">
+ <did>
+ <container label="Box" type="Box">100</container>
+ <unitid>Project number: 171</unitid>
+ <unittitle>No address. Van Pelt Avenue and Silver Lake, Los Angeles, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 4 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.83" score="1" C-ORDER="196">
+ <did>
+ <unittitle>Robinson, Miss Ann</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.83.2" score="1" C-ORDER="197">
+ <did>
+ <container label="Box" type="Box">102</container>
+ <unitid>Project number: 170</unitid>
+ <unittitle>2280 Ronda Vista Drive, Los Angeles, <unitdate calendar="gregorian" era="ce">1936.</unitdate></unittitle>
+ <physdesc> 8 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.83.3" score="1" C-ORDER="198">
+ <did>
+ <container label="Box" type="Box">103</container>
+ <unitid>Project number: 170</unitid>
+ <unittitle>2280 Ronda Vista Drive, Los Angeles, <unitdate calendar="gregorian" era="ce">1936.</unitdate></unittitle>
+ <physdesc> 3 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.84" score="1" C-ORDER="199">
+ <did>
+ <unittitle>Rosen, Mr./Mrs. Louis</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.84.2" score="1" C-ORDER="200">
+ <did>
+ <container label="Box" type="Box">104</container>
+ <unitid>Project number: 167</unitid>
+ <unittitle>No address. Mesa Drive, Palm Springs, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 5 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.84.3" score="1" C-ORDER="201">
+ <did>
+ <container label="Box" type="Box">98</container>
+ <unitid>Project number: 177</unitid>
+ <unittitle>1410 Canyon Drive, Palm Springs, <unitdate calendar="gregorian" era="ce">1950.</unitdate></unittitle>
+ <physdesc> 8 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.85" score="1" C-ORDER="202">
+ <did>
+ <unittitle>Rubin, Mr./Mrs. Irving</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.85.2" score="1" C-ORDER="203">
+ <did>
+ <container label="Box" type="Box">87</container>
+ <unitid>Project number:  87</unitid>
+ <unittitle>2354 Beverly Glen Boulevard, Los Angeles, <unitdate calendar="gregorian" era="ce">1947.</unitdate></unittitle>
+ <physdesc> 12 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.86" score="1" C-ORDER="204">
+ <did>
+ <unittitle>Salter, Mr. S.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.86.2" score="1" C-ORDER="205">
+ <did>
+ <container label="Box" type="Box">83</container>
+ <unitid>Project number: 183</unitid>
+ <unittitle>No address. Palm Springs, <unitdate calendar="gregorian" era="ce">1947.</unitdate></unittitle>
+ <physdesc> 4 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.87" score="1" C-ORDER="206">
+ <did>
+ <unittitle>Sample, Mr./Mrs. L.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.87.2" score="1" C-ORDER="207">
+ <did>
+ <container label="Box" type="Box">100</container>
+ <unitid>Project number: 171</unitid>
+ <unittitle>1435 Roosevelt Street, Pasadena, <unitdate calendar="gregorian" era="ce">1937.</unitdate></unittitle>
+ <physdesc> 6 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.88" score="1" C-ORDER="208">
+ <did>
+ <unittitle>Saturensky, Mr./Mrs. George</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.88.2" score="1" C-ORDER="209">
+ <did>
+ <container label="Box" type="Box">92</container>
+ <unitid>Project number: 175</unitid>
+ <unittitle>404 Mavis Drive, Lot 151, Tract 5396, Los Angeles, <unitdate calendar="gregorian" era="ce">1946.</unitdate></unittitle>
+ <physdesc> 4 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.89" score="1" C-ORDER="210">
+ <did>
+ <unittitle>Schleicher, Mr./Mrs. William P.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.89.2" score="1" C-ORDER="211">
+ <did>
+ <container label="Box" type="Box">87</container>
+ <unitid>Project number: 188</unitid>
+ <unittitle>Flintridge, Part of Lot 81, Tract 1381, <unitdate calendar="gregorian" era="ce">1948.</unitdate></unittitle>
+ <physdesc> 9 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.90" score="1" C-ORDER="212">
+ <did>
+ <unittitle>Schnitger, Mr./Mrs. H.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.90.2" score="1" C-ORDER="213">
+ <did>
+ <container label="Box" type="Box">82</container>
+ <unitid>Project number: 192</unitid>
+ <unittitle>7044 7th Avenue, Los Angeles, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 8 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.91" score="1" C-ORDER="214">
+ <did>
+ <unittitle>Schwass, Mr./Mrs. William F.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.91.2" score="1" C-ORDER="215">
+ <did>
+ <container label="Box" type="Box">99</container>
+ <unitid>Project number: 168</unitid>
+ <unittitle>5218 Windermere Avenue, Eagle Rock, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 9 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.92" score="1" C-ORDER="216">
+ <did>
+ <unittitle>Sigal, Mr. J.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.92.2" score="1" C-ORDER="217">
+ <did>
+ <container label="Box" type="Box">94</container>
+ <unitid>Project number: 180</unitid>
+ <unittitle>601 N. Rexford Drive, Beverly Hills, <unitdate calendar="gregorian" era="ce">1959.</unitdate></unittitle>
+ <physdesc> 2 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.93" score="1" C-ORDER="218">
+ <did>
+ <unittitle>Smith, Mr./Mrs. Cartwright</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.93.2" score="1" C-ORDER="219">
+ <did>
+ <container label="Box" type="Box">76</container>
+ <unitid>Project number: 187</unitid>
+ <unittitle>No address. Garden Grove, <unitdate calendar="gregorian" era="ce">1945.</unitdate></unittitle>
+ <physdesc> 4 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.94" score="1" C-ORDER="220">
+ <did>
+ <unittitle>Speare, W.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.94.2" score="1" C-ORDER="221">
+ <did>
+ <container label="Box" type="Box">100</container>
+ <unitid>Project number: 171</unitid>
+ <unittitle>No address. Girard, California, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 4 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.95" score="1" C-ORDER="222">
+ <did>
+ <unittitle>Stack, Mr./Mrs. William</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.95.2" score="1" C-ORDER="223">
+ <did>
+ <container label="Box" type="Box">104</container>
+ <unitid>Project number: 167</unitid>
+ <unittitle>Portion Kinneloa Ranch, 3101 Clarmeya Road, no city, <unitdate calendar="gregorian" era="ce">1948.</unitdate></unittitle>
+ <physdesc> 13 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.96" score="1" C-ORDER="224">
+ <did>
+ <unittitle> Stone, Mr./Mrs. J.R.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.96.2" score="1" C-ORDER="225">
+ <did>
+ <container label="Box" type="Box">82</container>
+ <unitid>Project number: 192</unitid>
+ <unittitle>No address, <unitdate calendar="gregorian" era="ce">1941.</unitdate></unittitle>
+ <physdesc> 3 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.96.3" score="1" C-ORDER="226">
+ <did>
+ <container label="Box" type="Box">102</container>
+ <unitid>Project number: 170</unitid>
+ <unittitle>420 7th Street, Santa Monica, <unitdate calendar="gregorian" era="ce">1948.</unitdate></unittitle>
+ <physdesc> 13 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.97" score="1" C-ORDER="227">
+ <did>
+ <unittitle>Sundberg, J.P.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.97.2" score="1" C-ORDER="228">
+ <did>
+ <container label="Box" type="Box">98</container>
+ <unitid>Project number: 177</unitid>
+ <unittitle>No address. La Canada, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 1 item.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.98" score="1" C-ORDER="229">
+ <did>
+ <unittitle>Swartz, Mr./Mrs. Herbert</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.98.2" score="1" C-ORDER="230">
+ <did>
+ <container label="Box" type="Box">87</container>
+ <unitid>Project number: 188</unitid>
+ <unittitle>4321 Litchfield, Illinois, <unitdate calendar="gregorian" era="ce">1968.</unitdate></unittitle>
+ <physdesc> 2 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.99" score="1" C-ORDER="231">
+ <did>
+ <unittitle>Terril, Mr./Mrs. H.B.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.99.2" score="1" C-ORDER="232">
+ <did>
+ <container label="Box" type="Box">96</container>
+ <unitid>Project number: 178</unitid>
+ <unittitle>No address. Los Angeles, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 12 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.99.3" score="1" C-ORDER="233">
+ <did>
+ <container label="Box" type="Box">93</container>
+ <unitid>Project number: 180</unitid>
+ <unittitle>Lots 388 and 389, Tract 849, Tract 849, Laguna, <unitdate calendar="gregorian" era="ce">1950.</unitdate></unittitle>
+ <physdesc> 5 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.100" score="1" C-ORDER="234">
+ <did>
+ <unittitle>Thomson, Walter J. Company</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.100.2" score="1" C-ORDER="235">
+ <did>
+ <container label="Box" type="Box">93</container>
+ <unitid>Project number: 180</unitid>
+ <unittitle>490 E. Green Street, Pasadena, <unitdate calendar="gregorian" era="ce">1938.</unitdate></unittitle>
+ <physdesc> 13 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.100.3" score="1" C-ORDER="236">
+ <did>
+ <container label="Box" type="Box">81</container>
+ <unitid>Project number: 191</unitid>
+ <unittitle>Medical Center Building, 490 Green Street, Pasadena, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 1 item.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.101" score="1" C-ORDER="237">
+ <did>
+ <unittitle>Trygstad, Mr./Mrs.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.101.2" score="1" C-ORDER="238">
+ <did>
+ <container label="Box" type="Box">92</container>
+ <unitid>Project number: 175</unitid>
+ <unittitle>Lot 94, Tract 2063, N. Roosevelt Avenue, no city, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 4 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.102" score="1" C-ORDER="239">
+ <did>
+ <unittitle>Tyler, Mr.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.102.2" score="1" C-ORDER="240">
+ <did>
+ <container label="Box" type="Box">97</container>
+ <unitid>Project number: 178</unitid>
+ <unittitle>No address. Beverly Hills, <unitdate calendar="gregorian" era="ce">1927.</unitdate></unittitle>
+ <physdesc> 14 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.103" score="1" C-ORDER="241">
+ <did>
+ <unittitle>Tyson, Mr./Mrs. Leo</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.103.2" score="1" C-ORDER="242">
+ <did>
+ <container label="Box" type="Box">106</container>
+ <unitid>Project number: 174</unitid>
+ <unittitle>2876 Benedict Canyon Drive, Los Angeles, <unitdate calendar="gregorian" era="ce">1946.</unitdate></unittitle>
+ <physdesc> 7 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.104" score="1" C-ORDER="243">
+ <did>
+ <unittitle>Veissi, J.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.104.2" score="1" C-ORDER="244">
+ <did>
+ <container label="Box" type="Box">108</container>
+ <unitid>Project number: 172</unitid>
+ <unittitle>13600 Mulholland Drive, no city, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 3 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.104.3" score="1" C-ORDER="245">
+ <did>
+ <container label="Box" type="Box">90</container>
+ <unitid label="Project number"/>
+ <unittitle>Lot 7, block N3 tract, Palm Desert, <unitdate calendar="gregorian" era="ce">1950.</unitdate></unittitle>
+ <physdesc> 16 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.104.4" score="1" C-ORDER="246">
+ <did>
+ <container label="Box" type="Box">90</container>
+ <unitid>Project number: 176</unitid>
+ <unittitle>13649 Mulholland Drive, Los Angeles, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 9 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.104.5" score="1" C-ORDER="247">
+ <did>
+ <container label="Box" type="Box">90</container>
+ <unitid>Project number: 176</unitid>
+ <unittitle>No address. Montecito, <unitdate calendar="gregorian" era="ce">1956.</unitdate></unittitle>
+ <physdesc> 1 item.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.104.6" score="1" C-ORDER="248">
+ <did>
+ <container label="Box" type="Box">90</container>
+ <unitid>Project number: 176</unitid>
+ <unittitle>No address. Golden Rod Lane, Palm Desert, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 2 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.104.7" score="1" C-ORDER="249">
+ <did>
+ <container label="Box" type="Box">90</container>
+ <unitid>Project number: 176</unitid>
+ <unittitle>No address, <unitdate calendar="gregorian" era="ce">1944.</unitdate></unittitle>
+ <physdesc> 3 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.104.8" score="1" C-ORDER="250">
+ <did>
+ <container label="Box" type="Box">90</container>
+ <unitid>Project number: 176</unitid>
+ <unittitle>13671 Mulholland, no city, <unitdate calendar="gregorian" era="ce">1954.</unitdate></unittitle>
+ <physdesc> 10 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.104.9" score="1" C-ORDER="251">
+ <did>
+ <container label="Box" type="Box">91</container>
+ <unitid>Project number: 176</unitid>
+ <unittitle>1959 Las Tunas Drive, Santa Barbara, <unitdate calendar="gregorian" era="ce">1954.</unitdate></unittitle>
+ <physdesc> 24 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.104.10" score="1" C-ORDER="252">
+ <did>
+ <container label="Box" type="Box">85</container>
+ <unitid>Project number: 189</unitid>
+ <unittitle>4247 Via Padova, Padua Hills, Claremont, <unitdate calendar="gregorian" era="ce">1958.</unitdate></unittitle>
+ <physdesc> 14 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.104.11" score="1" C-ORDER="253">
+ <did>
+ <container label="Box" type="Box">85</container>
+ <unitid>Project number: 189</unitid>
+ <unittitle>No address. Palm Desert, <unitdate calendar="gregorian" era="ce">1957.</unitdate></unittitle>
+ <physdesc> 7 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.104.12" score="1" C-ORDER="254">
+ <did>
+ <container label="Box" type="Box">86</container>
+ <unitid>Project number: 189</unitid>
+ <unittitle>1529 Las Tunas Road, Santa Barbara, <unitdate calendar="gregorian" era="ce">1954.</unitdate></unittitle>
+ <physdesc> 1 item.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.104.13" score="1" C-ORDER="255">
+ <did>
+ <container label="Box" type="Box">79</container>
+ <unitid>Project number: 193</unitid>
+ <unittitle>1529 Las Tunas Road, Santa Barbara, <unitdate calendar="gregorian" era="ce">1949.</unitdate></unittitle>
+ <physdesc> 30 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.104.14" score="1" C-ORDER="256">
+ <did>
+ <container label="Box" type="Box">79</container>
+ <unitid>Project number: 193</unitid>
+ <unittitle>845 San Ysidro Lane, Montecito, <unitdate calendar="gregorian" era="ce">1956.</unitdate></unittitle>
+ <physdesc> 7 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.105" score="1" C-ORDER="257">
+ <did>
+ <unittitle>Ware, Miss Ruth Lillian</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.105.2" score="1" C-ORDER="258">
+ <did>
+ <container label="Box" type="Box">99</container>
+ <unitid>Project number: 102</unitid>
+ <unittitle>4826 N. Carmel Road, La Canada, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 6 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.106" score="1" C-ORDER="259">
+ <did>
+ <unittitle>Will, Mr./Mrs. A.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.106.2" score="1" C-ORDER="260">
+ <did>
+ <container label="Box" type="Box">86</container>
+ <unitid>Project number: 189</unitid>
+ <unittitle>No address. Los Angeles, <unitdate calendar="gregorian" era="ce">1955.</unitdate></unittitle>
+ <physdesc> 2 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.107" score="1" C-ORDER="261">
+ <did>
+ <unittitle>Winfield Pottery</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.107.2" score="1" C-ORDER="262">
+ <did>
+ <container label="Box" type="Box">81</container>
+ <unitid>Project number: 141</unitid>
+ <unittitle>150 W. Union, Pasadena, <unitdate calendar="gregorian" era="ce">1948.</unitdate></unittitle>
+ <physdesc> 2 items.</physdesc>
+ </did>
+ </c03>
+ <c03 level="item" id="c03-1.8.6.2.107.3" score="1" C-ORDER="263">
+ <did>
+ <container label="Box" type="Box">96</container>
+ <unitid>Project number: 178</unitid>
+ <unittitle>No address. W. Walnut Street, Pasadena, <unitdate calendar="gregorian" era="ce">1948.</unitdate></unittitle>
+ <physdesc> 5 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.108" score="1" C-ORDER="264">
+ <did>
+ <unittitle>Young Ranch</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.108.2" score="1" C-ORDER="265">
+ <did>
+ <container label="Box" type="Box">81</container>
+ <unitid>Project number: 191</unitid>
+ <unittitle>No address. Napa Valley, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 1 item.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.109" score="1" C-ORDER="266">
+ <did>
+ <unittitle>Young, Mr./Mrs. Paul</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.109.2" score="1" C-ORDER="267">
+ <did>
+ <container label="Box" type="Box">81</container>
+ <unitid>Project number: 191</unitid>
+ <unittitle>No address. Napa Valley, California, <unitdate calendar="gregorian" era="ce">1951.</unitdate></unittitle>
+ <physdesc> 10 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.2.110" score="1" C-ORDER="268">
+ <did>
+ <unittitle>Zaret, J.</unittitle>
+ </did>
+ <c03 level="item" id="c03-1.8.6.2.110.2" score="1" C-ORDER="269">
+ <did>
+ <container label="Box" type="Box">107</container>
+ <unitid>Project number: 176</unitid>
+ <unittitle>No address, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 5 items.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ </c01>
+ <c01 level="series" id="c01-1.8.6.3" score="1" C-ORDER="270">
+ <did>
+ <unittitle>Photographs</unittitle>
+ </did>
+ <c02 level="file" id="c02-1.8.6.3.2" score="1" C-ORDER="271">
+ <did>
+ <container label="Box" type="Box"> 42</container>
+ <unittitle>Project numbers: 512-549,551-568.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.3.3" score="1" C-ORDER="272">
+ <did>
+ <container label="Box" type="Box"> 43</container>
+ <unittitle>Project numbers: 294-303,314-332,398-417,428-432,449-454.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.3.4" score="1" C-ORDER="273">
+ <did>
+ <container label="Box" type="Box"> 44</container>
+ <unittitle>Project numbers: 304-313,333-334,374-380,396-397,418-427,455,466-478,681.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.3.5" score="1" C-ORDER="274">
+ <did>
+ <container label="Box" type="Box"> 45</container>
+ <unittitle>Project numbers: 484-510,667,682,696.</unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="series" id="c01-1.8.6.4" score="1" C-ORDER="275">
+ <did>
+ <unittitle>Drawings</unittitle>
+ </did>
+ <c02 level="file" id="c02-1.8.6.4.2" score="1" C-ORDER="276">
+ <did>
+ <container label="Box" type="Box"> 46</container>
+ <unittitle>Project numbers: 201-216,220,261-293.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.4.3" score="1" C-ORDER="277">
+ <did>
+ <container label="Box" type="Box"> 47</container>
+ <unittitle>Project numbers: 241-260,569-572 contains Charcoal drawings, 574.</unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="series" id="c01-1.8.6.5" score="1" C-ORDER="278">
+ <did>
+ <unittitle>Plans</unittitle>
+ </did>
+ <c02 level="file" id="c02-1.8.6.5.2" score="1" C-ORDER="279">
+ <did>
+ <container label="Box" type="Box"> 54</container>
+ <unittitle>Project numbers: 598,601,609,623-624,666,685,699.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.5.3" score="1" C-ORDER="280">
+ <did>
+ <container label="Box" type="Box"> 57</container>
+ <unittitle>Project numbers: 131-135.</unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="series" id="c01-1.8.6.6" score="1" C-ORDER="281">
+ <did>
+ <unittitle>Renderings</unittitle>
+ </did>
+ <c02 level="file" id="c02-1.8.6.6.2" score="1" C-ORDER="282">
+ <did>
+ <container label="Box" type="Box"> 48</container>
+ <unittitle>Project numbers: 586-597,641-651.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.6.3" score="1" C-ORDER="283">
+ <did>
+ <container label="Box" type="Box"> 49</container>
+ <unittitle>Project numbers: 575,599-600,602-606-608,610-614.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.6.4" score="1" C-ORDER="284">
+ <did>
+ <container label="Box" type="Box"> 50</container>
+ <unittitle>Project numbers: 615-622,625-628,630.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.6.5" score="1" C-ORDER="285">
+ <did>
+ <container label="Box" type="Box"> 51</container>
+ <unittitle>Project numbers: 652-659,661-665.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.6.6" score="1" C-ORDER="286">
+ <did>
+ <container label="Box" type="Box"> 52</container>
+ <unittitle>Project numbers: 217 ,511 ,550,576-585,632-639,678-679,683-684,693.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.6.7" score="1" C-ORDER="287">
+ <did>
+ <container label="Box" type="Box"> 53</container>
+ <unittitle>Project numbers: 219,221-239.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.6.8" score="1" C-ORDER="288">
+ <did>
+ <container label="Box" type="Box"> 55</container>
+ <unittitle>Project numbers: 335-374.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.6.9" score="1" C-ORDER="289">
+ <did>
+ <container label="Box" type="Box"> 56</container>
+ <unittitle>Project numbers: 194-200.</unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="series" id="c01-1.8.6.7" score="1" C-ORDER="290">
+ <did>
+ <unittitle>Rolled Plans</unittitle>
+ </did>
+ <c02 level="file" id="c02-1.8.6.7.2" score="1" C-ORDER="291">
+ <did>
+ <container label="Box" type="Box"> 1</container>
+ <unittitle>Project numbers: 149 ,150.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.3" score="1" C-ORDER="292">
+ <did>
+ <container label="Box" type="Box"> 2</container>
+ <unittitle>Project numbers: 146,148.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.4" score="1" C-ORDER="293">
+ <did>
+ <container label="Box" type="Box"> 3</container>
+ <unittitle>Project numbers: 147,160.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.5" score="1" C-ORDER="294">
+ <did>
+ <container label="Box" type="Box"> 4</container>
+ <unittitle>Project numbers: 68,156-159.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.6" score="1" C-ORDER="295">
+ <did>
+ <container label="Box" type="Box"> 5</container>
+ <unittitle>Project numbers: 65-67,69,123.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.7" score="1" C-ORDER="296">
+ <did>
+ <container label="Box" type="Box"> 6</container>
+ <unittitle>Project numbers: 121-122,124-125.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.8" score="1" C-ORDER="297">
+ <did>
+ <container label="Box" type="Box"> 7</container>
+ <unittitle>Project numbers: 82,84,96.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.9" score="1" C-ORDER="298">
+ <did>
+ <container label="Box" type="Box"> 8</container>
+ <unittitle>Project numbers: 29,77,79,97.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.10" score="1" C-ORDER="299">
+ <did>
+ <container label="Box" type="Box"> 9</container>
+ <unittitle>Project numbers: 78,80,81.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.11" score="1" C-ORDER="300">
+ <did>
+ <container label="Box" type="Box"> 10</container>
+ <unittitle>Project numbers: 57-61,137-141.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.12" score="1" C-ORDER="301">
+ <did>
+ <container label="Box" type="Box"> 11</container>
+ <unittitle>Project numbers: 20,21,23.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.13" score="1" C-ORDER="302">
+ <did>
+ <container label="Box" type="Box"> 12</container>
+ <unittitle>Project numbers: 55,56 ,62-64.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.14" score="1" C-ORDER="303">
+ <did>
+ <container label="Box" type="Box"> 13</container>
+ <unittitle>Project numbers: 50-54.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.15" score="1" C-ORDER="304">
+ <did>
+ <container label="Box" type="Box"> 14</container>
+ <unittitle>Project numbers: 27,28 ,76,85.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.16" score="1" C-ORDER="305">
+ <did>
+ <container label="Box" type="Box"> 15</container>
+ <unittitle>Project numbers: 26,83.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.17" score="1" C-ORDER="306">
+ <did>
+ <container label="Box" type="Box"> 16</container>
+ <unittitle>Project numbers: 24,25,41,44.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.18" score="1" C-ORDER="307">
+ <did>
+ <container label="Box" type="Box"> 17</container>
+ <unittitle>Project numbers: 31,33,42,43.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.19" score="1" C-ORDER="308">
+ <did>
+ <container label="Box" type="Box"> 18</container>
+ <unittitle>Project numbers: 32,34,35.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.20" score="1" C-ORDER="309">
+ <did>
+ <container label="Box" type="Box"> 19</container>
+ <unittitle>Project numbers: 102,103,109,115.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.21" score="1" C-ORDER="310">
+ <did>
+ <container label="Box" type="Box"> 20</container>
+ <unittitle>Project numbers: 104,105,108.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.22" score="1" C-ORDER="311">
+ <did>
+ <container label="Box" type="Box"> 21</container>
+ <unittitle>Project numbers: 106,107.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.23" score="1" C-ORDER="312">
+ <did>
+ <container label="Box" type="Box"> 22</container>
+ <unittitle>Project numbers: 110-112.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.24" score="1" C-ORDER="313">
+ <did>
+ <container label="Box" type="Box"> 23</container>
+ <unittitle>Project numbers: 72,73,113,114.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.25" score="1" C-ORDER="314">
+ <did>
+ <container label="Box" type="Box"> 24</container>
+ <unittitle>Project numbers: 70,71,74,87,90.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.26" score="1" C-ORDER="315">
+ <did>
+ <container label="Box" type="Box"> 25</container>
+ <unittitle>Project numbers: 46,47,49,86,88,89.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.27" score="1" C-ORDER="316">
+ <did>
+ <container label="Box" type="Box"> 26</container>
+ <unittitle>Project numbers: 48.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.28" score="1" C-ORDER="317">
+ <did>
+ <container label="Box" type="Box"> 27</container>
+ <unittitle>Project numbers: 91-95.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.29" score="1" C-ORDER="318">
+ <did>
+ <container label="Box" type="Box"> 28</container>
+ <unittitle>Project numbers: 97-99.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.30" score="1" C-ORDER="319">
+ <did>
+ <container label="Box" type="Box"> 28</container>
+ <unittitle>Project numbers: 101- .</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.31" score="1" C-ORDER="320">
+ <did>
+ <container label="Box" type="Box"> 29</container>
+ <unittitle>Project numbers: 142-145.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.32" score="1" C-ORDER="321">
+ <did>
+ <container label="Box" type="Box"> 30</container>
+ <unittitle>Project numbers: 8-12.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.33" score="1" C-ORDER="322">
+ <did>
+ <container label="Box" type="Box"> 31</container>
+ <unittitle>Project numbers: 16 ,19,686-690.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.34" score="1" C-ORDER="323">
+ <did>
+ <container label="Box" type="Box"> 32</container>
+ <unittitle>Project numbers: 2-5,15-17.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.35" score="1" C-ORDER="324">
+ <did>
+ <container label="Box" type="Box"> 33</container>
+ <unittitle>Project numbers: 1,6,8,13,14.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.36" score="1" C-ORDER="325">
+ <did>
+ <container label="Box" type="Box"> 34</container>
+ <unittitle>Project numbers: 30,36,38,39.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.37" score="1" C-ORDER="326">
+ <did>
+ <container label="Box" type="Box"> 35</container>
+ <unittitle>Project numbers: 37.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.38" score="1" C-ORDER="327">
+ <did>
+ <container label="Box" type="Box"> 36</container>
+ <unittitle>Project numbers: 127-130.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.39" score="1" C-ORDER="328">
+ <did>
+ <container label="Box" type="Box"> 37</container>
+ <unittitle>Project numbers: 117-120.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.40" score="1" C-ORDER="329">
+ <did>
+ <container label="Box" type="Box"> 38</container>
+ <unittitle>Project numbers: 151-153,155,691,695.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.41" score="1" C-ORDER="330">
+ <did>
+ <container label="Box" type="Box"> 39</container>
+ <unittitle>Project numbers: 154,162,164.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.42" score="1" C-ORDER="331">
+ <did>
+ <container label="Box" type="Box"> 40</container>
+ <unittitle>Project numbers: 161,165.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.43" score="1" C-ORDER="332">
+ <did>
+ <container label="Box" type="Box"> 72</container>
+ <unittitle>Project numbers: 126,166,692.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.6.7.44" score="1" C-ORDER="333">
+ <did>
+ <container label="Box" type="Box"> 73</container>
+ <unittitle>Project numbers: 116 Palm Springs Biltmore (Also numbered 377),163,694.</unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="series" id="c01-1.8.6.8" score="1" C-ORDER="334">
+ <did>
+ <unittitle>Unsorted Papers</unittitle>
+ </did>
+ <c02 level="file" id="c02-1.8.6.8.2" score="1" C-ORDER="335">
+ <did>
+ <container label="Boxes" type="Box">58-70</container>
+ <unittitle>Unsorted papers.</unittitle>
+ </did>
+ </c02>
+ </c01>
+ </dsc>
+ </archdesc>
+</ead>
