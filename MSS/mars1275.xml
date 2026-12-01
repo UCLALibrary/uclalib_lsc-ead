@@ -1,0 +1,2119 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ead>
+ 
+ 
+ 
+ 
+ 
+ <eadheader repositoryencoding="iso15511" countryencoding="iso3166-1" dateencoding="iso8601" scriptencoding="iso15924" audience="internal" langencoding="iso639-2b" findaidstatus="unverified-full-draft"><eadid xmlns:cdlpath="http://www.cdlib.org/path/" countrycode="us" identifier="ark:/13030/kt7t1nc9tr" mainagencycode="CLU-SC" publicid="PUBLIC &quot;-//University of California, Los Angeles::Library::Dept. of Special Collections//TEXT (US::CLU-SC::1275::Jacob Marschak Papers)//EN&quot; &quot;mars1275.xml&quot;" cdlpath:parent="ark:/13030/tf129008pn" cdlpath:grandparent="ark:/13030/tf8z09p95s">mars1275.xml</eadid><filedesc>
+ <titlestmt>
+ <titleproper>Finding Aid of the Jacob Marschak Papers</titleproper><titleproper type="filing">Marschak (Jacob) Papers</titleproper>
+ <author>Processed by Manuscripts Division staff</author>
+ </titlestmt>
+ <publicationstmt>
+ <date calendar="gregorian" era="ce">© 2004</date>
+ <p>The Regents of the University of California. All rights reserved.</p>
+ </publicationstmt>
+ </filedesc><profiledesc>
+ <creation>Machine-readable finding aid created by ByteManagers using OAC finding aid conversion service specifications. Machine-readable finding aid derived from in-house paper finding aid.
+Date of source: <date calendar="gregorian" era="ce"/></creation>
+ <langusage>
+ <language>English</language>
+ </langusage>
+ </profiledesc><revisiondesc>
+ <change>
+ <date calendar="gregorian" era="ce" normal="20040323">March 23, 2004</date>
+ <item>PUBLIC "-//University of California, Los Angeles::Library::Dept. of Special Collections//TEXT (US::CLU-SC::1275::Jacob Marschak Papers)//EN" "mars1275.xml" converted from EAD 1.0 to 2002 by v1to02.cdl.xsl (2004-09-16).</item>
+ </change>
+ </revisiondesc></eadheader>
+ <frontmatter>
+ <titlepage>
+ <titleproper>Finding Aid of the Jacob Marschak Papers</titleproper>
+ <publisher>UCLA Library, Department of Special Collections
+<lb/>Manuscripts Division<lb/><extptr linktype="simple" actuate="onload" show="embed"/><lb/>Los Angeles, CA</publisher>
+ <list type="deflist">
+ <defitem>
+ <label>Processed by:</label>
+ <item>Manuscripts Division staff</item>
+ </defitem>
+ <defitem>
+ <label>Encoded by:</label>
+ <item>ByteManagers using OAC finding aid conversion service specifications</item>
+ </defitem>
+ <defitem>
+ <label>Encoding supervision and revision by:</label>
+ <item>Caroline Cubé</item>
+ </defitem>
+ </list>
+ <p>© 2004 The Regents of the University of California. All rights reserved.</p>
+ </titlepage>
+ </frontmatter>
+ <archdesc level="collection" id="archdesc-1.3">
+ <did id="did-1.8.1">
+ <head>Descriptive Summary</head>
+ <unittitle label="Title">Jacob Marschak Papers, </unittitle>
+<unitdate calendar="gregorian" era="ce" type="inclusive" normal="1930/1980">1930-1980</unitdate>
+ <unitid label="Collection number" repositorycode="CLUSC" countrycode="US">1275</unitid>
+ <origination label="Creator" encodinganalog="100">
+ <persname source="lcnaf">Marschak, Jacob, 1898- </persname>
+ </origination>
+ <physdesc label="Extent" encodinganalog="300"><extent>198 boxes (99 linear ft.) </extent>
+<extent>5 oversize boxes</extent></physdesc>
+ <repository label="Repository">
+ <corpname source="lcnaf">University of California, Los Angeles. Library.
+Department of Special Collections.</corpname>
+ <address>
+ <addressline>Los Angeles, California 90095-1575</addressline>
+ </address>
+ </repository>
+ <abstract label="Abstract">Jacob Marschak (1898-1977) was a professor of economics and operations research at the UCLA Graduate School of Management (1960- ). He helped develop the information theory of economics and was a leading researcher in econometrics. The collection consists of Marschak's correspondence, manuscripts and working papers, reprints, notes and teaching materials.</abstract>
+ <physloc label="Physical location">Stored off-site at SRLF. Advance notice is required for access to the collection. Please contact the UCLA Library, Department of Special Collections Reference Desk for paging information.</physloc>
+ <langmaterial label="Language">
+ <language langcode="eng">English.</language>
+ </langmaterial>
+ </did>
+ <descgrp type="admininfo" id="descgrp-1.8.2">
+ <head>Administrative Information</head>
+ <accessrestrict encodinganalog="506">
+ <head>Restrictions on Access</head>
+ <p>COLLECTION STORED OFF-SITE AT SRLF: Advance notice required for access.</p>
+ </accessrestrict>
+ <userestrict encodinganalog="540">
+ <head>Restrictions on Use and Reproduction</head>
+ <p>Property rights to the physical object belong to the UCLA Library, Department of Special Collections. Literary rights, including copyright, are retained by the creators and their heirs. It is the responsibility of the researcher to determine who holds the copyright and pursue the
+copyright owner or his or her heir for permission to publish where The UC Regents do not hold the copyright.</p>
+ <p>Publication rights for all unpublished materials of Dr. Marschak in this collection are retained by his heirs, and their permission is required for publication.</p>
+ </userestrict>
+ <prefercite>
+ <head>Preferred Citation</head>
+ <p>[Identification of item], Jacob Marschak Papers (Collection 1275). Department of Special Collections, Charles E. Young Research Library, UCLA.</p>
+ </prefercite>
+<odd>
+<head>UCLA Catalog Record ID</head>
+<p> UCLA Catalog Record ID: <extref actuate="onrequest" show="new" href="http://catalog.library.ucla.edu/vwebv/holdingsInfo?bibId=4233370">4233370</extref></p>
+</odd>
+ <acqinfo encodinganalog="541">
+ <head>Provenance/Source of Acquisition</head>
+ <p>Gift of Dr. Ann Jernberg and Dr. Thomas Marschak, 1979.</p>
+ </acqinfo>
+ </descgrp>
+ <bioghist encodinganalog="545" id="bioghist-1.8.3">
+ <head>Biography</head>
+ <p>Marschak was born on July 23, 1898 in Kiev, Russia; attended the Technical Institute of Kiev, 1916-18, and the University of Berlin, 1919; received his doctorate at the University of Heidelberg in 1922; taught at Heidelberg, Oxford, the University of Chicago, and Yale University before becoming a professor of economics and operations research at the UCLA Graduate School of Management in 1960; helped develop the information theory of economics and was a leading researcher in econometrics; published books include <title linktype="simple">Economic theory of teams</title> (1972) and <title linktype="simple">Economic information, decision, and prediction: selected essays</title> (c1974); nominated several times for a Nobel Prize; he died on July 27, 1977 in Los Angeles.</p>
+ </bioghist>
+ <scopecontent encodinganalog="520" id="scopecontent-1.8.4">
+ <head>Scope and Content</head>
+ <p>Collection consists of correspondence, manuscripts and working papers, reprints, notes and teaching materials of economist and professor Jacob Marschak. Includes materials relating to the origin of modern econometrics and Germany during the Weimar Republic.</p>
+ </scopecontent>
+ <controlaccess id="controlaccess-1.8.5">
+ <head>Indexing Terms</head>
+ <p>The following terms have been used to index the description of this collection in the repository's online public access catalog.</p>
+ <controlaccess>
+ <head>Subjects</head>
+ <persname source="lcnaf" encodinganalog="600">Marschak, Jacob, 1898- --Archives.</persname>
+ <corpname source="lcnaf" encodinganalog="610">University of California, Los Angeles. Graduate School of Management--Faculty--Archival resources.</corpname>
+ <occupation source="lcsh" encodinganalog="650">Economists--United States--Archival resources.</occupation>
+ <subject source="lcsh" encodinganalog="650">Information theory in economics.</subject>
+ </controlaccess>
+ <controlaccess>
+ <head>Genres and Forms of Material</head>
+ <genreform source="aat" encodinganalog="655">Manuscripts for publication.</genreform>
+ </controlaccess>
+ </controlaccess>
+ <dsc type="in-depth" id="dsc-1.8.6" score="2" C-ORDER="1" MAX-C-ORDER="369">
+ <head>Container List</head>
+ <note>
+ <p>Note: Publication rights for all unpublished materials of Dr. Marschak in this collection are retained by his heirs, and their permission is required for publication.</p>
+ </note>
+ <c01 id="c01-1.3.6.3" level="series" score="2" C-ORDER="3">
+ <did>
+ <container type="Box" label="Boxes">1-66</container>
+ <unittitle>Research and Printed Materials</unittitle>
+ </did>
+ <scopecontent>
+ <p>(Not by Jacob Marschak, 66 mostly found in several sequences, alphabetically by author)</p>
+ </scopecontent>
+ <c02 level="file" id="c02-1.3.6.3.3" score="1" C-ORDER="5">
+ <did>
+ <container type="Box" label="Box">1</container>
+ <unittitle>A - D.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.3.4" score="1" C-ORDER="6">
+ <did>
+ <container type="Box" label="Box">2</container>
+ <unittitle>E - S.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.3.5" score="1" C-ORDER="7">
+ <did>
+ <container type="Box" label="Box">3</container>
+ <unittitle>A - D.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.3.6" score="1" C-ORDER="8">
+ <did>
+ <container type="Box" label="Box">3</container>
+ <unittitle>T - Z.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.3.7" score="2" C-ORDER="9">
+ <did>
+ <container type="Box" label="Box">4</container>
+ <unittitle>A - B.</unittitle>
+ </did>
+ <scopecontent>
+ <p>Includes some notes and correspondence.</p>
+ </scopecontent>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.3.8" score="2" C-ORDER="11">
+ <did>
+ <container type="Box" label="Box">5</container>
+ <unittitle>C - E.</unittitle>
+ </did>
+ <scopecontent>
+ <p>Includes a ringbinder of correspondence with Morris de Groot. <unitdate calendar="gregorian" era="ce">1959-1963.</unitdate></p>
+ </scopecontent>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.3.9" score="1" C-ORDER="13">
+ <did>
+ <container type="Box" label="Box">6</container>
+ <unittitle>F - L.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.3.10" score="1" C-ORDER="14">
+ <did>
+ <container type="Box" label="Box">7</container>
+ <unittitle>Mc - M.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.3.11" score="1" C-ORDER="15">
+ <did>
+ <container type="Box" label="Box">8</container>
+ <unittitle>N - S.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.3.12" score="1" C-ORDER="16">
+ <did>
+ <container type="Box" label="Box">9</container>
+ <unittitle>A - Brumat.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.3.13" score="1" C-ORDER="17">
+ <did>
+ <container type="Box" label="Box">9</container>
+ <unittitle>T - Z.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.3.14" score="1" C-ORDER="18">
+ <did>
+ <container type="Box" label="Box">10</container>
+ <unittitle>Brumat - E.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.3.15" score="1" C-ORDER="19">
+ <did>
+ <container type="Box" label="Box">11</container>
+ <unittitle>E - Incentives.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.3.16" score="1" C-ORDER="20">
+ <did>
+ <container type="Box" label="Box">12</container>
+ <unittitle>Incentives - Iz.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.3.17" score="1" C-ORDER="21">
+ <did>
+ <container type="Box" label="Box">13</container>
+ <unittitle>J - Q.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.3.18" score="1" C-ORDER="22">
+ <did>
+ <container type="Box" label="Box">14</container>
+ <unittitle>R - Z.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.3.19" score="1" C-ORDER="23">
+ <did>
+ <container type="Box" label="Box">15</container>
+ <unittitle>Publications and discussion papers.</unittitle>
+ </did>
+ </c02>
+ <c02 id="c02-1.3.6.3.20" level="file" score="1" C-ORDER="24">
+ <did>
+ <container type="Box" label="Boxes">16-26</container>
+ <unittitle>Offprints</unittitle>
+ </did>
+ <c03 level="file" id="c03-1.3.6.3.20.2" score="1" C-ORDER="25">
+ <did>
+ <container type="Box" label="Box">16</container>
+ <unittitle>A - I.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.3.20.3" score="1" C-ORDER="26">
+ <did>
+ <container type="Box" label="Box">17</container>
+ <unittitle>J - Z.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.3.20.4" score="1" C-ORDER="27">
+ <did>
+ <container type="Box" label="Box">18</container>
+ <unittitle>A - B.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.3.20.5" score="1" C-ORDER="28">
+ <did>
+ <container type="Box" label="Box">19</container>
+ <unittitle>B.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.3.20.6" score="1" C-ORDER="29">
+ <did>
+ <container type="Box" label="Box">20</container>
+ <unittitle>B - C.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.3.20.7" score="1" C-ORDER="30">
+ <did>
+ <container type="Box" label="Box">21</container>
+ <unittitle>B - E.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.3.20.8" score="1" C-ORDER="31">
+ <did>
+ <container type="Box" label="Boxes">22-23</container>
+ <unittitle>F - G.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.3.20.9" score="1" C-ORDER="32">
+ <did>
+ <container type="Box" label="Box">24</container>
+ <unittitle>Miscellaneous.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.3.20.10" score="1" C-ORDER="33">
+ <did>
+ <container type="Box" label="Box">25</container>
+ <unittitle>Mc.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.3.20.11" score="1" C-ORDER="34">
+ <did>
+ <container type="Box" label="Box">26</container>
+ <unittitle>M - Z.</unittitle>
+ </did>
+ </c03>
+ </c02>
+ <c02 id="c02-1.3.6.3.21" level="file" score="1" C-ORDER="35">
+ <did>
+ <container type="Box" label="Boxes">27-36</container>
+ <unittitle>Printed materials</unittitle>
+ </did>
+ <c03 level="file" id="c03-1.3.6.3.21.2" score="1" C-ORDER="36">
+ <did>
+ <container type="Box" label="Box">27</container>
+ <unittitle>A.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.3.21.3" score="1" C-ORDER="37">
+ <did>
+ <container type="Box" label="Box">27</container>
+ <unittitle>Be - Bu.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.3.21.4" score="1" C-ORDER="38">
+ <did>
+ <container type="Box" label="Box">28</container>
+ <unittitle>B.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.3.21.5" score="1" C-ORDER="39">
+ <did>
+ <container type="Box" label="Box">29</container>
+ <unittitle>C.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.3.21.6" score="1" C-ORDER="40">
+ <did>
+ <container type="Box" label="Box">30</container>
+ <unittitle>G - H.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.3.21.7" score="1" C-ORDER="41">
+ <did>
+ <container type="Box" label="Box">31</container>
+ <unittitle>H - O.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.3.21.8" score="2" C-ORDER="42">
+ <did>
+ <container type="Box" label="Box">32</container>
+ <unittitle>P - R.</unittitle>
+ </did>
+ <scopecontent>
+ <p>Includes correspondence.</p>
+ </scopecontent>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.3.21.9" score="1" C-ORDER="44">
+ <did>
+ <container type="Box" label="Boxes">33-34</container>
+ <unittitle>S.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.3.21.10" score="1" C-ORDER="45">
+ <did>
+ <container type="Box" label="Box">35</container>
+ <unittitle>T.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.3.21.11" score="1" C-ORDER="46">
+ <did>
+ <container type="Box" label="Box">36</container>
+ <unittitle>U - W.</unittitle>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.3.22" score="1" C-ORDER="47">
+ <did>
+ <container type="Box" label="Boxes">37-51</container>
+ <unittitle>Miscellaneous research and printed materials, and offprints.</unittitle>
+ </did>
+ <c03 level="file" id="c03-1.3.6.3.22.2" score="2" C-ORDER="48">
+ <did>
+ <container type="Box" label="Box">52</container>
+ <unittitle>Offprints and printed materials. <unitdate calendar="gregorian" era="ce">1930s.</unitdate></unittitle>
+ </did>
+ <scopecontent>
+ <p>Includes some by Oscar Lange.</p>
+ </scopecontent>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.3.23" score="1" C-ORDER="50">
+ <did>
+ <container type="Box" label="Boxes">53-54</container>
+ <unittitle>Research materials. <unitdate calendar="gregorian" era="ce">1940s.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 id="c02-1.3.6.3.24" level="file" score="1" C-ORDER="51">
+ <did>
+ <container type="Box" label="Boxes">55-60</container>
+ <unittitle>Miscellaneous research and printed materials.</unittitle>
+ </did>
+ <c03 level="file" id="c03-1.3.6.3.24.2" score="1" C-ORDER="52">
+ <did>
+ <container type="Box" label="Box">61</container>
+ <unittitle>Printed items. <unitdate calendar="gregorian" era="ce">1930s.</unitdate></unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.3.24.3" score="1" C-ORDER="53">
+ <did>
+ <container type="Box" label="Box">62</container>
+ <unittitle>Publications, Florida University.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.3.24.4" score="1" C-ORDER="54">
+ <did>
+ <container type="Box" label="Box">63</container>
+ <unittitle>Publications, Texas A and M University, and University of Texas.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.3.24.5" score="1" C-ORDER="55">
+ <did>
+ <container type="Box" label="Box">64</container>
+ <unittitle>Technical reports, Stanford University, Institute for Mathematical Studies in the Social Sciences.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.3.24.6" score="1" C-ORDER="56">
+ <did>
+ <container type="Box" label="Box">65</container>
+ <unittitle>Printed materials, including some by J. Marschak. <unitdate calendar="gregorian" era="ce">ca. 1940s.</unitdate></unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.3.24.7" score="1" C-ORDER="57">
+ <did>
+ <container type="Box" label="Box">66</container>
+ <unittitle>Research papers and printed materials by Karl Borch.</unittitle>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.3.25" score="2" C-ORDER="58">
+ <did>
+ <container type="Box" label="Boxes">67-74</container>
+ <unittitle>Reprints of publications by J. Marschak.</unittitle>
+ </did>
+ <scopecontent>
+ <p>Box 74 also includes issues of <title linktype="simple">American Economic Review</title>.</p>
+ </scopecontent>
+ </c02>
+ </c01>
+ <c01 id="c01-1.3.6.4" level="series" score="1" C-ORDER="60">
+ <did>
+ <container type="Box" label="Boxes">75-81</container>
+ <unittitle>J. Marschak's Publication Files</unittitle>
+ </did>
+ <c02 level="file" id="c02-1.3.6.4.2" score="1" C-ORDER="61">
+ <did>
+ <container type="Box" label="Box">75</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">1923-1958.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.4.3" score="1" C-ORDER="62">
+ <did>
+ <container type="Box" label="Box">76</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">1959-1966.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.4.4" score="1" C-ORDER="63">
+ <did>
+ <container type="Box" label="Box">77</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">1968-1971.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.4.5" score="1" C-ORDER="64">
+ <did>
+ <container type="Box" label="Box">78</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">1972-1975.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.4.6" score="2" C-ORDER="65">
+ <did>
+ <container type="Box" label="Box">79</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">1976.</unitdate></unittitle>
+ </did>
+ <scopecontent>
+ <p>Includes research materials, notes, clippings and correspondence</p>
+ </scopecontent>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.4.7" score="2" C-ORDER="67">
+ <did>
+ <container type="Box" label="Boxes">80-81</container>
+ <unittitle>Miscellaneous.</unittitle>
+ </did>
+ <scopecontent>
+ <p>Items from <unitdate calendar="gregorian" era="ce">1930s</unitdate> in Box 80.</p>
+ <p>Research papers and notes in Box 81.</p>
+ </scopecontent>
+ </c02>
+ </c01>
+ <c01 level="series" id="c01-1.3.6.5" score="1" C-ORDER="69">
+ <did>
+ <container type="Box" label="Boxes">82-97</container>
+ <unittitle>Materials <emph render="italic">re</emph> the Cowles Foundation</unittitle>
+ </did>
+ <c02 level="file" id="c02-1.3.6.5.2" score="1" C-ORDER="70">
+ <did>
+ <container type="Box" label="Box">82</container>
+ <unittitle>Discussion papers and research reports. <unitdate calendar="gregorian" era="ce">1950s-1970s.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.5.3" score="1" C-ORDER="71">
+ <did>
+ <container type="Box" label="Box">83</container>
+ <unittitle>“Theory of Organisation” discussion papers. <unitdate calendar="gregorian" era="ce">1950s.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.5.4" score="1" C-ORDER="72">
+ <did>
+ <container type="Box" label="Box">84</container>
+ <unittitle>Correspondence and papers. <unitdate calendar="gregorian" era="ce">1950s-1960s.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.5.5" score="1" C-ORDER="73">
+ <did>
+ <container type="Box" label="Box">85</container>
+ <unittitle>Printed materials related to J. Marschak's research for the Cowles Commission (?).</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.5.6" score="1" C-ORDER="74">
+ <did>
+ <container type="Box" label="Box">86</container>
+ <unittitle>Research material and notes relating to Cowles Commission work (?).</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.5.7" score="2" C-ORDER="75">
+ <did>
+ <container type="Box" label="Box">87</container>
+ <unittitle>Papers, clippings, rough notes and correspondence. <unitdate calendar="gregorian" era="ce">ca. 1950s.</unitdate></unittitle>
+ </did>
+ <scopecontent>
+ <p>Includes some Cowles Commission material.</p>
+ </scopecontent>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.5.8" score="1" C-ORDER="77">
+ <did>
+ <container type="Box" label="Box">88</container>
+ <unittitle>Correspondence, papers and miscellaneous printed items. <unitdate calendar="gregorian" era="ce">1950s.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.5.9" score="1" C-ORDER="78">
+ <did>
+ <container type="Box" label="Box">89</container>
+ <unittitle>Correspondence and papers, mostly relating to “uncertainty,” <unitdate calendar="gregorian" era="ce">ca. 1952.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.5.10" score="2" C-ORDER="79">
+ <did>
+ <container type="Box" label="Box">90</container>
+ <unittitle>Rough notes and working papers.</unittitle>
+ </did>
+ <scopecontent>
+ <p>Includes some Cowles Foundation papers and correspondence (contents of 2 unlabeled box files)</p>
+ </scopecontent>
+ </c02>
+ </c01>
+ <c01 id="c01-1.3.6.6" level="series" score="1" C-ORDER="81">
+ <did>
+ <container type="Box" label="Boxes">91-97</container>
+ <unittitle>Correspondence</unittitle>
+ </did>
+ <c02 level="file" id="c02-1.3.6.6.2" score="1" C-ORDER="82">
+ <did>
+ <container type="Box" label="Box">91</container>
+ <unittitle>F - I.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.6.3" score="1" C-ORDER="83">
+ <did>
+ <container type="Box" label="Box">92</container>
+ <unittitle>I - Lat.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.6.4" score="1" C-ORDER="84">
+ <did>
+ <container type="Box" label="Box">93</container>
+ <unittitle>Le - Mi.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.6.5" score="1" C-ORDER="85">
+ <did>
+ <container type="Box" label="Box">94</container>
+ <unittitle>Mo - P.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.6.6" score="1" C-ORDER="86">
+ <did>
+ <container type="Box" label="Box">95</container>
+ <unittitle>Q - T.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.6.7" score="1" C-ORDER="87">
+ <did>
+ <container type="Box" label="Box">96</container>
+ <unittitle>U - Z.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.6.8" score="2" C-ORDER="88">
+ <did>
+ <container type="Box" label="Box">97</container>
+ <unittitle>Miscellaneous.</unittitle>
+ </did>
+ <scopecontent>
+ <p>Includes some relating to the Cowles Commission. <unitdate calendar="gregorian" era="ce">1944-1947.</unitdate></p>
+ </scopecontent>
+ </c02>
+ </c01>
+ <c01 id="c01-1.3.6.7" level="series" score="1" C-ORDER="90">
+ <did>
+ <container type="Box" label="Boxes">98-102</container>
+ <unittitle>“Old Correspondence, A - Z”</unittitle>
+ </did>
+ <c02 level="file" id="c02-1.3.6.7.2" score="2" C-ORDER="91">
+ <did>
+ <container type="Box" label="Box">98</container>
+ <unittitle>A - D.</unittitle>
+ </did>
+ <scopecontent>
+ <p>Includes notes and material for talks (?) and classes at the University of Chicago. <unitdate calendar="gregorian" era="ce">1940s.</unitdate></p>
+ <p>Also, correspondence relating to the Cowles Commission.</p>
+ </scopecontent>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.7.3" score="1" C-ORDER="93">
+ <did>
+ <container type="Box" label="Box">99</container>
+ <unittitle>E - H.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.7.4" score="1" C-ORDER="94">
+ <did>
+ <container type="Box" label="Box">100</container>
+ <unittitle>I - Ma.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.7.5" score="1" C-ORDER="95">
+ <did>
+ <container type="Box" label="Box">101</container>
+ <unittitle>Ma - N.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.7.6" score="1" C-ORDER="96">
+ <did>
+ <container type="Box" label="Box">102</container>
+ <unittitle>Na - Sa.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.7.7" score="2" C-ORDER="97">
+ <did>
+ <container type="Box" label="Box">103</container>
+ <unittitle>Sc - Un.</unittitle>
+ </did>
+ <scopecontent>
+ <p>Includes correspondence of Oskar Lange.</p>
+ </scopecontent>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.7.8" score="1" C-ORDER="99">
+ <did>
+ <container type="Box" label="Box">104</container>
+ <unittitle>Ut - Z, and miscellaneous.</unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 id="c01-1.3.6.8" level="series" score="1" C-ORDER="100">
+ <did>
+ <container type="Box" label="Boxes">105-114</container>
+ <unittitle>Correspondence</unittitle>
+ </did>
+ <c02 level="file" id="c02-1.3.6.8.2" score="1" C-ORDER="101">
+ <did>
+ <container type="Box" label="Box">105</container>
+ <unittitle>A - B.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.8.3" score="1" C-ORDER="102">
+ <did>
+ <container type="Box" label="Box">106</container>
+ <unittitle>C - E.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.8.4" score="1" C-ORDER="103">
+ <did>
+ <container type="Box" label="Box">107</container>
+ <unittitle>F - H.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.8.5" score="1" C-ORDER="104">
+ <did>
+ <container type="Box" label="Box">108</container>
+ <unittitle>H - K.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.8.6" score="1" C-ORDER="105">
+ <did>
+ <container type="Box" label="Box">109</container>
+ <unittitle>L - M.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.8.7" score="1" C-ORDER="106">
+ <did>
+ <container type="Box" label="Box">110</container>
+ <unittitle>N-P</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.8.8" score="1" C-ORDER="107">
+ <did>
+ <container type="Box" label="Box">111</container>
+ <unittitle>P - R.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.8.9" score="1" C-ORDER="108">
+ <did>
+ <container type="Box" label="Box">112</container>
+ <unittitle>S.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.8.10" score="1" C-ORDER="109">
+ <did>
+ <container type="Box" label="Box">113</container>
+ <unittitle>T - V.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.8.11" score="1" C-ORDER="110">
+ <did>
+ <container type="Box" label="Box">114</container>
+ <unittitle>W - Z.</unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="series" id="c01-1.3.6.9" score="2" C-ORDER="111">
+ <did>
+ <container type="Box" label="Boxes">115-118</container>
+ <unittitle>J. Marschak's Collected Papers. <unitdate calendar="gregorian" era="ce">1924-1977</unitdate></unittitle>
+ <physdesc> (8 vol.)</physdesc>
+ </did>
+ <note>
+ <p>Assembled by Igor Roisen, 1979.</p>
+ </note>
+ <c02 id="c02-1.3.6.9.3" level="file" score="1" C-ORDER="113">
+ <did>
+ <container type="Box" label="Box">115</container>
+ <unittitle>vol.1</unittitle>
+ </did>
+ <c03 level="file" id="c03-1.3.6.9.3.2" score="1" C-ORDER="114">
+ <did>
+ <unittitle>1) <title linktype="simple">Kautsky und Die Junge Generation</title> <unitdate calendar="gregorian" era="ce">(1924)</unitdate>, <bibref linktype="simple">p.1</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.3.3" score="1" C-ORDER="115">
+ <did>
+ <unittitle>2) <title linktype="simple">Faschismus und Reformismus</title> <unitdate calendar="gregorian" era="ce">(1924)</unitdate>, <bibref linktype="simple">p.9</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.3.4" score="1" C-ORDER="116">
+ <did>
+ <unittitle>3) <title linktype="simple">Die Verkehrsgleichung</title> <unitdate calendar="gregorian" era="ce">(1924)</unitdate>, <bibref linktype="simple">p.19</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.3.5" score="1" C-ORDER="117">
+ <did>
+ <unittitle>4) <title linktype="simple">Wirtschaftsrechnung und Gemeinwirtschaft</title> <unitdate calendar="gregorian" era="ce">(1924)</unitdate>, <bibref linktype="simple">p.60</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.3.6" score="1" C-ORDER="118">
+ <did>
+ <unittitle>5) <title linktype="simple">Der Korporative und Der Hierarchische Gedanke im Fascismus</title> I <unitdate calendar="gregorian" era="ce">(1924)</unitdate>, <bibref linktype="simple">p.80</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.3.7" score="1" C-ORDER="119">
+ <did>
+ <unittitle>6) <title linktype="simple">Der Korporative und Der Hierarchische Gedanke im Fascismus</title> II <unitdate calendar="gregorian" era="ce">(1925)</unitdate>, <bibref linktype="simple">p.114</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.3.8" score="1" C-ORDER="120">
+ <did>
+ <unittitle>7) <title linktype="simple">Das Englisce und Das Deutsche Elektrizitatsproblem</title> <unitdate calendar="gregorian" era="ce">(1926/27)</unitdate>, <bibref linktype="simple">p.174</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.3.9" score="1" C-ORDER="121">
+ <did>
+ <unittitle>8) <title linktype="simple">Der Weltwanderungskongress</title> <unitdate calendar="gregorian" era="ce">(1926)</unitdate>, <bibref linktype="simple">p.183</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.3.10" score="1" C-ORDER="122">
+ <did>
+ <unittitle>9) <title linktype="simple">Verkehrsmittel und Arbeitsbeschaffung</title> <unitdate calendar="gregorian" era="ce">(1926)</unitdate>, <bibref linktype="simple">p.194</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.3.11" score="1" C-ORDER="123">
+ <did>
+ <unittitle>10) <title linktype="simple">Der Neue Mittelstand</title> (Zusanmen Hit E. Lederer) <unitdate calendar="gregorian" era="ce">(1926)</unitdate>, <bibref linktype="simple">p.203</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.3.12" score="1" C-ORDER="124">
+ <did>
+ <unittitle>11) <title linktype="simple">Ferngaspolitik</title> <unitdate calendar="gregorian" era="ce">(1927)</unitdate>, <bibref linktype="simple">p.227</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.3.13" score="1" C-ORDER="125">
+ <did>
+ <unittitle>12) <title linktype="simple">Das Problem Der Fernversorgung</title> <unitdate calendar="gregorian" era="ce">(1927)</unitdate>, <bibref linktype="simple">p.236</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.3.14" score="1" C-ORDER="126">
+ <did>
+ <unittitle>13) <title linktype="simple">Die Fergas-Denkschrift</title> <unitdate calendar="gregorian" era="ce">(1927)</unitdate>, <bibref linktype="simple">p.256</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.3.15" score="1" C-ORDER="127">
+ <did>
+ <unittitle>14) <title linktype="simple">Die Rebellische Konjunktur-Kurve</title> <unitdate calendar="gregorian" era="ce">(1927)</unitdate>, <bibref linktype="simple">p.260</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.3.16" score="1" C-ORDER="128">
+ <did>
+ <unittitle>15) <title linktype="simple">Hohe Löhne und Die Volkswirtschaft</title> <unitdate calendar="gregorian" era="ce">(1927)</unitdate>, <bibref linktype="simple">p.267</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.3.17" score="1" C-ORDER="129">
+ <did>
+ <unittitle>16) <title linktype="simple">Die Klassen Auf Dem Arbeitsmarkt und ihre Organisationen</title> (with E. Lederer) <unitdate calendar="gregorian" era="ce">(1927)</unitdate>, <bibref linktype="simple">p.295</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.3.18" score="1" C-ORDER="130">
+ <did>
+ <unittitle>17) <title linktype="simple">Arbeiterschutz</title> (with E. Lederer) <unitdate calendar="gregorian" era="ce">(1927)</unitdate>, <bibref linktype="simple">p.450</bibref>.</unittitle>
+ </did>
+ </c03>
+ </c02>
+ <c02 id="c02-1.3.6.9.4" level="file" score="1" C-ORDER="131">
+ <did>
+ <container type="Box" label="Box">115</container>
+ <unittitle>vol.2</unittitle>
+ </did>
+ <c03 level="file" id="c03-1.3.6.9.4.2" score="1" C-ORDER="132">
+ <did>
+ <unittitle>18) <title linktype="simple">Das Problem Des Lohnanteils und Die Amerikanischen Gewerkschaften</title> <unitdate calendar="gregorian" era="ce">(1928)</unitdate>, <bibref linktype="simple">p.513</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.4.3" score="1" C-ORDER="133">
+ <did>
+ <unittitle>19) <title linktype="simple">Vorbemerkung Über Empirische Ausbaumöglichkeiten und Grenze Der Theorie Der Produktiven Lohnwirkung</title> <unitdate calendar="gregorian" era="ce">(1928)</unitdate>, <bibref linktype="simple">p.529</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.4.4" score="1" C-ORDER="134">
+ <did>
+ <unittitle>20) <title linktype="simple">Öffentliche Betriebe</title> <unitdate calendar="gregorian" era="ce">(1928)</unitdate>, <bibref linktype="simple">p.535</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.4.5" score="1" C-ORDER="135">
+ <did>
+ <unittitle>21) <title linktype="simple">Gewerkschaftliche Handelspolitik</title> <unitdate calendar="gregorian" era="ce">(1930)</unitdate>, <bibref linktype="simple">p.718</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.4.6" score="1" C-ORDER="136">
+ <did>
+ <unittitle>22) <title linktype="simple">Das Kaufkraft-Argument in Der Lohnpolitik</title> <unitdate calendar="gregorian" era="ce">(1930)</unitdate>, <bibref linktype="simple">p.731</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.4.7" score="1" C-ORDER="137">
+ <did>
+ <unittitle>23) <title linktype="simple">Das Problem Der “Hohen Löhne”</title> <unitdate calendar="gregorian" era="ce">(1930)</unitdate>, <bibref linktype="simple">p.738</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.4.8" score="1" C-ORDER="138">
+ <did>
+ <unittitle>24) <title linktype="simple">Löhne und Ersparnisse</title> <unitdate calendar="gregorian" era="ce">(1930)</unitdate>, <bibref linktype="simple">p.743</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.4.9" score="1" C-ORDER="139">
+ <did>
+ <unittitle>25) <title linktype="simple">Lohntheorie und Lohnpolitik</title> <unitdate calendar="gregorian" era="ce">(1930)</unitdate>, <bibref linktype="simple">p.763</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.4.10" score="1" C-ORDER="140">
+ <did>
+ <unittitle>26) <title linktype="simple">Zur Politik und Theorie Der Verteilung</title> <unitdate calendar="gregorian" era="ce">(1930)</unitdate>, <bibref linktype="simple">p.775</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.4.11" score="1" C-ORDER="141">
+ <did>
+ <unittitle>27) <title linktype="simple">Zur Modernen Interessendifferenzierung</title> <unitdate calendar="gregorian" era="ce">(1930)</unitdate>, <bibref linktype="simple">p.794</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.4.12" score="1" C-ORDER="142">
+ <did>
+ <unittitle>28) <title linktype="simple">Die Lohndiskussion</title> <unitdate calendar="gregorian" era="ce">(1930)</unitdate>, <bibref linktype="simple">p.822</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.4.13" score="1" C-ORDER="143">
+ <did>
+ <unittitle>29) <title linktype="simple">Elastizität Der Nachfrage</title> <unitdate calendar="gregorian" era="ce">(1931)</unitdate>, <bibref linktype="simple">p.864</bibref>.</unittitle>
+ </did>
+ </c03>
+ </c02>
+ <c02 id="c02-1.3.6.9.5" level="file" score="1" C-ORDER="144">
+ <did>
+ <container type="Box" label="Box">116</container>
+ <unittitle>vol.3</unittitle>
+ </did>
+ <c03 level="file" id="c03-1.3.6.9.5.2" score="1" C-ORDER="145">
+ <did>
+ <unittitle>30) <title linktype="simple">Diskontpolitik</title> <unitdate calendar="gregorian" era="ce">(1931)</unitdate>, <bibref linktype="simple">p.1025</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.5.3" score="1" C-ORDER="146">
+ <did>
+ <unittitle>31) <title linktype="simple">Einige Thesen Zur Krisenpolitik</title> <unitdate calendar="gregorian" era="ce">(1931)</unitdate>, <bibref linktype="simple">p.1034</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.5.4" score="1" C-ORDER="147">
+ <did>
+ <unittitle>32) <title linktype="simple">Consumption (Problems of Measurement)</title> <unitdate calendar="gregorian" era="ce">(1931)</unitdate>, <bibref linktype="simple">p.1037</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.5.5" score="1" C-ORDER="148">
+ <did>
+ <unittitle>33) <title linktype="simple">Problemas Del Salario</title> <unitdate calendar="gregorian" era="ce">(1931)</unitdate>, <bibref linktype="simple">p.1047</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.5.6" score="1" C-ORDER="149">
+ <did>
+ <unittitle>34) <title linktype="simple">Lohnsatz, Lohnsumme, Lohnquote und Arbeitslosigkeit</title> <unitdate calendar="gregorian" era="ce">(1932)</unitdate>, <bibref linktype="simple">p.1117</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.5.7" score="1" C-ORDER="150">
+ <did>
+ <unittitle>35) <title linktype="simple">Substanzverluste</title> <unitdate calendar="gregorian" era="ce">(1932)</unitdate>, <bibref linktype="simple">p.1129</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.5.8" score="1" C-ORDER="151">
+ <did>
+ <unittitle>35-1) <title linktype="simple">Berichtigte Schätzungen Zum Aufsatz “Substanzverluste”</title> <unitdate calendar="gregorian" era="ce">(1932)</unitdate>, <bibref linktype="simple">p.1146-1</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.5.9" score="1" C-ORDER="152">
+ <did>
+ <unittitle>36) <title linktype="simple">Grössenordnungen Des Deutschen Geldsystems</title> (with W. Lederer) <unitdate calendar="gregorian" era="ce">(1932)</unitdate>, <bibref linktype="simple">p.1147</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.5.10" score="1" C-ORDER="153">
+ <did>
+ <unittitle>37) <title linktype="simple">Zur Rundfrage Über “Substanzverluste”</title> <unitdate calendar="gregorian" era="ce">(1932)</unitdate>, <bibref linktype="simple">p.1166</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.5.11" score="1" C-ORDER="154">
+ <did>
+ <unittitle>38) <title linktype="simple">Die Wirtschaft Der Gegenwart und Ihre Gesetze</title> <unitdate calendar="gregorian" era="ce">(1932)</unitdate>, <bibref linktype="simple">p.1190</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.5.12" score="1" C-ORDER="155">
+ <did>
+ <unittitle>39) <title linktype="simple">Verbrauchsstabilisierung und Verbrauchsumschichtung</title> <unitdate calendar="gregorian" era="ce">(1932)</unitdate>, <bibref linktype="simple">p.1202</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.5.13" score="1" C-ORDER="156">
+ <did>
+ <unittitle>40) <title linktype="simple">Wages (Theory and Policy)</title> <unitdate calendar="gregorian" era="ce">(1933)</unitdate>, <bibref linktype="simple">p.1338</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.5.14" score="1" C-ORDER="157">
+ <did>
+ <unittitle>41) <title linktype="simple">Literatur-Über Den Wirtschaftskreislauf</title> <unitdate calendar="gregorian" era="ce">(1933)</unitdate>, <bibref linktype="simple">p.3350</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.5.15" score="1" C-ORDER="158">
+ <did>
+ <unittitle>42) <title linktype="simple">Volksvermögen Und Kassenbedarf</title> <unitdate calendar="gregorian" era="ce">(1933)</unitdate>, <bibref linktype="simple">p.1362</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.5.16" score="1" C-ORDER="159">
+ <did>
+ <unittitle>43) <title linktype="simple">Vom Grössensystem Der Geldwirtschaft</title> <unitdate calendar="gregorian" era="ce">(1933)</unitdate>, <bibref linktype="simple">p.1398</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.5.17" score="1" C-ORDER="160">
+ <did>
+ <unittitle>44) <title linktype="simple">Annual Survey of Statistical Information: The Branches of National Spending</title> <unitdate calendar="gregorian" era="ce">(1933)</unitdate>, <bibref linktype="simple">p.1411</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.5.18" score="1" C-ORDER="161">
+ <did>
+ <unittitle>45) <title linktype="simple">Econometric Parameters in a Stationary Society With Monetary Circulation</title> <unitdate calendar="gregorian" era="ce">(1934)</unitdate>, <bibref linktype="simple">p.1426</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.5.19" score="1" C-ORDER="162">
+ <did>
+ <unittitle>46) The Meeting of the Econometric Society in Leyden <unitdate calendar="gregorian" era="ce">(September-October 1933)</unitdate>, <bibref linktype="simple">p.1450</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.5.20" score="1" C-ORDER="163">
+ <did>
+ <unittitle>47) <title linktype="simple">More Pitfalls in Demand and Supply Curve Analysis</title> (with R. Frisch and W.W. Leontief) <unitdate calendar="gregorian" era="ce">(1934)</unitdate>, <bibref linktype="simple">p.1467</bibref>.</unittitle>
+ </did>
+ </c03>
+ </c02>
+ <c02 id="c02-1.3.6.9.6" level="file" score="1" C-ORDER="164">
+ <did>
+ <container type="Box" label="Box">116</container>
+ <unittitle>vol.4</unittitle>
+ </did>
+ <c03 level="file" id="c03-1.3.6.9.6.2" score="1" C-ORDER="165">
+ <did>
+ <unittitle>48) <title linktype="simple">Kapitalbildung</title> (with W. Lederer) <unitdate calendar="gregorian" era="ce">(1936)</unitdate>, <bibref linktype="simple">p.1486</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.6.3" score="1" C-ORDER="166">
+ <did>
+ <unittitle>49) <title linktype="simple">Utilities and Probabilities in Human Choice</title> <unitdate calendar="gregorian" era="ce">(1937)</unitdate>, <bibref linktype="simple">p.1807</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.6.4" score="1" C-ORDER="167">
+ <did>
+ <unittitle>50) <title linktype="simple">The Influence of Income and Interest Rate on Savings</title> <unitdate calendar="gregorian" era="ce">(1937)</unitdate>, <bibref linktype="simple">p.1812</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.6.5" score="1" C-ORDER="168">
+ <did>
+ <unittitle>51) Institute of Statistics: <title linktype="simple">Annual Report</title> <unitdate calendar="gregorian" era="ce">(1937-38)</unitdate>, <bibref linktype="simple">p.1815</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.6.6" score="1" C-ORDER="169">
+ <did>
+ <unittitle>52) <title linktype="simple">Studies in Mobility of Labour: A Tentative Statistical Measure</title> (with H. Makower and H.W. Robinson), <bibref linktype="simple">p.1825</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.6.7" score="1" C-ORDER="170">
+ <did>
+ <unittitle>53) <title linktype="simple">Studies in Mobility of Labour: Analysis for Great Britain</title>, Part 2 (with H. Makower and H.W. Robinson) <unitdate calendar="gregorian" era="ce">(1938)</unitdate>, <bibref linktype="simple">p.1867</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.6.8" score="1" C-ORDER="171">
+ <did>
+ <unittitle>54) Institute of Statistics: <title linktype="simple">Annual Report</title> <unitdate calendar="gregorian" era="ce">(1938-39)</unitdate>, <bibref linktype="simple">p.1892</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.6.9" score="1" C-ORDER="172">
+ <did>
+ <unittitle>55) <title linktype="simple">The Theory and Measurement of Demand</title> <unitdate calendar="gregorian" era="ce">(1939)</unitdate>, <bibref linktype="simple">p.1902</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.6.10" score="1" C-ORDER="173">
+ <did>
+ <unittitle>56) <title linktype="simple">Individual and National Income and Consumption</title> <unitdate calendar="gregorian" era="ce">(1939)</unitdate>, <bibref linktype="simple">p.1906</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.6.11" score="1" C-ORDER="174">
+ <did>
+ <unittitle>57) <title linktype="simple">Sources for Demand Analysis: Market, Budget, and Income Data</title> <unitdate calendar="gregorian" era="ce">(1939)</unitdate>, <bibref linktype="simple">p.1909</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.6.12" score="1" C-ORDER="175">
+ <did>
+ <unittitle>58) <title linktype="simple">Family Budget and the So-called Multiplier</title> <unitdate calendar="gregorian" era="ce">(1939)</unitdate>, <bibref linktype="simple">p.1913</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.6.13" score="1" C-ORDER="176">
+ <did>
+ <unittitle>59) <title linktype="simple">On Combining Market and Budget Data in Demand Studies: A Suggestion</title> <unitdate calendar="gregorian" era="ce">(1939)</unitdate>, <bibref linktype="simple">p.1919</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.6.14" score="1" C-ORDER="177">
+ <did>
+ <unittitle>60) Book Review: <title linktype="simple">Capital Consumption and Adjustment</title> (S. Fabricant) <unitdate calendar="gregorian" era="ce">(1940)</unitdate>, <bibref linktype="simple">p.1924</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.6.15" score="1" C-ORDER="178">
+ <did>
+ <unittitle>61) <title linktype="simple">Peace Economics</title> <unitdate calendar="gregorian" era="ce">(1940)</unitdate>, <bibref linktype="simple">p.1927</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.6.16" score="1" C-ORDER="179">
+ <did>
+ <unittitle>62) Book Review: <title linktype="simple">Business Cycles: A Theoretical, Historical, and Statistical Analysis of the Capitalist Process</title> <unitdate calendar="gregorian" era="ce">(1940)</unitdate>, <bibref linktype="simple">p.1948</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.6.17" score="1" C-ORDER="180">
+ <did>
+ <unittitle>63) <title linktype="simple">A Discussion on Methods in Economics</title> <unitdate calendar="gregorian" era="ce">(1941)</unitdate>, <bibref linktype="simple">p.1954</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.6.18" score="1" C-ORDER="181">
+ <did>
+ <unittitle>64) <title linktype="simple">The Task of Economic Stabilization</title> <unitdate calendar="gregorian" era="ce">(1941)</unitdate>, <bibref linktype="simple">p.1962</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.6.19" score="1" C-ORDER="182">
+ <did>
+ <unittitle>65) <title linktype="simple">Demand Elasticities Reviewed</title> <unitdate calendar="gregorian" era="ce">(1943)</unitdate>, <bibref linktype="simple">p.1976</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.6.20" score="1" C-ORDER="183">
+ <did>
+ <unittitle>66) <title linktype="simple">Income Inequality and Demand Studies: A Note</title> <unitdate calendar="gregorian" era="ce">(1943)</unitdate>, <bibref linktype="simple">p.1987</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.6.21" score="1" C-ORDER="184">
+ <did>
+ <unittitle>67) <title linktype="simple">The American and Russian Economic Systems: How Do They Differ?</title> <unitdate calendar="gregorian" era="ce">(1944)</unitdate>, <bibref linktype="simple">p.1992</bibref>.</unittitle>
+ </did>
+ </c03>
+ </c02>
+ <c02 id="c02-1.3.6.9.7" level="file" score="1" C-ORDER="185">
+ <did>
+ <container type="Box" label="Box">117</container>
+ <unittitle>vol.5</unittitle>
+ </did>
+ <c03 level="file" id="c03-1.3.6.9.7.2" score="1" C-ORDER="186">
+ <did>
+ <unittitle>68) <title linktype="simple">Neumann's and Morgenstern's New Approach to Static Economics</title> <unitdate calendar="gregorian" era="ce">(1946)</unitdate>, <bibref linktype="simple">p.2021</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.7.3" score="1" C-ORDER="187">
+ <did>
+ <unittitle>69) <title linktype="simple">Dispersal of Cities and Industries</title> <unitdate calendar="gregorian" era="ce">(1946)</unitdate>, <bibref linktype="simple">p.2040</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.7.4" score="1" C-ORDER="188">
+ <did>
+ <unittitle>70) <title linktype="simple">The Economic Aspects of Atomic Power</title> <unitdate calendar="gregorian" era="ce">(1946)</unitdate>, <bibref linktype="simple">p.2045</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.7.5" score="1" C-ORDER="189">
+ <did>
+ <unittitle>71) Preface in M. Mendershausen, <title linktype="simple">Changes in Income Distribution During the Great Depression</title> <unitdate calendar="gregorian" era="ce">(1946)</unitdate>, <bibref linktype="simple">p.2048</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.7.6" score="2" C-ORDER="190">
+ <did>
+ <unittitle>72) <title linktype="simple">Neumann's and Morgenstern's New Approach to Static Economic (in Games and Economic Behavior)</title> <unitdate calendar="gregorian" era="ce">(1946)</unitdate>, <bibref linktype="simple">p.2055</bibref>.</unittitle>
+ </did>
+ <scopecontent>
+ <p>2 articles by L. Hurwicz and J. Marschak.</p>
+ </scopecontent>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.7.7" score="1" C-ORDER="192">
+ <did>
+ <unittitle>73) <title linktype="simple">Estimating Relations From Nonexperimental Observations</title> <unitdate calendar="gregorian" era="ce">(1946)</unitdate>, <bibref linktype="simple">p.2092</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.7.8" score="1" C-ORDER="193">
+ <did>
+ <unittitle>74) <title linktype="simple">On Mathematics for Economists</title> <unitdate calendar="gregorian" era="ce">(1947)</unitdate>, <bibref linktype="simple">p.2101</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.7.9" score="1" C-ORDER="194">
+ <did>
+ <unittitle>75) <title linktype="simple">Statistical Inference From Nonexperimental Observations</title> <unitdate calendar="gregorian" era="ce">(1948)</unitdate>, <bibref linktype="simple">p.2107</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.7.10" score="1" C-ORDER="195">
+ <did>
+ <unittitle>76) <title linktype="simple">Role of Liquidity Under Complete and Incomplete Information</title> (in Report of the Cleveland Meeting) <unitdate calendar="gregorian" era="ce">(1948)</unitdate>, <bibref linktype="simple">p.2110</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.7.11" score="1" C-ORDER="196">
+ <did>
+ <unittitle>77) Introduction in G. Bienstock, S.M. Schwartz and A. Yugow <title linktype="simple">Management in Russian Industry and Agriculture</title> <unitdate calendar="gregorian" era="ce">(1948)</unitdate>, <bibref linktype="simple">p.2147</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.7.12" score="1" C-ORDER="197">
+ <did>
+ <unittitle>78) <title linktype="simple">Role of Liquidity Under Complete and Incomplete Information</title> <unitdate calendar="gregorian" era="ce">(1948)</unitdate>, <bibref linktype="simple">p.2168</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.7.13" score="1" C-ORDER="198">
+ <did>
+ <unittitle>79) <title linktype="simple">Statistical Inference in Economics</title> <unitdate calendar="gregorian" era="ce">(1950)</unitdate>, <bibref linktype="simple">p.2183</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.7.14" score="1" C-ORDER="199">
+ <did>
+ <unittitle>80) <title linktype="simple">Rational Behavior, Uncertain Prospects, and Measurable Utility</title> <unitdate calendar="gregorian" era="ce">(1950)</unitdate>, <bibref linktype="simple">p.2240</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.7.15" score="1" C-ORDER="200">
+ <did>
+ <unittitle>81) <title linktype="simple">Optimal Investment of a Firm</title> <unitdate calendar="gregorian" era="ce">(1950)</unitdate>, <bibref linktype="simple">p.2274</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.7.16" score="1" C-ORDER="201">
+ <did>
+ <unittitle>82) <title linktype="simple">Economic Aspects of Atomic Power</title> <unitdate calendar="gregorian" era="ce">(1950)</unitdate>, <bibref linktype="simple">p.2276</bibref>.</unittitle>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.9.8" score="1" C-ORDER="202">
+ <did>
+ <container type="Box" label="Box">117</container>
+ <unittitle>vol.6</unittitle>
+ </did>
+ <c03 level="file" id="c03-1.3.6.9.8.2" score="1" C-ORDER="203">
+ <did>
+ <unittitle>83) <title linktype="simple">A Note on Markowitz's Theory of Investment Companies</title> <unitdate calendar="gregorian" era="ce">(1951)</unitdate>, <bibref linktype="simple">p.2581</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.8.3" score="1" C-ORDER="204">
+ <did>
+ <unittitle>84) <title linktype="simple">Statistical Inference From Nonexperimental Observation: An Economic Example</title> <unitdate calendar="gregorian" era="ce">(1951)</unitdate>, <bibref linktype="simple">p.2584</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.8.4" score="1" C-ORDER="205">
+ <did>
+ <unittitle>85) <title linktype="simple">The Rationale of the Demand for Money and of “Money Illusion”</title> <unitdate calendar="gregorian" era="ce">(1951)</unitdate>, <bibref linktype="simple">p.2595</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.8.5" score="1" C-ORDER="206">
+ <did>
+ <unittitle>86) <title linktype="simple">Why “Should” Statisticians and Businessmen Maximize Moral Expectation?</title> <unitdate calendar="gregorian" era="ce">(1952)</unitdate>, <bibref linktype="simple">p.2628</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.8.6" score="1" C-ORDER="207">
+ <did>
+ <unittitle>87) <title linktype="simple">Assets, Prices and Monetary Theory</title> (with M. Makower) <unitdate calendar="gregorian" era="ce">(1952)</unitdate>, <bibref linktype="simple">p.2643</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.8.7" score="1" C-ORDER="208">
+ <did>
+ <unittitle>87-1) <title linktype="simple">Equipes et Organisations en Regime d'Incertitude</title> <unitdate calendar="gregorian" era="ce">(1953)</unitdate>, <bibref linktype="simple">p.2671-1</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.8.8" score="1" C-ORDER="209">
+ <did>
+ <unittitle>88) <title linktype="simple">The Firm as a Team</title> (with R. Radner) <unitdate calendar="gregorian" era="ce">(1954)</unitdate>, <bibref linktype="simple">p.2672</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.8.9" score="1" C-ORDER="210">
+ <did>
+ <unittitle>89) <title linktype="simple">Basic Problems in the Economic Theory of Teams</title> <unitdate calendar="gregorian" era="ce">(1953)</unitdate>, <bibref linktype="simple">p.2673</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.8.10" score="1" C-ORDER="211">
+ <did>
+ <unittitle>90) <title linktype="simple">Note on Some Proposed Decision Criteria</title> (with R. Radner) <unitdate calendar="gregorian" era="ce">(1954)</unitdate>, <bibref linktype="simple">p.1954</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.8.11" score="1" C-ORDER="212">
+ <did>
+ <unittitle>90-1) <title linktype="simple">Towards an Economic Theory of Organization and Information</title> <unitdate calendar="gregorian" era="ce">(1954)</unitdate>, <bibref linktype="simple">p.2683</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.8.12" score="1" C-ORDER="213">
+ <did>
+ <unittitle>91) <title linktype="simple">Optimal Weapon Systems</title> <unitdate calendar="gregorian" era="ce">(1954)</unitdate>, <bibref linktype="simple">p.2726</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.8.13" score="1" C-ORDER="214">
+ <did>
+ <unittitle>92) <title linktype="simple">Monnaie et Liquidité Dans Les Modèles Macroéconomiques et Microécononiiques</title> <unitdate calendar="gregorian" era="ce">(1955)</unitdate>, <bibref linktype="simple">p.2752</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.8.14" score="1" C-ORDER="215">
+ <did>
+ <unittitle>93) <title linktype="simple">Organization Theory Applied to the Firm</title> <unitdate calendar="gregorian" era="ce">(1956)</unitdate>, <bibref linktype="simple">p.2761</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.8.15" score="1" C-ORDER="216">
+ <did>
+ <unittitle>94) <title linktype="simple">Remarks on the Economics of Information</title> <unitdate calendar="gregorian" era="ce">(1960)</unitdate>, <bibref linktype="simple">p.2770</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.8.16" score="1" C-ORDER="217">
+ <did>
+ <unittitle>95) <title linktype="simple">An Identity in Arithmetic</title> (with H.D. Block) <unitdate calendar="gregorian" era="ce">(1960)</unitdate>, <bibref linktype="simple">p.2791</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.8.17" score="1" C-ORDER="218">
+ <did>
+ <unittitle>96) <title linktype="simple">Information Economics</title> (in Japanese) <unitdate calendar="gregorian" era="ce">(1963)</unitdate>, <bibref linktype="simple">p.2796</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.8.18" score="1" C-ORDER="219">
+ <did>
+ <unittitle>97) <title linktype="simple">Actual Versus Consistent Decision Behavior</title> <unitdate calendar="gregorian" era="ce">(1964)</unitdate>, <bibref linktype="simple">p.2845</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.8.19" score="1" C-ORDER="220">
+ <did>
+ <unittitle>98) <title linktype="simple">Contraddizioni Tra Scelte Razionali E Scelte Effettive</title> <unitdate calendar="gregorian" era="ce">(1964)</unitdate>, <bibref linktype="simple">p.2853</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.8.20" score="1" C-ORDER="221">
+ <did>
+ <unittitle>99) <title linktype="simple">Income, Employment, and the Price Level</title> <unitdate calendar="gregorian" era="ce">(1965)</unitdate>, <bibref linktype="simple">p.2869</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.8.21" score="1" C-ORDER="222">
+ <did>
+ <unittitle>100) <title linktype="simple">Remarks on the Economics of Policy Formation</title> <unitdate calendar="gregorian" era="ce">(1967)</unitdate>, <bibref linktype="simple">p.2969</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.8.22" score="1" C-ORDER="223">
+ <did>
+ <unittitle>101) <title linktype="simple">Economic Theory of Information</title> (Lecture Notes) <unitdate calendar="gregorian" era="ce">(1967)</unitdate>, <bibref linktype="simple">p.2971</bibref>.</unittitle>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.9.9" score="1" C-ORDER="224">
+ <did>
+ <container type="Box" label="Box">118</container>
+ <unittitle>vol.7</unittitle>
+ </did>
+ <c03 level="file" id="c03-1.3.6.9.9.2" score="1" C-ORDER="225">
+ <did>
+ <unittitle>102) <title linktype="simple">Economic Theory of Information</title> (Problem Sets) <unitdate calendar="gregorian" era="ce">(1967)</unitdate>, <bibref linktype="simple">p.3068</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.9.3" score="1" C-ORDER="226">
+ <did>
+ <unittitle>103) Remarks Made at the Adolph Lowe Symposium on the Theory and Practice of Political Economics <unitdate calendar="gregorian" era="ce">(1968)</unitdate>, <bibref linktype="simple">p.3090</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.9.4" score="1" C-ORDER="227">
+ <did>
+ <unittitle>104) <title linktype="simple">Efficient Choice of Information Services</title> <unitdate calendar="gregorian" era="ce">(1968)</unitdate>, <bibref linktype="simple">p.3096</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.9.5" score="1" C-ORDER="228">
+ <did>
+ <unittitle>105) <title linktype="simple">Information Economics Reconsidered</title> <unitdate calendar="gregorian" era="ce">(1969)</unitdate>, <bibref linktype="simple">p.3124</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.9.6" score="1" C-ORDER="229">
+ <did>
+ <unittitle>106) <title linktype="simple">Optimale Symbolbehandlung: Ein Problem Der Betriebs und Volkswirtschaft</title> <unitdate calendar="gregorian" era="ce">(1970)</unitdate>, <bibref linktype="simple">p.3339</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.9.7" score="1" C-ORDER="230">
+ <did>
+ <unittitle>107) Seminaire: Decision-Information-Organization <unitdate calendar="gregorian" era="ce">(1970)</unitdate>, <bibref linktype="simple">p.3387</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.9.8" score="1" C-ORDER="231">
+ <did>
+ <unittitle>108) <title linktype="simple">Aspects Economiques de la Prise de Decision</title> <unitdate calendar="gregorian" era="ce">(1970)</unitdate>, <bibref linktype="simple">p.3401</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.9.9" score="1" C-ORDER="232">
+ <did>
+ <unittitle>109) <title linktype="simple">Producing, Storing, Transporting, and Using Knowledge</title> <unitdate calendar="gregorian" era="ce">(1970)</unitdate>, <bibref linktype="simple">p.3420</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.9.10" score="1" C-ORDER="233">
+ <did>
+ <unittitle>110) <title linktype="simple">Optimal Symbol-Processing: A Problem in Individual and Social Economics</title> <unitdate calendar="gregorian" era="ce">(1971)</unitdate>, <bibref linktype="simple">p.3431</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.9.11" score="1" C-ORDER="234">
+ <did>
+ <unittitle>111) <title linktype="simple">Interdisciplinary Discussions on Mathematics in Behavioral Sciences</title> <unitdate calendar="gregorian" era="ce">(1972)</unitdate>, <bibref linktype="simple">p.3448</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.9.12" score="1" C-ORDER="235">
+ <did>
+ <unittitle>112) <title linktype="simple">Economics of Information Systems Abstract</title> <unitdate calendar="gregorian" era="ce">(1972)</unitdate>, <bibref linktype="simple">p.3455</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.9.13" score="1" C-ORDER="236">
+ <did>
+ <unittitle>113) <title linktype="simple">Economics of Organizational Systems</title> <unitdate calendar="gregorian" era="ce">(1972)</unitdate>, <bibref linktype="simple">p.3458</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.9.14" score="1" C-ORDER="237">
+ <did>
+ <unittitle>114) <title linktype="simple">Optimizing Information: A Language Common to Statisticians, Logicians and Communication Engineers</title> <unitdate calendar="gregorian" era="ce">(1972)</unitdate>, <bibref linktype="simple">p.3469</bibref>.</unittitle>
+ </did>
+ </c03>
+ </c02>
+ <c02 id="c02-1.3.6.9.10" level="file" score="1" C-ORDER="238">
+ <did>
+ <container type="Box" label="Box">118</container>
+ <unittitle>vol.8</unittitle>
+ </did>
+ <c03 level="file" id="c03-1.3.6.9.10.2" score="1" C-ORDER="239">
+ <did>
+ <unittitle>115) <title linktype="simple">Economic Theory of Teams</title> (with R. Radner) <unitdate calendar="gregorian" era="ce">(1972)</unitdate>, <bibref linktype="simple">p.3475</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.10.3" score="1" C-ORDER="240">
+ <did>
+ <unittitle>116) <title linktype="simple">Intersubjective Probability</title> <unitdate calendar="gregorian" era="ce">(1973)</unitdate>, <bibref linktype="simple">p.3781</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.10.4" score="1" C-ORDER="241">
+ <did>
+ <unittitle>117) <title linktype="simple">Limited Role of Entropy in Information Economics</title> <unitdate calendar="gregorian" era="ce">(1973)</unitdate>, <bibref linktype="simple">p.3796</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.10.5" score="1" C-ORDER="242">
+ <did>
+ <unittitle>118) <title linktype="simple">Information, Decision and the Scientist</title> <unitdate calendar="gregorian" era="ce">(1974)</unitdate>, <bibref linktype="simple">p.3803</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.10.6" score="1" C-ORDER="243">
+ <did>
+ <unittitle>119) <title linktype="simple">Prior and Posterior Probabilities and Semantic Information</title> <unitdate calendar="gregorian" era="ce">(1974)</unitdate>, <bibref linktype="simple">p.3833</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.10.7" score="1" C-ORDER="244">
+ <did>
+ <unittitle>120) <title linktype="simple">Optimal Organization: Analysts Want to Communicate with Practitioners</title> <unitdate calendar="gregorian" era="ce">(1974)</unitdate>, <bibref linktype="simple">p.3853</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.10.8" score="1" C-ORDER="245">
+ <did>
+ <unittitle>121) <title linktype="simple">Value and Cost of Information Systems</title> <unitdate calendar="gregorian" era="ce">(1974)</unitdate>, <bibref linktype="simple">p.3869</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.10.9" score="1" C-ORDER="246">
+ <did>
+ <unittitle>122) <title linktype="simple">Economics of Organizational Systems</title> <unitdate calendar="gregorian" era="ce">(1975)</unitdate>, <bibref linktype="simple">p.3894</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.10.10" score="1" C-ORDER="247">
+ <did>
+ <unittitle>123) <title linktype="simple">Individual and Organized Decision Making</title> <unitdate calendar="gregorian" era="ce">(1974)</unitdate>, <bibref linktype="simple">p.3902</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.10.11" score="1" C-ORDER="248">
+ <did>
+ <unittitle>124) <title linktype="simple">Utilities, Psychological Values, and the Training of Decision-Makers</title> <unitdate calendar="gregorian" era="ce">(1975)</unitdate>, <bibref linktype="simple">p.3913</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.10.12" score="1" C-ORDER="249">
+ <did>
+ <unittitle>125) <title linktype="simple">Does Decreasing Marginal Utility of Income Guarantee the Existence of a “Just” Progressive Income Tax</title> <unitdate calendar="gregorian" era="ce">(1975)</unitdate>, <bibref linktype="simple">p.3934</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.10.13" score="1" C-ORDER="250">
+ <did>
+ <unittitle>126) <title linktype="simple">The Organizer's Decision-Making</title> <unitdate calendar="gregorian" era="ce">(1975)</unitdate>, <bibref linktype="simple">p.3938</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.10.14" score="1" C-ORDER="251">
+ <did>
+ <unittitle>127) <title linktype="simple">Personal Probabilities of Probabilities</title> <unitdate calendar="gregorian" era="ce">(1975)</unitdate>, <bibref linktype="simple">p.3946</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.10.15" score="1" C-ORDER="252">
+ <did>
+ <unittitle>128) <title linktype="simple">Partial Knowledge, Entropy, and Estimation</title> <unitdate calendar="gregorian" era="ce">(1975)</unitdate>, <bibref linktype="simple">p.3980</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.10.16" score="1" C-ORDER="253">
+ <did>
+ <unittitle>129) <title linktype="simple">Entropy, Economics, Physics</title> <unitdate calendar="gregorian" era="ce">(1975)</unitdate>, <bibref linktype="simple">p.3987</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.10.17" score="1" C-ORDER="254">
+ <did>
+ <unittitle>130) <title linktype="simple">Optimal Incentives in an Organization</title> <unitdate calendar="gregorian" era="ce">(1976)</unitdate>, <bibref linktype="simple">p.3996</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.10.18" score="1" C-ORDER="255">
+ <did>
+ <unittitle>131) <title linktype="simple">Are Norms Unique? A Brief Remark</title> <unitdate calendar="gregorian" era="ce">(1976)</unitdate>, <bibref linktype="simple">p.4010</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.10.19" score="1" C-ORDER="256">
+ <did>
+ <unittitle>132) <title linktype="simple">Guided Soul-Searching for Multi-Criterion Decisions</title> <unitdate calendar="gregorian" era="ce">(1976)</unitdate>, <bibref linktype="simple">p.4014</bibref>.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.9.10.20" score="1" C-ORDER="257">
+ <did>
+ <unittitle>133) <title linktype="simple">Efficient Organizational Design</title> <unitdate calendar="gregorian" era="ce">(1977)</unitdate>, <bibref linktype="simple">p.4031</bibref>.</unittitle>
+ </did>
+ </c03>
+ </c02>
+ </c01>
+ <c01 id="c01-1.3.6.10" level="series" score="1" C-ORDER="258">
+ <did>
+ <container type="Box" label="Boxes">130-131</container>
+ <unittitle>Colloquium Documents from the Western Management Science Institute Interdisciplinary Colloquium on Mathematics in the Behavioural Sciences</unittitle>
+ </did>
+ <c02 level="file" id="c02-1.3.6.10.2" score="1" C-ORDER="259">
+ <did>
+ <container type="Box" label="Box">130</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">1960/61-1965/66.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.10.3" score="1" C-ORDER="260">
+ <did>
+ <container type="Box" label="Box">131</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">1966/67-1974/75.</unitdate></unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 id="c01-1.3.6.11" level="series" score="1" C-ORDER="261">
+ <did>
+ <container type="Box" label="Boxes">169-172</container>
+ <unittitle>Correspondence. <unitdate calendar="gregorian" era="ce">1960s</unitdate></unittitle>
+ </did>
+ <c02 level="file" id="c02-1.3.6.11.2" score="1" C-ORDER="262">
+ <did>
+ <container type="Box" label="Box">169</container>
+ <unittitle>E - H.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.11.3" score="1" C-ORDER="263">
+ <did>
+ <container type="Box" label="Box">170</container>
+ <unittitle>I - Q.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.11.4" score="1" C-ORDER="264">
+ <did>
+ <container type="Box" label="Box">171</container>
+ <unittitle>P - S.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.11.5" score="1" C-ORDER="265">
+ <did>
+ <container type="Box" label="Box">172</container>
+ <unittitle>T - Z.</unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 id="c01-1.3.6.12" level="series" score="1" C-ORDER="266">
+ <did>
+ <container type="Box" label="Boxes">182-183</container>
+ <unittitle>Correspondence marked “University, A - Z”</unittitle>
+ </did>
+ <c02 level="file" id="c02-1.3.6.12.2" score="1" C-ORDER="267">
+ <did>
+ <container type="Box" label="Box">182</container>
+ <unittitle>A - Brei, and “MacCrimmon.”</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.12.3" score="1" C-ORDER="268">
+ <did>
+ <container type="Box" label="Box">183</container>
+ <unittitle>Bro - D.</unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="series" id="c01-1.3.6.13" score="1" C-ORDER="269">
+ <did>
+ <container type="Box" label="Boxes">184-185</container>
+ <unittitle>Correspondence. <unitdate calendar="gregorian" era="ce">1960s</unitdate>, Marked “Desk File, A - M”</unittitle>
+ </did>
+ <c02 level="file" id="c02-1.3.6.13.2" score="1" C-ORDER="270">
+ <did>
+ <container type="Box" label="Box">184</container>
+ <unittitle>A - B.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.13.3" score="1" C-ORDER="271">
+ <did>
+ <container type="Box" label="Box">185</container>
+ <unittitle>C - Da.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.13.4" score="1" C-ORDER="272">
+ <did>
+ <container type="Box" label="Box">186</container>
+ <unittitle>De - F.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.13.5" score="1" C-ORDER="273">
+ <did>
+ <container type="Box" label="Box">187</container>
+ <unittitle>Fe - H.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.13.6" score="1" C-ORDER="274">
+ <did>
+ <container type="Box" label="Box">188</container>
+ <unittitle>Ha - K.</unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 id="c01-1.3.6.14" level="series" score="1" C-ORDER="275">
+ <did>
+ <container type="Box" label="Boxes">189-194</container>
+ <unittitle>Correspondence. <unitdate calendar="gregorian" era="ce">1960s</unitdate>, Marked “Z - F UCLA Office”</unittitle>
+ </did>
+ <c02 level="file" id="c02-1.3.6.14.2" score="1" C-ORDER="276">
+ <did>
+ <container type="Box" label="Box">189</container>
+ <unittitle>F - N.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.14.3" score="1" C-ORDER="277">
+ <did>
+ <container type="Box" label="Box">190</container>
+ <unittitle>O - Rad.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.14.4" score="1" C-ORDER="278">
+ <did>
+ <container type="Box" label="Box">191</container>
+ <unittitle>Rai - St.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.14.5" score="1" C-ORDER="279">
+ <did>
+ <container type="Box" label="Box">192</container>
+ <unittitle>Su - Th.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.14.6" score="1" C-ORDER="280">
+ <did>
+ <container type="Box" label="Box">193</container>
+ <unittitle>Ti - V.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.14.7" score="1" C-ORDER="281">
+ <did>
+ <container type="Box" label="Box">194</container>
+ <unittitle>W - Z.</unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="series" id="c01-1.3.6.15" score="1" C-ORDER="282">
+ <did>
+ <container type="Box" label="Boxes">195-200</container>
+ <unittitle>Correspondence. <unitdate calendar="gregorian" era="ce">1978</unitdate>, Marked “A - E UCLA”</unittitle>
+ </did>
+ <c02 level="file" id="c02-1.3.6.15.2" score="1" C-ORDER="283">
+ <did>
+ <container type="Box" label="Box">196</container>
+ <unittitle>E - H.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.15.3" score="1" C-ORDER="284">
+ <did>
+ <container type="Box" label="Box">197</container>
+ <unittitle>I - N.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.15.4" score="1" C-ORDER="285">
+ <did>
+ <container type="Box" label="Box">198</container>
+ <unittitle>N - O.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.15.5" score="1" C-ORDER="286">
+ <did>
+ <container type="Box" label="Box">199</container>
+ <unittitle>O - R.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.15.6" score="1" C-ORDER="287">
+ <did>
+ <container type="Box" label="Box">200</container>
+ <unittitle>S - Z.</unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 id="c01-1.3.6.16" level="series" score="1" C-ORDER="288">
+ <did>
+ <unittitle>[Miscellaneous. <unitdate calendar="gregorian" era="ce">v.d.]]</unitdate></unittitle>
+ </did>
+ <c02 level="file" id="c02-1.3.6.16.2" score="2" C-ORDER="289">
+ <did>
+ <container type="Box" label="Box">119</container>
+ <unittitle>Miscellaneous correspondence files. <unitdate calendar="gregorian" era="ce">ca. 1957-1959.</unitdate></unittitle>
+ </did>
+ <scopecontent>
+ <p>Including Duncan Luce and Gerard Debrau.</p>
+ </scopecontent>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.3" score="2" C-ORDER="291">
+ <did>
+ <container type="Box" label="Box">120</container>
+ <unittitle>Correspondence.</unittitle>
+ <physdesc> (2 box files)</physdesc>
+ </did>
+ <scopecontent>
+ <p>1) Geoffrion.</p>
+ <p>2) Management, Science Referencing.</p>
+ </scopecontent>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.4" score="1" C-ORDER="293">
+ <did>
+ <container type="Box" label="Box">121</container>
+ <unittitle>Correspondence, papers and printed materials relating to course 203A. <unitdate calendar="gregorian" era="ce">ca. 1965-1966.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.5" score="1" C-ORDER="294">
+ <did>
+ <container type="Box" label="Box">122</container>
+ <unittitle>Research materials.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.6" score="1" C-ORDER="295">
+ <did>
+ <container type="Box" label="Box">122</container>
+ <unittitle>Materials relating to course 203B. <unitdate calendar="gregorian" era="ce">1961-1967.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.7" score="1" C-ORDER="296">
+ <did>
+ <container type="Box" label="Box">122</container>
+ <unittitle>Loose correspondence. <unitdate calendar="gregorian" era="ce">1960s-1970s.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.8" score="1" C-ORDER="297">
+ <did>
+ <container type="Box" label="Box">123</container>
+ <unittitle>Printed materials for course 203B.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.9" score="2" C-ORDER="298">
+ <did>
+ <container type="Box" label="Box">124</container>
+ <unittitle>Research and lecture materials relating to course 203C, relating to information economics. <unitdate calendar="gregorian" era="ce">ca. 1962-1969.</unitdate></unittitle>
+ </did>
+ <scopecontent>
+ <p>Includes copy of J. Marschak's working paper, “Information Economics Reconsidered,” <unitdate calendar="gregorian" era="ce">1969.</unitdate></p>
+ </scopecontent>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.10" score="1" C-ORDER="300">
+ <did>
+ <container type="Box" label="Box">125</container>
+ <unittitle>Research proposals, Office of Naval Research, National Science Foundation. <unitdate calendar="gregorian" era="ce">1960s.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.11" score="1" C-ORDER="301">
+ <did>
+ <container type="Box" label="Box">125</container>
+ <unittitle>Various files of correspondence. <unitdate calendar="gregorian" era="ce">1960s.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.12" score="1" C-ORDER="302">
+ <did>
+ <container type="Box" label="Box">125</container>
+ <unittitle>Notecards for course 203A.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.13" score="1" C-ORDER="303">
+ <did>
+ <container type="Box" label="Box">126</container>
+ <unittitle>Office of Naval Research reports and proposals. <unitdate calendar="gregorian" era="ce">1960s.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.14" score="1" C-ORDER="304">
+ <did>
+ <container type="Box" label="Box">126</container>
+ <unittitle>National Science Foundation proposals. <unitdate calendar="gregorian" era="ce">1960s.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.15" score="2" C-ORDER="305">
+ <did>
+ <container type="Box" label="Box">127</container>
+ <unittitle>Printed and other material relating to colloquia and the Graduate School of Management. <unitdate calendar="gregorian" era="ce">1960s.</unitdate></unittitle>
+ </did>
+ <scopecontent>
+ <p>Includes correspondence.</p>
+ </scopecontent>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.16" score="1" C-ORDER="307">
+ <did>
+ <container type="Box" label="Box">128</container>
+ <unittitle>Materials relating to colloquia, offprints and other printed materials (“E - L”) sent to J. Marschak. <unitdate calendar="gregorian" era="ce">1961-1970.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.17" score="1" C-ORDER="308">
+ <did>
+ <container type="Box" label="Box">129</container>
+ <unittitle>Western Management Science Institute staff, research and Ph.D. candidate files. <unitdate calendar="gregorian" era="ce">1960s.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.18" score="1" C-ORDER="309">
+ <did>
+ <container type="Box" label="Box">129</container>
+ <unittitle>Office of Naval Research budgets and annual reports. <unitdate calendar="gregorian" era="ce">1964/65.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.19" score="1" C-ORDER="310">
+ <did>
+ <container type="Box" label="Box">132</container>
+ <unittitle>Western Management Science Institute: colloquium reprints. <unitdate calendar="gregorian" era="ce">1959/60-1969/70</unitdate>, and abstracts of working papers and reprints. <unitdate calendar="gregorian" era="ce">1965-1976.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.20" score="1" C-ORDER="311">
+ <did>
+ <container type="Box" label="Box">133</container>
+ <unittitle>Various offprints, correspondence and papers, some relating to a colloquium. <unitdate calendar="gregorian" era="ce">1970.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.21" score="1" C-ORDER="312">
+ <did>
+ <container type="Box" label="Box">134</container>
+ <unittitle>University of Michigan Seminars: papers, etc. <unitdate calendar="gregorian" era="ce">1952-1954.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.22" score="1" C-ORDER="313">
+ <did>
+ <container type="Box" label="Box">135</container>
+ <unittitle>Reports and papers and various individuals.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.23" score="1" C-ORDER="314">
+ <did>
+ <container type="Box" label="Box">136</container>
+ <unittitle>Offprints and other printed items. <unitdate calendar="gregorian" era="ce">1930s.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.24" score="1" C-ORDER="315">
+ <did>
+ <container type="Box" label="Box">137</container>
+ <unittitle>Miscellaneous research materials.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.25" score="1" C-ORDER="316">
+ <did>
+ <container type="Box" label="Box">138</container>
+ <unittitle>Correspondence and papers relating to “Behavioural Science Referencing,” <unitdate calendar="gregorian" era="ce">1968-75.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.26" score="1" C-ORDER="317">
+ <did>
+ <container type="Box" label="Box">139</container>
+ <unittitle>Publications, mostly <title linktype="simple">General Systems</title>, (yearbook of the Society for General Systems Research)</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.27" score="1" C-ORDER="318">
+ <did>
+ <container type="Box" label="Box">140</container>
+ <unittitle>Papers relating to J. Marschak research projects (?).</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.28" score="1" C-ORDER="319">
+ <did>
+ <container type="Box" label="Box">141</container>
+ <unittitle>Printed material.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.29" score="1" C-ORDER="320">
+ <did>
+ <container type="Box" label="Box">141</container>
+ <unittitle>Correspondence with W.W. Cooper. <unitdate calendar="gregorian" era="ce">1975.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.30" score="1" C-ORDER="321">
+ <did>
+ <container type="Box" label="Box">141</container>
+ <unittitle>Miscellaneous correspondence, found loose. <unitdate calendar="gregorian" era="ce">1940s.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.31" score="1" C-ORDER="322">
+ <did>
+ <container type="Box" label="Box">142</container>
+ <unittitle>Correspondence, including material relating to Jewish organizations, late <unitdate calendar="gregorian" era="ce">1920s-1930s.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.32" score="1" C-ORDER="323">
+ <did>
+ <container type="Box" label="Boxes">143-146</container>
+ <unittitle>Correspondence. <unitdate calendar="gregorian" era="ce">1920s-1930s</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.33" score="1" C-ORDER="324">
+ <did>
+ <container type="Box" label="Box">147</container>
+ <unittitle>Correspondence. <unitdate calendar="gregorian" era="ce">1930s.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.34" score="1" C-ORDER="325">
+ <did>
+ <container type="Box" label="Box">148</container>
+ <unittitle>Cowles Commission correspondence. <unitdate calendar="gregorian" era="ce">1940s.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.35" score="1" C-ORDER="326">
+ <did>
+ <container type="Box" label="Box">149</container>
+ <unittitle>University of Chicago material, mostly faculty bulletins, and senate and departmental minutes. <unitdate calendar="gregorian" era="ce">1940s.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.36" score="2" C-ORDER="327">
+ <did>
+ <container type="Box" label="Box">150</container>
+ <unittitle>Papers and notes, and correspondence with John Harsanyi. <unitdate calendar="gregorian" era="ce">1950s.</unitdate></unittitle>
+ </did>
+ <scopecontent>
+ <p>Includes draft writings for Cowles Commission (?).</p>
+ </scopecontent>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.37" score="1" C-ORDER="329">
+ <did>
+ <container type="Box" label="Box">151</container>
+ <unittitle>Correspondence and papers relating to the World Statistical Conference. <unitdate calendar="gregorian" era="ce">1947-1948.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.38" score="1" C-ORDER="330">
+ <did>
+ <container type="Box" label="Box">152</container>
+ <unittitle>Correspondence <emph render="italic">re</emph> the World Statistical Conference. <unitdate calendar="gregorian" era="ce">1947-1948.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.39" score="1" C-ORDER="331">
+ <did>
+ <container type="Box" label="Box">152</container>
+ <unittitle>Correspondence <emph render="italic">re</emph> J. Marschak's move from Chicago to Yale University.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.40" score="1" C-ORDER="332">
+ <did>
+ <container type="Box" label="Box">153</container>
+ <unittitle>Abraham Wald reprints and correspondence.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.41" score="1" C-ORDER="333">
+ <did>
+ <container type="Box" label="Box">153</container>
+ <unittitle>Printed articles etc. by Leonid Hurwicz.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.42" score="2" C-ORDER="334">
+ <did>
+ <container type="Box" label="Box">154</container>
+ <unittitle>Correspondence. <unitdate calendar="gregorian" era="ce">1930s-1950s.</unitdate></unittitle>
+ </did>
+ <scopecontent>
+ <p>Includes letter from Leo Szilard in file, “Offizielle.”</p>
+ </scopecontent>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.43" score="2" C-ORDER="336">
+ <did>
+ <container type="Box" label="Box">155</container>
+ <unittitle>Correspondence. <unitdate calendar="gregorian" era="ce">1930s-1950s.</unitdate></unittitle>
+ </did>
+ <scopecontent>
+ <p>Includes letter from Leo Szilard in file, “Refugees.”</p>
+ </scopecontent>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.44" score="1" C-ORDER="338">
+ <did>
+ <container type="Box" label="Box">156</container>
+ <unittitle>Correspondence. <unitdate calendar="gregorian" era="ce">1930s-1950s.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.45" score="1" C-ORDER="339">
+ <did>
+ <container type="Box" label="Box">157</container>
+ <unittitle>Correspondence and papers. <unitdate calendar="gregorian" era="ce">1950s.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.46" score="1" C-ORDER="340">
+ <did>
+ <container type="Box" label="Box">158</container>
+ <unittitle>Correspondence and papers. <unitdate calendar="gregorian" era="ce">1920s (?)-1970s.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.47" score="1" C-ORDER="341">
+ <did>
+ <container type="Box" label="Box">159</container>
+ <unittitle>Correspondence and papers. <unitdate calendar="gregorian" era="ce">1940s-1950s.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.48" score="1" C-ORDER="342">
+ <did>
+ <container type="Box" label="Box">160</container>
+ <unittitle>Correspondence, reports and papers. <unitdate calendar="gregorian" era="ce">1940s-1970s.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.49" score="2" C-ORDER="343">
+ <did>
+ <container type="Box" label="Box">161</container>
+ <unittitle>Research notes and materials. <unitdate calendar="gregorian" era="ce">1950s-1960s.</unitdate></unittitle>
+ </did>
+ <scopecontent>
+ <p>Includes correspondence.</p>
+ </scopecontent>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.50" score="1" C-ORDER="345">
+ <did>
+ <container type="Box" label="Box">162</container>
+ <unittitle>Research notes and course materials.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.51" score="2" C-ORDER="346">
+ <did>
+ <container type="Box" label="Box">163</container>
+ <unittitle>Research notes and materials. <unitdate calendar="gregorian" era="ce">early 1970s</unitdate> (very miscellaneous).</unittitle>
+ </did>
+ <scopecontent>
+ <p>Includes correspondence.</p>
+ </scopecontent>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.52" score="1" C-ORDER="348">
+ <did>
+ <container type="Box" label="Box">164</container>
+ <unittitle>Notecards (contents of a box file marked “Mexico”).</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.53" score="1" C-ORDER="349">
+ <did>
+ <container type="Box" label="Box">165</container>
+ <unittitle>Correspondence and papers relating to research proposals. <unitdate calendar="gregorian" era="ce">late 1970s.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.54" score="1" C-ORDER="350">
+ <did>
+ <container type="Box" label="Box">165</container>
+ <unittitle>Miscellaneous research materials.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.55" score="1" C-ORDER="351">
+ <did>
+ <container type="Box" label="Box">165</container>
+ <unittitle>Graduate School of Management materials, including <title linktype="simple">Handbook</title>.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.56" score="1" C-ORDER="352">
+ <did>
+ <container type="Box" label="Box">166</container>
+ <unittitle>Seminar papers and other writings by W.T. Ziemba, University of British Columbia. <unitdate calendar="gregorian" era="ce">1974-1976.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.57" score="1" C-ORDER="353">
+ <did>
+ <container type="Box" label="Box">167</container>
+ <unittitle>Seminar and course materials.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.58" score="1" C-ORDER="354">
+ <did>
+ <container type="Box" label="Box">168</container>
+ <unittitle>Miscellaneous class materials and correspondence. <unitdate calendar="gregorian" era="ce">ca. 1977.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.59" score="1" C-ORDER="355">
+ <did>
+ <container type="Box" label="Box">173</container>
+ <unittitle>Mostly correspondence, L - M. <unitdate calendar="gregorian" era="ce">1960s-1970s.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.60" score="1" C-ORDER="356">
+ <did>
+ <container type="Box" label="Box">174</container>
+ <unittitle>Mostly correspondence, M - N. <unitdate calendar="gregorian" era="ce">1960s-1970s.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.61" score="1" C-ORDER="357">
+ <did>
+ <container type="Box" label="Box">175</container>
+ <unittitle>Correspondence found loose, “M,” <unitdate calendar="gregorian" era="ce">1970s.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.62" score="1" C-ORDER="358">
+ <did>
+ <container type="Box" label="Box">175</container>
+ <unittitle>Papers, including correspondence, relating to a conference. <unitdate calendar="gregorian" era="ce">1977.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.63" score="2" C-ORDER="359">
+ <did>
+ <container type="Box" label="Box">176</container>
+ <unittitle>Correspondence and papers relating to Duncan Luce. <unitdate calendar="gregorian" era="ce">1962-1963.</unitdate></unittitle>
+ </did>
+<scopecontent>
+<p>Also: Center for Advanced Studies “work statements,” <unitdate calendar="gregorian" era="ce">1955.</unitdate></p>
+</scopecontent>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.64" score="2" C-ORDER="361">
+ <did>
+ <container type="Box" label="Box">177</container>
+ <unittitle>Correspondence. <unitdate calendar="gregorian" era="ce">1957-1958.</unitdate></unittitle>
+ </did>
+<scopecontent>
+<p>Includes Cowles Foundation items.</p>
+ </scopecontent>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.65" score="2" C-ORDER="363">
+ <did>
+ <container type="Box" label="Box">177</container>
+ <unittitle>Correspondence with Koichi Miyasawa, University of Tokyo. <unitdate calendar="gregorian" era="ce">1965-1970.</unitdate></unittitle>
+ </did>
+<scopecontent>
+<p>Including offprints.</p>
+</scopecontent>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.66" score="1" C-ORDER="365">
+ <did>
+ <container type="Box" label="Box">178</container>
+ <unittitle>Correspondence of J. Marschak as President Elect of the American Economic Association, A - P. <unitdate calendar="gregorian" era="ce">1977.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.67" score="1" C-ORDER="366">
+ <did>
+ <container type="Box" label="Box">179</container>
+ <unittitle>Correspondence relating to the American Economic Association Program Committee. <unitdate calendar="gregorian" era="ce">1977.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.68" score="1" C-ORDER="367">
+ <did>
+ <container type="Box" label="Box">180</container>
+ <unittitle>Correspondence of J. Marschak as President Elect of the American Economic Association, Q - Z.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.69" score="1" C-ORDER="368">
+ <did>
+ <container type="Box" label="Box">181</container>
+ <unittitle>Papers produced at the Hebrew University of Jerusalem. Israel. <unitdate calendar="gregorian" era="ce">1968-1972.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.70" score="1" C-ORDER="369">
+ <did>
+ <container type="Box" label="Boxes">201-203</container>
+ <unittitle>“Publications--others.”</unittitle>
+ </did>
+ </c02>
+ </c01>
+ </dsc>
+ </archdesc>
+</ead>
