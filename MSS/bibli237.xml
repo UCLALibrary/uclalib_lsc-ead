@@ -1,0 +1,294 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ead>
+ <eadheader repositoryencoding="iso15511" countryencoding="iso3166-1" dateencoding="iso8601" scriptencoding="iso15924" audience="internal" langencoding="iso639-2b" findaidstatus="edited-full-draft"><eadid xmlns:cdlpath="http://www.cdlib.org/path/" countrycode="us" identifier="ark:/13030/tf7r29p2k0" mainagencycode="CLU-SC" publicid="PUBLIC &quot;-//University of California, Los&#10;Angeles::Library Special Collections//TEXT&#10;(US::CLU-SC::237::Bibliographical Subject Index)//EN&quot; &quot;bibli237.sgm&quot;" cdlpath:parent="ark:/13030/tf129008pn" cdlpath:grandparent="ark:/13030/tf8z09p95s">bibli237.xml</eadid><filedesc>
+ <titlestmt>
+ <titleproper>Finding Aid for the Bibliographical Subject Index, 1840</titleproper><titleproper type="filing">Bibliographical Subject Index</titleproper>
+ <author>Processed by UCLA Library Special Collections staff; machine-readable finding aid created by Caroline Cubé</author>
+ </titlestmt>
+ <publicationstmt>
+ <publisher>UCLA Library Special Collections</publisher>
+ <address>
+ <addressline>UCLA Library Special Collections staff</addressline>
+ <addressline>Room A1713, Charles E. Young Research Library</addressline>
+ <addressline>Box 951575</addressline>
+ <addressline>Los Angeles, CA 90095-1575</addressline>
+ <addressline>Email: spec-coll@library.ucla.edu</addressline>
+ <addressline>URL: http://www.library.ucla.edu/libraries/special/scweb/</addressline>
+ </address>
+ <date calendar="gregorian" era="ce">© 1999</date>
+ <p>The Regents of the University of California. All rights reserved.</p>
+ </publicationstmt>
+ </filedesc><profiledesc>
+ <creation>Machine-readable finding aid derived from database containing
+container list structure and data, encoding added via MS Access or other database program, <date calendar="gregorian" era="ce">unknown date</date>. Frontmatter gathered from MARC record. Supplementary encoding and revision supplied by Caroline Cubé.</creation>
+ <langusage>Description is in <language>English.</language></langusage>
+ </profiledesc><revisiondesc>
+ <change>
+ <date calendar="gregorian" era="ce" normal="20040323">March 23, 2004</date>
+ <item>PUBLIC "-//University of California, Los
+Angeles::Library Special Collections//TEXT
+(US::CLU::237::Bibliographical Subject Index)//EN" "bibli237.sgm" converted from EAD 1.0 to 2002 by v1to02.cdl.xsl (2004-09-16).</item>
+ </change>
+ </revisiondesc></eadheader>
+ <frontmatter>
+ <titlepage>
+ <titleproper>Finding Aid for the Bibliographical Subject Index, 1840</titleproper>
+ <num>Collection number: 237</num>
+ <publisher>UCLA Librar Special Collections
+<lb/>UCLA Library Special Collections staff
+<lb/><extptr linktype="simple" show="embed" actuate="onload"/><lb/>Los Angeles, CA</publisher>
+ <list type="simple">
+ <head>Contact Information</head>
+ <item>UCLA Library Special Collections staff</item>
+ <item>UCLA Library Special Collections</item>
+ <item>Room A1713, Charles E. Young Research Library</item>
+ <item>Box 951575</item>
+ <item>Los Angeles, CA 90095-1575</item>
+ <item>Telephone: 310/825-4988 (10:00 a.m. - 4:45 p.m., Pacific 
+Time)</item>
+ <item>Email: spec-coll@library.ucla.edu</item>
+ <item>URL: http://www.library.ucla.edu/libraries/special/scweb/</item>
+ </list>
+ <list type="deflist">
+ <defitem>
+ <label>Processed by:</label>
+ <item>UCLA Library Special Collections staff</item>
+ </defitem>
+ <defitem>
+ <label>Encoded by:</label>
+ <item>Caroline Cubé</item>
+ </defitem>
+ <defitem>
+ <label>Online finding aid edited by:</label>
+ <item>Josh Fiala, May 2002</item>
+ </defitem>
+ </list>
+ <p>© 1999 The Regents of the University of California. All rights reserved.</p>
+ </titlepage>
+ </frontmatter>
+ <archdesc level="collection" id="archdesc-1.3">
+ <did id="did-1.8.1">
+ <head>Descriptive Summary</head>
+ <unittitle label="Title">Bibliographical Subject Index, </unittitle>
+<unitdate calendar="gregorian" era="ce" type="inclusive">1840</unitdate>
+ <unitid label="Collection number" countrycode="US" repositorycode="CLU-SC">237</unitid>
+ <physdesc label="Extent">
+ <extent>27 oversize boxes</extent>
+ </physdesc>
+ <repository label="Repository">
+ <corpname>University of California, Los Angeles. Library Special Collections.</corpname>
+ <address>
+ <addressline>Los Angeles, California 90095-1575</addressline>
+ </address>
+ </repository>
+ <physloc label="Physical location">Stored off-site at SRLF. Advance notice is required for access to the collection. Please contact the UCLA Library Special Collections Reference Desk for paging information.</physloc>
+ <langmaterial label="Language">
+ <language langcode="eng">English.</language>
+ </langmaterial>
+ </did>
+ <descgrp type="admininfo" id="descgrp-1.8.2">
+ <head>Administrative Information</head>
+ <userestrict>
+ <head>Restrictions on Use and Reproduction</head>
+ <p>Property rights to the physical object belong to the UCLA Library Special Collections. Literary rights, including copyright, are retained by the creators and their heirs. It is the responsibility of the researcher to determine who holds the copyright and pursue the copyright owner or his or her heir for permission to publish where The UC Regents do not hold the copyright.</p>
+ </userestrict>
+ <accessrestrict>
+ <head>Restrictions on Access</head>
+<p>COLLECTION STORED OFF-SITE AT SRLF: Open for research. Advance notice required for access. Contact the UCLA Library Special Collections Reference Desk for paging information.</p>
+ </accessrestrict>
+ <prefercite>
+ <head>Preferred Citation</head>
+ <p>[Identification of item], Bibliographical Subject Index (Collection 237). UCLA Library Special Collections, Charles E. Young Research Library.</p>
+ </prefercite>
+<odd>
+<head>UCLA Catalog Record ID</head>
+<p> UCLA Catalog Record ID: <extref actuate="onrequest" show="new" href="http://catalog.library.ucla.edu/vwebv/holdingsInfo?bibId=4230374">4230374</extref></p>
+</odd>
+ </descgrp>
+ <scopecontent id="scopecontent-1.8.3">
+ <head>Scope and Content</head>
+ <p>Collection consists of clippings from English dealer catalogs and lists, and arranged alphabetically under subject headings supplied by the compiler. Clippings are mounted on some 4000 sheets, with each clipping headed by an author, catchword title or subject entry.</p>
+ </scopecontent>
+ <arrangement id="arrangement-1.8.4">
+ <head>Organization and Arrangement</head>
+ <p>Collection arranged alphabetically by subject.</p>
+ </arrangement>
+ <controlaccess id="controlaccess-1.8.5">
+ <head>Indexing Terms</head>
+ <p>The following terms have been used to index the description of this collection in the library's online public access catalog.</p>
+<controlaccess>
+<head>Subjects</head>
+ <subject source="lcsh" encodinganalog="650">Catalogs, Booksellers'--England--Archival resources.</subject>
+<controlaccess>
+<head>Genres and Forms of Material</head>
+ <genreform source="aat" encodinganalog="655">Subject indexes.</genreform>
+</controlaccess>
+</controlaccess>
+</controlaccess>
+ <dsc type="in-depth" id="dsc-1.8.6" score="1" C-ORDER="1" MAX-C-ORDER="28">
+ <head>Container List</head>
+ <c01 level="file" id="c01-1.8.6.2" score="1" C-ORDER="2">
+ <did>
+ <container label="Box" type="Box"> 1</container>
+ <unittitle>Aberdeen - Belgium.</unittitle>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.3" score="1" C-ORDER="3">
+ <did>
+ <container label="Box" type="Box"> 2</container>
+ <unittitle>Bell - Carlisle.</unittitle>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.4" score="1" C-ORDER="4">
+ <did>
+ <container label="Box" type="Box"> 3</container>
+ <unittitle>Carmarthen - Chapbooks.</unittitle>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.5" score="1" C-ORDER="5">
+ <did>
+ <container label="Box" type="Box"> 4</container>
+ <unittitle>Chapman - Chronicles.</unittitle>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.6" score="1" C-ORDER="6">
+ <did>
+ <container label="Box" type="Box"> 5</container>
+ <unittitle>Church history - Crime.</unittitle>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.7" score="1" C-ORDER="7">
+ <did>
+ <container label="Box" type="Box"> 6</container>
+ <unittitle>Croce - Drake.</unittitle>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.8" score="1" C-ORDER="8">
+ <did>
+ <container label="Box" type="Box"> 7</container>
+ <unittitle>Drama - Dyneley.</unittitle>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.9" score="1" C-ORDER="9">
+ <did>
+ <container label="Box" type="Box"> 8</container>
+ <unittitle>Earl Marshal - Eyre.</unittitle>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.10" score="1" C-ORDER="10">
+ <did>
+ <container label="Box" type="Box"> 9</container>
+ <unittitle>Facetiae - Gill.</unittitle>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.11" score="1" C-ORDER="11">
+ <did>
+ <container label="Box" type="Box">10</container>
+ <unittitle>Habington - Hymns.</unittitle>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.12" score="1" C-ORDER="12">
+ <did>
+ <container label="Box" type="Box">11</container>
+ <unittitle>Ireland.</unittitle>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.13" score="1" C-ORDER="13">
+ <did>
+ <container label="Box" type="Box">12</container>
+ <unittitle>Idle - Ivie.</unittitle>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.14" score="1" C-ORDER="14">
+ <did>
+ <container label="Box" type="Box">13</container>
+ <unittitle>Jackson - Knox.</unittitle>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.15" score="1" C-ORDER="15">
+ <did>
+ <container label="Box" type="Box">14</container>
+ <unittitle>Labour - May Games.</unittitle>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.16" score="1" C-ORDER="16">
+ <did>
+ <container label="Box" type="Box">15</container>
+ <unittitle>London, 1.</unittitle>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.17" score="1" C-ORDER="17">
+ <did>
+ <container label="Box" type="Box">16</container>
+ <unittitle>London, 2 - 6.</unittitle>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.18" score="1" C-ORDER="18">
+ <did>
+ <container label="Box" type="Box">17</container>
+ <unittitle>Mazarinades - Norfolk.</unittitle>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.19" score="1" C-ORDER="19">
+ <did>
+ <container label="Box" type="Box">18</container>
+ <unittitle>Norfolk - Oxley.</unittitle>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.20" score="1" C-ORDER="20">
+ <did>
+ <container label="Box" type="Box">19</container>
+ <unittitle>Pace - Priapus.</unittitle>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.21" score="1" C-ORDER="21">
+ <did>
+ <container label="Box" type="Box">20</container>
+ <unittitle>Price - Remarkable characters.</unittitle>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.22" score="1" C-ORDER="22">
+ <did>
+ <container label="Box" type="Box">21</container>
+ <unittitle>Respublicae - Solitude.</unittitle>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.23" score="1" C-ORDER="23">
+ <did>
+ <container label="Box" type="Box">22</container>
+ <unittitle>Somerset - Sykes.</unittitle>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.24" score="1" C-ORDER="24">
+ <did>
+ <container label="Box" type="Box">23</container>
+ <unittitle>Tafiletta - Trent.</unittitle>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.25" score="1" C-ORDER="25">
+ <did>
+ <container label="Box" type="Box">24</container>
+ <unittitle>Trials.</unittitle>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.26" score="1" C-ORDER="26">
+ <did>
+ <container label="Box" type="Box">25</container>
+ <unittitle>Trepanning - Winter.</unittitle>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.27" score="1" C-ORDER="27">
+ <did>
+ <container label="Box" type="Box">26</container>
+ <unittitle>Wit - Zouch.</unittitle>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.6.28" score="1" C-ORDER="28">
+ <did>
+ <container label="Box" type="Box">27</container>
+ <unittitle>Tracts, historical, etc.</unittitle>
+ </did>
+ </c01>
+ </dsc>
+ </archdesc>
+</ead>
