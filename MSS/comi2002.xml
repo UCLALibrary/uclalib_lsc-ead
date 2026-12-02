@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:isbn:1-931666-22-9 https://www.loc.gov/ead/ead.xsd"><eadheader countryencoding="iso3166-1" dateencoding="iso8601" langencoding="iso639-2b" repositoryencoding="iso15511"><eadid countrycode="US" mainagencycode="US-CLU-SC" url="https://www.oac.cdlib.org/findaid/ark:/13030/c83j3ndb">comi2002.xml</eadid><filedesc><titlestmt><titleproper type="filing">Comic Books Collection (first issues)</titleproper><titleproper>Finding Aid for the Collection of Comic Books, first issues <num>LSC.2002</num></titleproper><author>Finding aid prepared by Caroline Cubé, 2026.</author></titlestmt><publicationstmt><publisher>UCLA Library Special Collections</publisher><p><date>Online finding aid last updated  2026 December 1.</date></p><address><addressline>Room A1713, Charles E. Young Research Library</addressline><addressline>Box 951575</addressline><addressline>Los Angeles, CA 90095-1575</addressline><addressline>Business Number: 310-825-4988</addressline><addressline>Fax Number: 310-206-1864</addressline><addressline>AskLSC@library.ucla.edu</addressline><addressline>URL: <extptr xlink:href="https://www.library.ucla.edu/visit/locations/library-special-collections/" xlink:show="new" xlink:title="https://www.library.ucla.edu/visit/locations/library-special-collections/" xlink:type="simple"/></addressline></address><p>Finding aid description and metadata in this record are licensed under a Creative Commons Public Domain Designation (CC0 1.0 Universal). See <extref xlink:actuate="onRequest" xlink:show="new" xlink:href="https://n2t.net/ark:/21198/r2q81b7n">LSC's Metadata Rights Statement</extref> for more information.</p></publicationstmt></filedesc><profiledesc><creation>This finding aid was produced using ArchivesSpace on <date>2026-12-02 13:30:38 -0800</date>.</creation><langusage>Finding aid is in English</langusage><descrules>Describing Archives: A Content Standard</descrules></profiledesc></eadheader><archdesc level="collection">
+  <did>
+    <repository>
+      <corpname>UCLA Library Special Collections</corpname>
+    </repository>
+    <unittitle>Collection of comic books, first issues</unittitle>
+    <unitid>LSC.2002</unitid>
+    <physdesc altrender="part">
+      <extent altrender="materialtype spaceoccupied">18 boxes</extent>
+    </physdesc>
+    <physdesc altrender="part">
+      <extent altrender="materialtype spaceoccupied">6 oversize boxes</extent>
+    </physdesc>
+    <unitdate calendar="gregorian" datechar="creation">1936-</unitdate>
+    <physloc id="aspace_26205b1fb5dabeafd9f926a83c0dcfbb">Stored off-site. All requests to access special collections material must be made in advance using the request button located on this page.</physloc>
+    <langmaterial>
+      <language langcode="eng" scriptcode="Latn">English</language>
+    </langmaterial>
+  </did>
+  <accessrestrict id="aspace_6d925e33995bd01b5f437991626b8df6">
+    <head>Conditions Governing Access</head>
+<p>COLLECTION STORED OFF-SITE AT SRLF: Open for research. All requests to access special collections material must be made in advance using the request button located on this page.</p>  </accessrestrict>
+  <userestrict id="aspace_e49259946c43560a028af967406c3f6f">
+    <head>Conditions Governing Reproduction and Use</head>
+<p>Property rights to the physical objects belong to the UCLA Library Special Collections. All other rights, including copyright, are retained by the creators and their heirs. It is the responsibility of the researcher to determine who holds the copyright and pursue the copyright owner or his or her heir for permission to publish.</p>  </userestrict>
+  <odd id="aspace_1ff0d6b08965429e18502e9a3f8eea85">
+    <head>UCLA Catalog Record ID</head>
+<p>UCLA Catalog Record ID: <extref xlink:actuate="onRequest" xlink:show="new" xlink:href="https://search.library.ucla.edu/permalink/01UCS_LAL/tk6osu/alma999643353606533">999643353606533</extref></p>  </odd>
+  <prefercite id="aspace_16367dd72d334c924cddbb8f9fe70771">
+    <head>Preferred Citation</head>
+<p>[Identification of item], Collection of Comic Books, first issues (Collection 2002). UCLA Library Special Collections, Charles E. Young Research Library, University of California, Los Angeles.</p>  </prefercite>
+  <processinfo id="aspace_5305fffe08f03b839e318cc2d09c8648">
+    <head>Processing Information</head>
+<p>Collections are processed to a variety of levels depending on the work necessary to make them usable, their perceived user interest and research value, availability of staff and resources, and competing priorities. Library Special Collections provides a standard level of preservation and access for all collections and, when time and resources permit, conducts more intensive processing. These materials have been arranged and described according to national and local standards and best practices.</p><p>We are committed to providing ethical, inclusive, and anti-racist description of the materials we steward, and to remediating existing description of our materials that contains language that may be offensive or cause harm. We invite you to submit feedback about how our collections are described, and how they could be described more accurately, by filling out the form located on our website: <extref xlink:actuate="onRequest" xlink:show="new" xlink:href="https://n2t.net/ark:/21198/r2zs2tnj">Report Problematic Content and Description in UCLA's Library Collections and Archives.</extref></p>  </processinfo>
+  <odd id="aspace_ea0c26a8f4f0778bcba7c8ae2fdfc4b7">
+    <head>Unpublished Inventory Available</head>
+<p>Please inquire at the UCLA Library Special Collections reference desk in the Charles E. Young Research Library.</p>  </odd>
+  <dsc/>
+</archdesc>
+</ead>
