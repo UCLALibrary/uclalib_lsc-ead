@@ -1,0 +1,616 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ead>
+ 
+ 
+ 
+ 
+ 
+ <eadheader repositoryencoding="iso15511" countryencoding="iso3166-1" dateencoding="iso8601" scriptencoding="iso15924" audience="internal" langencoding="iso639-2b" findaidstatus="edited-full-draft"><eadid xmlns:cdlpath="http://www.cdlib.org/path/" countrycode="us" identifier="ark:/13030/kt2b69p42c" mainagencycode="CLU-SC" publicid="PUBLIC &quot;-//University of California, Los&#10;Angeles::Library::Dept. of Special Collections//TEXT&#10;(US::CLU::238::Robert Payne Papers)//EN&quot; &quot;payne238.xml&quot;&#10;" cdlpath:parent="ark:/13030/tf129008pn" cdlpath:grandparent="ark:/13030/tf8z09p95s">payne238.xml</eadid><filedesc>
+ <titlestmt>
+ <titleproper>Finding Aid for the Robert Payne Papers, 1946-1964</titleproper><titleproper type="filing">Payne (Robert) Papers</titleproper>
+ <author>Processed by Manuscripts Division staff; machine-readable finding aid created by Caroline Cubé</author>
+ </titlestmt>
+ <publicationstmt>
+ <date calendar="gregorian" era="ce">© 2003</date>
+ <p>The Regents of the University of California. All rights reserved.</p>
+ </publicationstmt>
+ </filedesc><profiledesc>
+ <creation>Text OCR'd by Caroline Cubé from in-house card files, <date calendar="gregorian" era="ce">October 2003</date>. Machine-readable finding aid derived from rekeyed finding aid, encoding added via Notetab Pro. Online finding aid edited by Josh Fiala. Date of source: <date calendar="gregorian" era="ce">unknown</date>.</creation>
+ <langusage>Description is in <language>English.</language></langusage>
+ </profiledesc><revisiondesc>
+ <change>
+ <date calendar="gregorian" era="ce" normal="20040323">March 23, 2004</date>
+ <item>PUBLIC "-//University of California, Los
+Angeles::Library::Dept. of Special Collections//TEXT
+(US::CLU::238::Robert Payne Papers)//EN" "payne238.xml"
+ converted from EAD 1.0 to 2002 by v1to02.cdl.xsl (2004-09-16).</item>
+ </change>
+ </revisiondesc></eadheader>
+ <frontmatter>
+ <titlepage>
+ <titleproper>Finding Aid for the Robert Payne Papers, 1946-1964</titleproper>
+ <num>Collection number: 238</num>
+ <publisher>UCLA Library, Department of Special Collections
+<lb/>Manuscripts Division
+<lb/><extptr linktype="simple" actuate="onload" show="embed"/><lb/>Los Angeles, CA</publisher>
+ <list type="deflist">
+ <defitem>
+ <label>Processed by:</label>
+ <item>Manuscripts Division staff</item>
+ </defitem>
+ <defitem>
+ <label>Encoded by:</label>
+ <item>Caroline Cubé</item>
+ </defitem>
+ <defitem>
+ <label>Online finding aid edited by:</label>
+ <item>Josh Fiala, November 2003</item>
+ </defitem>
+ </list>
+ <p>© 2003 The Regents of the University of California. All rights reserved.</p>
+ </titlepage>
+ </frontmatter>
+ <archdesc level="collection" id="archdesc-1.3">
+ <did id="did-1.8.1">
+ <head>Descriptive Summary</head>
+ <unittitle label="Title">Robert Payne Papers, </unittitle>
+<unitdate calendar="gregorian" era="ce" type="inclusive">1946-1964</unitdate>
+<unitid label="Collection number" repositorycode="CLU-SC" countrycode="US">238</unitid>
+ <origination label="Creator">
+ <persname role="subject" source="lcnaf">Payne, Robert, 1911- </persname>
+ </origination>
+ <physdesc label="Extent">
+ <extent>12 boxes (6 linear ft.)</extent>
+ </physdesc>
+ <repository label="Repository">
+ <corpname>University of California, Los Angeles. Library. 
+<subarea>Dept. of Special Collections.</subarea></corpname>
+ <address>
+ <addressline>Los Angeles, California 90095-1575</addressline>
+ </address>
+ </repository>
+ <abstract label="Abstract">Pierre Stephen Robert Payne (1911-1983) was a professor of English poetry and lecturer in naval architecture (1943-46), head of the English deptartment at Alabama College, Montevallo (1949-54), war correspondent in Spain (1938), correspondent for the <title linktype="simple">Times of London</title> in Changsha, China (1942), the founding director of Columbia University Translation Center, and the author of books in a variety of subjects. The collection consists of literary manuscripts by Payne, letters from Payne to Lawrence Clark Powell and Louis Zukofsky, miscellaneous letters to Payne from various persons, ephemera, and pictures.</abstract>
+ <physloc label="Physical location">Stored off-site at SRLF. Advance notice is required for access to the collection. Please contact the UCLA Library, Department of Special Collections Reference Desk for paging information.</physloc>
+ <langmaterial label="Language">
+ <language langcode="eng">English.</language>
+ </langmaterial>
+ </did>
+ <descgrp type="admininfo" id="descgrp-1.8.2">
+ <head>Administrative Information</head>
+ <userestrict>
+ <head>Restrictions on Use and Reproduction</head>
+ <p>Property rights to the physical object belong to the UCLA Library, Department of Special Collections. Literary rights, including copyright, are retained by the creators and their heirs. It is the responsibility of the researcher to determine who holds the copyright and pursue the copyright owner or his or her heir for permission to publish where The UC Regents do not hold the copyright.</p>
+ </userestrict>
+ <accessrestrict>
+ <head>Restrictions on Access</head>
+ <p>COLLECTION STORED OFF-SITE AT SRLF: Advance notice required for access.</p>
+ </accessrestrict>
+ <acqinfo>
+ <head>Provenance/Source of Acquisition</head>
+ <p>Gift of Robert Payne, 1950-68.</p>
+ </acqinfo>
+ <prefercite>
+ <head>Preferred Citation</head>
+ <p>[Identification of item], Robert Payne Papers (Collection 238). Department of Special Collections, Charles E. Young Research Library, University of California, Los Angeles.</p>
+ </prefercite>
+<odd>
+<head>UCLA Catalog Record ID</head>
+<p> UCLA Catalog Record ID: <extref actuate="onrequest" show="new" href="http://catalog.library.ucla.edu/vwebv/holdingsInfo?bibId=4233563">4233563</extref></p>
+</odd>
+ </descgrp>
+ <bioghist id="bioghist-1.8.3">
+ <head>Biography</head>
+ <p>Pierre Stephen Robert Payne was born on December 4, 1911 in Saltash, Cornwall, England; came to the U.S. in 1946; attended Diocesan College, Rondebosch, South Africa (1929-30), University of Capetown (1931-32), University of Liverpool (1933-36), University of Munich (1937), and Sorbonne, University of Paris (1938); was shipwright's apprentice, Liverpool (1932-33), shipwright (1939-41) and armament officer (1941), Singapore Naval Base; translator, British Ministry of Information in Chungking, China (1941-42); professor of English poetry and lecturer in naval architecture (1943-46); head of English deptartment, Alabama College, Montevallo (1949-54); war correspondent in Spain (1938), and correspondent for the <title linktype="simple">Times of London</title> in Changsha, China (1942); was founding director of Columbia University Translation Center; wrote more than 100 books in a variety of subjects; publications include <title linktype="simple">Love and peace</title> (1945), <title linktype="simple">Forever China</title> (1945), <title linktype="simple">China awake</title> (1947), <title linktype="simple">The rose tree</title> (1947), <title linktype="simple">A house in Peking: a novel of 18th-century China</title> (1956), and <title linktype="simple">Lawrence of Arabia: a triumph</title> (1962); he died on February 18, 1983.</p>
+ </bioghist>
+ <scopecontent id="scopecontent-1.8.4">
+ <head>Scope and Content</head>
+ <p>Collection consists of literary manuscripts by Payne, letters from Payne to Lawrence Clark Powell and Louis Zukofsky, miscellaneous letters to Payne from various persons, ephemera, and pictures. Includes manuscripts of his <title linktype="simple">Alexander the god</title>, <title linktype="simple">The canal builders</title>, <title linktype="simple">The fathers of the western church</title>, <title linktype="simple">A house in Peking</title>, <title linktype="simple">The roaring boys</title>, <title linktype="simple">The splendor of Greece</title>, and others. </p>
+ </scopecontent>
+ <arrangement id="arrangement-1.8.5">
+ <head>Organization and Arrangement</head>
+ <p>Arranged in the following series: <list type="ordered"><item>Manuscripts of Robert Payne (Boxes 1-10).</item><item>Photographs, correspondence and ephemera (Box 11).</item><item><title linktype="simple">The white rajas of Sarawak</title>, <title linktype="simple">Ancient Greece</title>, <title linktype="simple">The barbarian</title> (Boxes 11-12).</item></list></p>
+ </arrangement>
+ <controlaccess id="controlaccess-1.8.6">
+ <head>Indexing Terms</head>
+ <p>The following terms have been used to index the description of this collection in the library's online public access catalog.</p>
+ <persname role="subject" source="lcnaf" encodinganalog="600">Payne, Robert, 1911- --Archives.</persname>
+ <occupation source="lcsh" encodinganalog="650">Authors--20th century--Archival resources.</occupation>
+ <occupation source="lcsh" encodinganalog="650">Poets--20th century--Archival resources.</occupation>
+ <genreform source="aat" encodinganalog="655">Manuscripts for publication.</genreform>
+ </controlaccess>
+ <dsc type="in-depth" id="dsc-1.8.7" score="2" C-ORDER="1" MAX-C-ORDER="81">
+ <head>Container List</head>
+ <note>
+ <p>
+ <emph render="italic">Description derived from in-house card files.</emph>
+ </p>
+ </note>
+ <c01 level="file" id="c01-1.8.7.3" score="2" C-ORDER="3">
+ <did>
+ <container type="Box" label="Box">5</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle><title linktype="simple">Alexander of Asia</title>. Montevallo, Alabama, <unitdate calendar="gregorian" era="ce">ca. 1954.</unitdate></unittitle>
+ <physdesc> 40 leaves. Typescript (incomplete) with holograph corrections.</physdesc>
+ </did>
+ <scopecontent>
+ <p>A play, apparently unpublished, based on Alexander the Great.</p>
+ </scopecontent>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.4" score="2" C-ORDER="5">
+ <did>
+ <container type="Box" label="Box">6</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle><title linktype="simple">Alexander the god</title>. Montevallo, Alabama, <unitdate calendar="gregorian" era="ce">ca. 1954.</unitdate></unittitle>
+ <physdesc> 328 leaves. Typescript with holograph corrections. In two envelopes.</physdesc>
+ </did>
+ <scopecontent>
+ <p>“Final version with emendations. R(obert] P[ayne].” First published by A.A. Wyn, New York, 1954.</p>
+ </scopecontent>
+ <c02 level="file" id="c02-1.8.7.4.3" score="2" C-ORDER="7">
+ <did>
+ <container type="Box" label="Box">6</container>
+ <unittitle>Another copy.</unittitle>
+ <physdesc> 255 leaves. Typescript (carbon), incomplete. In two envelopes.</physdesc>
+ </did>
+ <scopecontent>
+ <p>“Original version. Robert Payne.”</p>
+ </scopecontent>
+ </c02>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.5" score="2" C-ORDER="9">
+ <did>
+ <container type="Box" label="Box">1</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle><title linktype="simple">The blue negro imd other stories</title>, by Robert Payne. New York, Avon Publishing Company [<unitdate calendar="gregorian" era="ce">c. 1951</unitdate>].</unittitle>
+ <physdesc> 157pp. (Avon Pocket-size Books 373).</physdesc>
+ </did>
+ <note>
+ <p>
+ <note>
+ <p>In: Hearst Corporation Avon Book Division. Avon Book archive. New York, 1960- </p>
+ </note>
+ </p>
+ </note>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.6" score="2" C-ORDER="11">
+ <did>
+ <container type="Box" label="Box">4</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle><title linktype="simple">Brave harvest</title>, by Richard Cargoe [pseudonym] n.p., <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 215 leaves. Typescript with holograph corrections.</physdesc>
+</did>
+ <note>
+ <p>First published by Ballantine Books, New York, 1954.</p>
+ </note>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.7" score="2" C-ORDER="13">
+ <did>
+ <container type="Box" label="Box">1</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle><title linktype="simple">The canal builders; the story of canal engineers through the ages</title>. n.p., <unitdate calendar="gregorian" era="ce">c. 1959.</unitdate>
+</unittitle>
+ <physdesc> 319, 21 leaves. Typescript with copious holograph corrections. In 2 envelopes.</physdesc>
+ </did>
+ <scopecontent>
+ <p>First published by Macmillan, New York, 1959.</p>
+ </scopecontent>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.8" score="2" C-ORDER="15">
+ <did>
+ <container type="Box" label="Box">4</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle><title linktype="simple">The chieftain</title>. Topanga, California, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 215 leaves. Typescript (incomplete) with extensive holograph corrections. In two envelopes.</physdesc>
+ </did>
+ <scopecontent>
+ <p>First published by Prentice-Hall, New York, 1953. Published title: <emph render="italic">The chieftain, a story of the Nez Perce people</emph>.</p>
+ </scopecontent>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.9" score="2" C-ORDER="17">
+ <did>
+ <container type="Box" label="Box">16</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle><title linktype="simple">The chieftain: a story of the Nez Perce people</title>. 
+New York, Pocket Books, Incorporated [<unitdate calendar="gregorian" era="ce">1954</unitdate>].</unittitle>
+ <physdesc> 327pp. (Cardinal Edition C-151).</physdesc>
+ </did>
+ <scopecontent>
+ <p>In: American paper-back books. Collection of paper-back books printed in America ... New York, ca. 1950- .</p>
+ </scopecontent>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.10" score="2" C-ORDER="19">
+ <did>
+ <container type="Box" label="Box">2</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle><title linktype="simple">Concord Bridge</title>, by “Richard Cargoe” [pseudonym] Boston-New York, <unitdate calendar="gregorian" era="ce">1948-1952.</unitdate></unittitle>
+ <physdesc> 337 leaves. Typescript with copious holograph corrections. In two envelopes.</physdesc>
+ </did>
+ <scopecontent>
+ <p>First published by Bobbs-Merrill, Indianapolis, 1952, under the name “Howard Horne,” rather than “Richard Cargoe,” the name appearing on the manuscript.</p>
+ </scopecontent>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.11" score="2" C-ORDER="21">
+ <did>
+ <container type="Box" label="Box">8</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- , ed.</origination>
+ <unittitle><title linktype="simple">Contemporary Chinese poetry</title>, edited with an introduction by Robert Payne. Devonport, England, <unitdate calendar="gregorian" era="ce">ca. 1946.</unitdate></unittitle>
+ <physdesc> 4 p.l., 83 leaves. 30cm. Typescript (carbon).</physdesc>
+ </did>
+ <scopecontent>
+ <p>Translations of Chinese poetry, first published by Routledge, London, 1947.</p>
+ <p>Gift of the author, November 1960.</p>
+ </scopecontent>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.12" score="2" C-ORDER="23">
+ <did>
+ <container type="Box" label="Box">3</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle><title linktype="simple">The deluge, a'novel by Leonardo da Vinci</title>, edited by Robert Payne. Montevallo, Alabama, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 99 leaves. Typescript with holograph corrections.</physdesc>
+ </did>
+ <scopecontent>
+ <p>“The story ... has been based on Leonardo's notes.” First published by Twayne Publishers, New York, 1954.</p>
+ </scopecontent>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.13" score="2" C-ORDER="25">
+ <did>
+ <container type="Box" label="Box">10</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle><title linktype="simple">Dostoyevsky: a human portrait</title>. New York, <unitdate calendar="gregorian" era="ce">ca. 1961.</unitdate></unittitle>
+ <physdesc> 13 p.l., 501, 6 leaves. 28cm. Typescript with holograph corrections.</physdesc>
+ </did>
+ <scopecontent>
+ <p>A study of Dostoyevsky, first published by Alfred A. Knopf, New York, 1961. This is the copy from which type was set.</p>
+ </scopecontent>
+ <c02 level="file" id="c02-1.8.7.13.3" score="1" C-ORDER="27">
+ <did>
+ <container type="Box" label="Box">10</container>
+ <unittitle>Another copy.</unittitle>
+ <physdesc> 140 sheets. Page proofs with corrections.</physdesc>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.14" score="2" C-ORDER="28">
+ <did>
+ <container type="Box" label="Box">3</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle><title linktype="simple">The fathers of the Western Church</title>. Montevalle, Alabama, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 359 leaves. Typescript (carbon) with extensive holograph corrections. In two envelopes.</physdesc>
+ </did>
+ <scopecontent>
+ <p>First published by Viking, New York, 1951.</p>
+ </scopecontent>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.15" score="2" C-ORDER="30">
+ <did>
+ <container type="Box" label="Box">3</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle><title linktype="simple">The Great Mogul</title>.</unittitle>
+ </did>
+ <note>
+ <p>See the following entries in this catalog: Payne, Pierre Stephen Robert, 1911- . <emph render="italic">The young emperor ...</emph><unitdate calendar="gregorian" era="ce">ca. 1949.</unitdate>
+</p>
+ </note>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.16" score="2" C-ORDER="32">
+ <did>
+ <container type="Box" label="Box">9</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle><title linktype="simple">The holy sword. The story of Islam from the time of Muhammad to the present day</title>. New York, <unitdate calendar="gregorian" era="ce">ca. 1959.</unitdate></unittitle>
+ <physdesc> 502 leaves. 28cm. Typescript with holograph corrections.</physdesc>
+ </did>
+ <scopecontent>
+ <p>First published by Harper &amp; Brothers, New York, 1959. This is the printer's copy.</p>
+ <p>Gift of the author, June 1960.</p>
+ </scopecontent>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.17" score="2" C-ORDER="34">
+ <did>
+ <container type="Box" label="Box">3</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle><title linktype="simple">A house in Peking</title>. Peking-New York, <unitdate calendar="gregorian" era="ce">1946-1955.</unitdate></unittitle>
+ <physdesc> 351 leaves. Typescript with extensive holograph corrections. In two envelopes.</physdesc>
+ </did>
+ <scopecontent>
+ <p>First published by Doubleday &amp; Company, Garden City, New York, 1956.</p>
+ </scopecontent>
+ <c02 level="file" id="c02-1.8.7.17.3" score="1" C-ORDER="36">
+ <did>
+ <container type="Box" label="Box">3</container>
+ <unittitle>Another copy.</unittitle>
+ <physdesc> Typescript (incomplete) with extensive holograph corrections.</physdesc>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.18" score="2" C-ORDER="37">
+ <did>
+ <container type="Box" label="Box">5</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle><title linktype="simple">Imperial road; a novel by Robert Payne</title>. Montevallo, Alabama, <unitdate calendar="gregorian" era="ce">ca. 1950.</unitdate></unittitle>
+ <physdesc> 377 leaves. Typescript with extensive holograph corrections.</physdesc>
+ </did>
+ <note>
+ <p>First published by Prentico-Hall, Trio., New York, 1951, with the title “Red Lion Inn.”</p>
+ </note>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.19" score="2" C-ORDER="39">
+ <did>
+ <container type="Box" label="Box">1</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle><title linktype="simple">The island: being the story of the fortunes &amp; vicissitudes &amp; triumphs of the island, once known as Monchonake ... now known as Gardiner's Island... Now faithfully related from original documents and presented to the public</title>. n.p., <unitdate calendar="gregorian" era="ce">c. 1958.</unitdate></unittitle>
+ <physdesc> 240 leaves. Typescript with extensive holograph corrections.</physdesc>
+ </did>
+ <note>
+ <p>First published by Harcourt, Brace, New York, 1958.</p>
+ </note>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.20" score="2" C-ORDER="41">
+ <did>
+ <container type="Box" label="Box">4</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle><title linktype="simple">The Lord comes; a novel on the life of Buddha</title>. China, <unitdate calendar="gregorian" era="ce">1945.</unitdate></unittitle>
+ <physdesc> 174 leaves. Typescript with extensive holograph corrections.</physdesc>
+ </did>
+ <note>
+ <p>First published by Dodd, Mead, New York, 1948, with the title “The yellow robe.”</p>
+ </note>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.21" score="2" C-ORDER="43">
+ <did>
+ <container type="Box" label="Box">6</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle><title linktype="simple">Mao Tse-Tung, ruler of Red China</title>. n.p., <unitdate calendar="gregorian" era="ce">ca. 1950.</unitdate></unittitle>
+ <physdesc> 321 leaves. Typescript (carbon) with holograph corrections. In two envelopes.</physdesc>
+ </did>
+ <scopecontent>
+ <p>First published by Henry Schuman, Incorporated, New York, 1950; published by Secker &amp; Warburg, London, 1951.</p>
+ </scopecontent>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.22" score="2" C-ORDER="45">
+ <did>
+ <container type="Box" label="Box">7</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle><title linktype="simple">O western wind</title>. n.p., <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 170 leaves. Typescript (incomplete) with holograph corrections.</physdesc>
+ </did>
+ <scopecontent>
+ <p>Work sheets, incomplete and not in order, of a novel. Apparently unpublished.</p>
+ <p>Received April 1957.</p>
+ </scopecontent>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.23" score="2" C-ORDER="47">
+ <did>
+ <container type="Box" label="Box">7</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle><title linktype="simple">Red Lion Inn</title>.</unittitle>
+ </did>
+ <note>
+ <p>See the following entries in this catalog: Payne, Pierre Stephen Robert, 1911- . <title linktype="simple">Imperial road ...</title><unitdate calendar="gregorian" era="ce">ca. 1950.</unitdate>
+</p>
+ </note>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.24" score="1" C-ORDER="49">
+ <did>
+ <container type="Box" label="Box">8</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle><title linktype="simple">The roaring boys</title>. Garden City, New York, Doubleday &amp; Company, <unitdate calendar="gregorian" era="ce">1955.</unitdate></unittitle>
+ <physdesc> 100 sheets. Galley proofs with corrections in ink.</physdesc>
+ </did>
+ <c02 level="file" id="c02-1.8.7.24.2" score="1" C-ORDER="50">
+ <did>
+ <container type="Box" label="Box">8</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle>Another copy.</unittitle>
+ <physdesc> 101 sheets. Page proofs with corrections in ink.</physdesc>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.25" score="2" C-ORDER="51">
+ <did>
+ <container type="Box" label="Box">7</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle><title linktype="simple">The roaring boys</title>. Montevallo, Alabama, <unitdate calendar="gregorian" era="ce">ca. 1954.</unitdate></unittitle>
+ <physdesc> 259 leaves. Typescript (incomplete) with holograph corrections. In two envelopes.</physdesc>
+ </did>
+ <scopecontent>
+ <p>Several early versions of a novel about Shakespeare, all incomplete and not in order.</p>
+ <p>First published by Doubleday &amp; Company, Garden City, New York, 1955.</p>
+ </scopecontent>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.26" score="2" C-ORDER="53">
+ <did>
+ <container type="Box" label="Box">8</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle><title linktype="simple">The roaring boys</title>. Montevallo, Alabama, <unitdate calendar="gregorian" era="ce">ca. 1955.</unitdate></unittitle>
+ <physdesc> 9 p.l., 365 leaves. Typescript with extensive holograph corrections.</physdesc>
+ </did>
+ <scopecontent>
+ <p>A novel about Shakespeare.</p>
+ <p>This is the manuscript from which type was set for the published book.</p>
+ <p>First published by Doubleday &amp; Company, Garden City, New York, 1955.</p>
+ </scopecontent>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.27" score="2" C-ORDER="55">
+ <did>
+ <container type="Box" label="Box">7</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle><title linktype="simple">Roaring boys I and II</title>. Montevallo, Alabama, <unitdate calendar="gregorian" era="ce">ca. 1954.</unitdate></unittitle>
+ <physdesc> 2 items. 26cm. Holograph manuscript and printed ephemera.</physdesc>
+ </did>
+ <scopecontent>
+ <p>Notebooks containing notes and ephemera relating to Shakespeare and his times; used in preparation for his novel “The roaring boys.”</p>
+ </scopecontent>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.28" score="2" C-ORDER="57">
+ <did>
+ <container type="Box" label="Box">1</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle><title linktype="simple">The shepherd</title>. n.p., <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 520 leaves. Typescript (carbon) with extensive holograph corrections. In two envelopes.</physdesc>
+ </did>
+ <scopecontent>
+ <p>First published by Heinemann, London, 1957.</p>
+ </scopecontent>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.29" score="2" C-ORDER="59">
+ <did>
+ <container type="Box" label="Box">9</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle><title linktype="simple">The splendor of Greece</title>. New York, <unitdate calendar="gregorian" era="ce">1960.</unitdate></unittitle>
+ <physdesc> 324 leaves. 28cm. Typescript with holograph corrections.</physdesc>
+ </did>
+ <scopecontent>
+ <p>First published by Harper Brothers, New York, 1960. This is the printer's copy.</p>
+ <p>Gift of the author, November 1960.</p>
+ </scopecontent>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.30" score="1" C-ORDER="61">
+ <did>
+ <container type="Box" label="Box">2</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle><title linktype="simple">The splendor of Persia</title>. n.p., <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 203 leaves. Typescript with copious holograph corrections.</physdesc>
+ <note>
+ <p>First published by Knopf, New York, 1957.</p>
+ </note>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.31" score="2" C-ORDER="62">
+ <did>
+ <container type="Box" label="Box">2</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle><title linktype="simple">The terrorists: the story of the forerunners of Stalin</title>. n.p., <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 362, 8 leaves. Typescript with copious holograph corrections. In 2 envelopes.</physdesc>
+ </did>
+ <scopecontent>
+ <p>First published by Funk &amp; Wagnalls, New York, 1957.</p>
+ </scopecontent>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.32" score="2" C-ORDER="64">
+ <did>
+ <container type="Box" label="Box">2</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle><title linktype="simple">The yellow robe</title>.</unittitle>
+ </did>
+ <note>
+ <p>See the following entries in this catalog: Payne, Pierre Stephen Robert, 1911- . <title linktype="simple">The Lord comes; a novel on the life of Buddha ...</title><unitdate calendar="gregorian" era="ce">1945.</unitdate>
+</p>
+ </note>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.33" score="2" C-ORDER="66">
+ <did>
+ <container type="Box" label="Box">5</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle><title linktype="simple">The young emperor</title>. Montevallo, Alabama, <unitdate calendar="gregorian" era="ce">ca. 1949.</unitdate></unittitle>
+ <physdesc> 457 leaves. Typescript (carbon) with extensive holograph corrections. In a green cloth box.</physdesc>
+ </did>
+ <scopecontent>
+ <p>Published by Macmillan, New York, 1950.</p>
+ <p>Published by Heinemann, London, 1950, under the title “The Great Mogul.”</p>
+ </scopecontent>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.34" score="1" C-ORDER="68">
+ <did>
+ <container type="Box" label="Box">5</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle><title linktype="simple">Zero</title>. Montevallo, Alabama, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 5, 36-257 leaves. Typescript (carbon) with holograph corrections.</physdesc>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.35" score="2" C-ORDER="69">
+ <did>
+ <container type="Box" label="Box">5</container>
+ <unittitle>“Introduction,” by Pearl S. Buck.
+</unittitle>
+ <physdesc> 5 leaves. Typescript, signed, with holograph corrections.</physdesc>
+ </did>
+ <scopecontent>
+ <p>First published by J. Day Company, New York, 1950; republished by Wingate, London and New York, 1951.</p>
+ <p>Chapter 1, leaves 1-35, is missing.</p>
+ </scopecontent>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.36" score="1" C-ORDER="71">
+ <did>
+ <container type="Box" label="Box">11</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle>Photograph of Robert Payne, with an inscription on the back giving it to Lawrence Clark Powell. Dated “November 1961” by Powell.</unittitle>
+ <physdesc> 8 × 10”.</physdesc>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.37" score="1" C-ORDER="72">
+ <did>
+ <container type="Box" label="Box">11</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle>Ephemera, being clippings, etc., by and about Payne.</unittitle>
+ <physdesc> 2 items.</physdesc>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.38" score="1" C-ORDER="73">
+ <did>
+ <container type="Box" label="Box">11</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle>Correspondence with Lawrence Clark Powell. <unitdate calendar="gregorian" era="ce">1948- .</unitdate></unittitle>
+ <physdesc> 58 items. Includes carbon copies of Powell's letters to Payne.</physdesc>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.39" score="1" C-ORDER="74">
+ <did>
+ <container type="Box" label="Box">11</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle>Letters to Louis Zukofsky. Topanga, California, and Montevallo, Alabama, <unitdate calendar="gregorian" era="ce">May 1952-May 1953.</unitdate></unittitle>
+ <physdesc> 5 items. Typescript with holograph annotations.</physdesc>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.40" score="1" C-ORDER="75">
+ <did>
+ <container type="Box" label="Box">11</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle>Letters to Payne from various persons. v.p., <unitdate calendar="gregorian" era="ce">1950- .</unitdate></unittitle>
+ <physdesc> 11 items. Includes a number of letters from his father.</physdesc>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.41" score="2" C-ORDER="76">
+ <did>
+ <container type="Box" label="Box">11</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle><title linktype="simple">The White Rajas of Sarawak</title>. n.p., <unitdate calendar="gregorian" era="ce">ca. 1960.</unitdate></unittitle>
+ <physdesc> 308, 8 leaves. Typescript with holograph corrections.</physdesc>
+ </did>
+ <scopecontent>
+ <p>With this: 32 photographs of various persons and places used as illustrations in the published book. Published by Funk &amp; Wagnalls, New York, 1960.</p>
+ </scopecontent>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.42" score="2" C-ORDER="78">
+ <did>
+ <container type="Box" label="Box">11</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle><title linktype="simple">Ancient Greece</title>. n.p.,<unitdate calendar="gregorian" era="ce"> ca. 1963.</unitdate></unittitle>
+ <physdesc> 640 leaves. Typescript with holograph corrections.</physdesc>
+ </did>
+ <scopecontent>
+ <p> With this: copies of the illustrations used in the published book. Published by W.W. Norton &amp; Company, New York, 1964.</p>
+ </scopecontent>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.43" score="1" C-ORDER="80">
+ <did>
+ <container type="Box" label="Box">12</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle><title linktype="simple">Ancient Greece</title>. New York, W.W. Norton &amp; Company, <unitdate calendar="gregorian" era="ce">1964.</unitdate></unittitle>
+ <physdesc> 3 sets of galleys.</physdesc>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.44" score="2" C-ORDER="81">
+ <did>
+ <container type="Box" label="Box">12</container>
+ <origination>Payne, Pierre Stephen Robert, 1911- </origination>
+ <unittitle><title linktype="simple">The Barbarian</title>. New York, <unitdate calendar="gregorian" era="ce">ca. 1955.</unitdate>
+</unittitle>
+ <physdesc> 245 leaves. Typescript (carbon) with holograph corrections.</physdesc>
+ </did>
+ <scopecontent>
+ <p>Published with the title, “The Barbarian and the Geisha. From a screenplay by Ellis St. Joseph,” by Pan Books, London, 1958.</p>
+ </scopecontent>
+ </c01>
+ </dsc>
+ </archdesc>
+</ead>
