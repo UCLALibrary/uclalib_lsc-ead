@@ -1,0 +1,566 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ead>
+ <eadheader repositoryencoding="iso15511" countryencoding="iso3166-1" dateencoding="iso8601" scriptencoding="iso15924" audience="internal" langencoding="iso639-2b" findaidstatus="edited-full-draft"><eadid xmlns:cdlpath="http://www.cdlib.org/path/" countrycode="us" identifier="ark:/13030/kt5p3006d2" mainagencycode="CLU-SC" publicid="PUBLIC &quot;-//University of California, Los&#10;Angeles::Library Special Collections//TEXT&#10;(US::CLU::877::George Baxter Color Prints and Books)//EN&quot; &quot;baxte877.sgm&quot;" cdlpath:parent="ark:/13030/tf129008pn" cdlpath:grandparent="ark:/13030/tf8z09p95s">baxte877.xml</eadid><filedesc>
+ <titlestmt>
+ <titleproper>Finding Aid for the George Baxter Color Prints and Books, 1804-1867</titleproper><titleproper type="filing">Baxter (George) Color Prints and Books</titleproper>
+ <author>Processed by Phyllis Herzog; machine-readable finding aid created by Alight Tsai</author>
+ </titlestmt>
+ <publicationstmt>
+ <publisher>UCLA Library Special Collections</publisher>
+ <address>
+ <addressline>UCLA Library Special Collections staff</addressline>
+ <addressline>Room A1713, Charles E. Young Research Library</addressline>
+ <addressline>Box 951575</addressline>
+ <addressline>Los Angeles, CA 90095-1575</addressline>
+ <addressline>Email: spec-coll@library.ucla.edu</addressline>
+ <addressline>URL: http://www.library.ucla.edu/libraries/special/scweb/</addressline>
+ </address>
+ <date calendar="gregorian" era="ce">© 2002</date>
+ <p>The Regents of the University of California. All rights reserved.</p>
+ </publicationstmt>
+ <notestmt>
+ <note>
+ <p>
+ <subject source="cdl"/>
+ <subject source="cdl"/>
+ <subject source="cdl"/>
+ <subject source="cdl"/>
+ </p>
+ </note>
+ </notestmt>
+ </filedesc><profiledesc>
+ <creation>Text converted and initial EAD tagging provided by Apex Data Services, <date calendar="gregorian" era="ce">September 2001</date>. Frontmatter gathered from MARC record. Supplementary encoding and revision supplied by Alight Tsai.</creation>
+ <langusage>Description is in <language>English.</language></langusage>
+ </profiledesc><revisiondesc>
+ <change>
+ <date calendar="gregorian" era="ce" normal="20040323">March 23, 2004</date>
+ <item>PUBLIC "-//University of California, Los
+Angeles::Library Special Collections//TEXT
+(US::CLU::877::George Baxter Color Prints and Books)//EN" "baxte877.sgm" converted from EAD 1.0 to 2002 by v1to02.cdl.xsl (2004-09-16).</item>
+ </change>
+ </revisiondesc></eadheader>
+ <frontmatter>
+ <titlepage>
+ <titleproper>Finding Aid for the George Baxter Color Prints and Books, 1804-1867</titleproper>
+ <num>Collection number: 877</num>
+ <publisher>UCLA Library Special Collections
+<lb/>UCLA Library Special Collections staff
+<lb/><extptr linktype="simple" show="embed" actuate="onload"/><lb/>Los Angeles, CA</publisher>
+ <list type="simple">
+ <head>Contact Information</head>
+ <item>UCLA Library Special Collections staff</item>
+ <item>UCLA Library Special Collections</item>
+ <item>Room A1713, Charles E. Young Research Library</item>
+ <item>Box 951575</item>
+ <item>Los Angeles, CA 90095-1575</item>
+ <item>Telephone: 310/825-4988 (10:00 a.m. - 4:45 p.m., Pacific 
+Time)</item>
+ <item>Email: spec-coll@library.ucla.edu</item>
+ <item>URL: http://www.library.ucla.edu/libraries/special/scweb/</item>
+ </list>
+ <list type="deflist">
+ <defitem>
+ <label>Processed by:</label>
+ <item>Phyllis Herzog, July 1965</item>
+ </defitem>
+ <defitem>
+ <label>Encoded by:</label>
+ <item>Alight Tsai</item>
+ </defitem>
+ <defitem>
+ <label>Encoding supervision by:</label>
+ <item>Caroline Cubé</item>
+ </defitem>
+ <defitem>
+ <label>Text converted and initial container list EAD tagging by:</label>
+ <item>Apex Data Services</item>
+ </defitem>
+ <defitem>
+ <label>Online finding aid edited by:</label>
+ <item>Josh Fiala, February 2002</item>
+ </defitem>
+ </list>
+ <p>© 2002 The Regents of the University of California. All rights reserved.</p>
+ </titlepage>
+ </frontmatter>
+ <archdesc level="collection" id="archdesc-1.3">
+ <did id="did-1.8.1">
+ <head>Descriptive Summary</head>
+ <unittitle label="Title">George Baxter Color Prints and Books, </unittitle>
+<unitdate calendar="gregorian" era="ce" type="inclusive">1804-1867</unitdate>
+ <unitid label="Collection number" countrycode="US" repositorycode="CLUS">877</unitid>
+<origination label="Creator"><persname role="subject" source="lcnaf">Baxter, George, 1804-1867</persname></origination>
+ <physdesc label="Extent">
+ <extent>9 boxes (4.5 linear ft.)</extent>
+ </physdesc>
+ <repository label="Repository">
+ <corpname>University of California, Los Angeles. Library Special Collections.</corpname>
+ <address>
+ <addressline>Los Angeles, California 90095-1575</addressline>
+ </address>
+ </repository>
+ <abstract label="Abstract">George Baxter (1804-1867) was a printer and wood engraver. He invented a process of printing pictures in natural colors by using an aquatint key plate, and superimposing colors with wood and metal blocks. The collection consists of approximately 100 color prints and 100 books containing color-print illustrations by Baxter and his firm. Includes books about Baxter and color printing.</abstract>
+ <physloc label="Physical location">Stored off-site at SRLF. Advance notice is required for access to the collection. Please contact the UCLA Library Special Collections Reference Desk for paging information.</physloc>
+ <langmaterial label="Language">
+ <language langcode="eng">English.</language>
+ </langmaterial>
+ </did>
+ <descgrp type="admininfo" id="descgrp-1.8.2">
+ <head>Administrative Information</head>
+ <userestrict>
+ <head>Restrictions on Use and Reproduction</head>
+ <p>Property rights to the physical object belong to the UCLA Library Special Collections. Literary rights, including copyright, are retained by the creators and their heirs. It is the responsibility of the researcher to determine who holds the  copyright and pursue the copyright owner or his or her heir for permission to publish where The UC Regents do not hold the copyright.</p>
+ </userestrict>
+ <accessrestrict>
+ <head>Restrictions on Access</head>
+ <p>COLLECTION STORED OFF-SITE AT SRLF: Advance notice required for access.</p>
+ </accessrestrict>
+ <altformavail>
+ <head>Additional Physical Form Available</head>
+ <p>A copy of the original version of this online finding aid is available at the UCLA Library Special Collections for in-house consultation and may be obtained for a fee. Please contact:</p>
+ <p>
+ <list type="simple">
+ <item>Public Services Division</item>
+ <item>UCLA Library Special Collections</item>
+ <item>Room A1713, Charles E. Young Research Library</item>
+ <item>Box 951575</item>
+ <item>Los Angeles, CA 90095-1575</item>
+ <item>Telephone: 310/825-4988 (10:00 a.m. - 4:45 p.m., Pacific 
+Time)</item>
+ <item>Email: spec-coll@library.ucla.edu</item>
+ </list>
+ </p>
+ </altformavail>
+ <acqinfo>
+ <head>Provenance/Source of Acquisition</head>
+ <p>Gift of Robert Bennett, 1966.</p>
+ <p>Purchase from Walter E. Neuman, 1961.</p>
+ </acqinfo>
+ <prefercite>
+ <head>Preferred Citation</head>
+ <p>[Identification of item], George Baxter Color Prints and Books (Collection 877). UCLA Library Special Collections, Charles E. Young Research Library.</p>
+ </prefercite>
+<odd>
+<head>UCLA Catalog Record ID</head>
+<p> UCLA Catalog Record ID: <extref actuate="onrequest" show="new" href="http://catalog.library.ucla.edu/vwebv/holdingsInfo?bibId=462315">462315</extref></p>
+</odd>
+ </descgrp>
+ <bioghist id="bioghist-1.8.3">
+ <head>Biography</head>
+ <p>Baxter was born in Lewes, Sussex, England on July 31, 1804; his father was a printer, wood engraver, and publisher; studied at High School at St. Ann's, Lewes, under Mark Anthony Lower, the antiquarian; entered father's business, and in 1925 became a pupil of a Mr. Williams, a London wood engraver; began own business as wood engraver and printer, 1827; invented process of printing pictures in natural colors by using an aquatint key plate, superimposing colors with wood and metal blocks, and obtained a patent in 1836; worked at various addresses in London making variety of colored prints and book illustrations; went bankrupt, 1860; died insolvent on January 11, 1867 in Sydenham, England.</p>
+ </bioghist>
+ <scopecontent id="scopecontent-1.8.4">
+ <head>Scope and Content</head>
+ <p>Collection consists of approximately 100 color prints and 100 books containing color-print illustrations by Baxter and his firm. Includes books about Baxter and color printing.</p>
+ </scopecontent>
+ <arrangement id="arrangement-1.8.5">
+ <head>Organization and Arrangement</head>
+ <p>Arranged in the following series: <list type="ordered"><item>Color prints.</item><item>Books.</item><item>Books about Baxter.</item><item>Oversize color print and broadside for exhibition of Baxter oil pictures.</item></list></p>
+ </arrangement>
+ <controlaccess id="controlaccess-1.8.6">
+ <head>Indexing Terms</head>
+ <p>The following terms have been used to index the description of this collection in the library's online public access catalog.</p>
+ <persname encodinganalog="600" role="subject">Baxter, George, 1804-1867--Archives.</persname>
+ <occupation source="lcsh" encodinganalog="650">Wood-engravers--England--Archival resources.</occupation>
+ <subject source="lcsh" encodinganalog="650">Illustration of books 19th century--England--Archival resources.</subject>
+ <genreform source="aat" encodinganalog="655">Color wood cuts.</genreform>
+ <genreform source="aat" encodinganalog="655">Color wood engravings.</genreform>
+ </controlaccess>
+ <dsc type="in-depth" id="dsc-1.8.7" score="1" C-ORDER="1" MAX-C-ORDER="63">
+ <head>Container List</head>
+ <c01 level="file" id="c01-1.8.7.2" score="1" C-ORDER="2">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <unittitle>Color prints. London, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ <physdesc> 85 pictures.</physdesc>
+ <abstract>Included are artistic subjects, historical scenes, portraits, and pictures of real places. Almost all are marked with a Baxter stamp.</abstract>
+ </did>
+ <c02 level="item" id="c02-1.8.7.2.2" score="1" C-ORDER="3">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <container label="Folders" type="Folder">1-3</container>
+ <unittitle>Artistic subjects.</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.2.3" score="1" C-ORDER="4">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <container label="Folder" type="Folder">4</container>
+ <unittitle>Historical scenes.</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.2.4" score="1" C-ORDER="5">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <container label="Folders" type="Folder">5-6</container>
+ <unittitle>Portraits.</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.2.5" score="1" C-ORDER="6">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <container label="Folders" type="Folder">7-9</container>
+ <unittitle>Scenes of real places.</unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="item" id="c01-1.8.7.3" score="1" C-ORDER="7">
+ <did>
+ <container label="Box" type="Box">10</container>
+ <unittitle>Color print. London, <unitdate calendar="gregorian" era="ce">June 20, 1857.</unitdate></unittitle>
+ <physdesc> 1 picture, oversize.</physdesc>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.4" score="1" C-ORDER="8">
+ <did>
+ <unittitle>Books. London, <unitdate calendar="gregorian" era="ce"><emph render="italic">ca. </emph>1830-1924</unitdate></unittitle>
+ <physdesc> (70 items, listed alphabetically)</physdesc>
+ </did>
+ <c02 level="item" id="c02-1.8.7.4.2" score="1" C-ORDER="9">
+ <did>
+ <container label="Box" type="Box">6</container>
+ <unittitle><title linktype="simple">Baxter's Agricultural and Horticultural Gleaner</title>. London: Simpkin, Marshall, and Company, <unitdate calendar="gregorian" era="ce">1836.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.3" score="1" C-ORDER="10">
+ <did>
+ <container label="Box" type="Box">2</container>
+ <unittitle>Campbell, John. <title linktype="simple">The Martyr of Erromanga</title>. London: John Snow, <unitdate calendar="gregorian" era="ce">1842.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.4" score="1" C-ORDER="11">
+ <did>
+ <container label="Box" type="Box">7</container>
+ <unittitle><title linktype="simple">Child's Companion and Juvenile Instructor</title>. London: Religious Tract Society, <unitdate calendar="gregorian" era="ce">1847 and 1851.</unitdate></unittitle>
+ <physdesc> 2 copies, 1 with variant binding.</physdesc>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.5" score="1" C-ORDER="12">
+ <did>
+ <container label="Box" type="Box">2</container>
+ <unittitle>Cook, Eliza. <title linktype="simple">Melaia and Other Poems</title>. London: R. J. Wood, <unitdate calendar="gregorian" era="ce">1838.</unitdate></unittitle>
+ <physdesc> 2 copies, variant cloth bindings.</physdesc>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.6" score="1" C-ORDER="13">
+ <did>
+ <container label="Box" type="Box">2</container>
+ <unittitle>Ellis, Charles. <title linktype="simple">Richmond and Other Poems</title>. London: Madden and Malcolm, <unitdate calendar="gregorian" era="ce">1845.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.7" score="1" C-ORDER="14">
+ <did>
+ <container label="Box" type="Box">7</container>
+ <unittitle><title linktype="simple">The Evergreen: A Selection of Religious and Perceptive Poetry</title>. London: Darton and Company, <unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.8" score="1" C-ORDER="15">
+ <did>
+ <container label="Box" type="Box">2</container>
+ <unittitle>Gandee, B.F. <title linktype="simple">The Artist or Young Ladie's Instructor</title>. London: Chapman and Hall, <unitdate calendar="gregorian" era="ce">1835.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.9" score="1" C-ORDER="16">
+ <did>
+ <container label="Box" type="Box">2</container>
+ <unittitle>Hoole, Elijah. <title linktype="simple">Madras, Mysore, and the South of India: Or a Personal Narrative of a Mission to Those Countries From 1820-1828</title>. London: Longman, Brown, Green and Longmans, <unitdate calendar="gregorian" era="ce">1844.</unitdate></unittitle>
+ <physdesc> 2 copies, variant cloth bindings.</physdesc>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.10" score="1" C-ORDER="17">
+ <did>
+ <container label="Box" type="Box">6</container>
+ <unittitle><title linktype="simple">The Horticultural Journal, Florists' Register and Royal Ladys' Magazine</title>. vol.5. London: Chapman and Hall, <unitdate calendar="gregorian" era="ce">1836.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.11" score="1" C-ORDER="18">
+ <did>
+ <container label="Box" type="Box">2</container>
+ <unittitle>Humboldt, Alexander von. <title linktype="simple">Views of Nature</title>. London: Henry G. Bohn, <unitdate calendar="gregorian" era="ce">1850.</unitdate></unittitle>
+ <physdesc> 2 copies, variant bindings.</physdesc>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.12" score="1" C-ORDER="19">
+ <did>
+ <container label="Box" type="Box">7</container>
+ <unittitle><title linktype="simple">Loiterings among the lakes of Cumberland and Westmoreland</title>. London: The Religious Tract Society, <unitdate calendar="gregorian" era="ce"><emph render="italic">ca. </emph>1840.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.13" score="1" C-ORDER="20">
+ <did>
+ <container label="Box" type="Box">3</container>
+ <unittitle>Medhurst, W.H. <title linktype="simple">China: Its State and Prospects</title>. London: John Snow, <unitdate calendar="gregorian" era="ce">1838.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.14" score="1" C-ORDER="21">
+ <did>
+ <container label="Box" type="Box">2</container>
+ <unittitle>Milner, T. <title linktype="simple">Astronomy and Scripture</title>. London: John Snow, <unitdate calendar="gregorian" era="ce">1843.</unitdate></unittitle>
+ <physdesc> 2 copies, variant cloth bindings.</physdesc>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.15" score="1" C-ORDER="22">
+ <did>
+ <container label="Box" type="Box">3</container>
+ <unittitle>Moffatt, J.M. <title linktype="simple">The Boy's Book of Science</title>. London: Thomas Tegg and Son, <unitdate calendar="gregorian" era="ce">1835.</unitdate></unittitle>
+ <physdesc> 4 copies, variant bindings.</physdesc>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.16" score="1" C-ORDER="23">
+ <did>
+ <container label="Box" type="Box">4</container>
+ <unittitle>Mudie, Robert. <title linktype="simple">The Air</title>. London: Thomas Ward and Company, <unitdate calendar="gregorian" era="ce">1835.</unitdate></unittitle>
+ <physdesc> 3 copies, variant cloth bindings.</physdesc>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.17" score="1" C-ORDER="24">
+ <did>
+ <container label="Box" type="Box">5</container>
+ <unittitle>--- ---- <title linktype="simple">Autumn</title>. London. Thomas Ward and Company, <unitdate calendar="gregorian" era="ce">1827.</unitdate></unittitle>
+ <physdesc> 2 copies, variant bindings.</physdesc>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.18" score="1" C-ORDER="25">
+ <did>
+ <container label="Box" type="Box">4</container>
+ <unittitle>--- ---- <title linktype="simple">The Earth</title>. London: Thomas Ward and Company, <unitdate calendar="gregorian" era="ce">1835.</unitdate></unittitle>
+ <physdesc> 2 copies, variant bindings.</physdesc>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.19" score="1" C-ORDER="26">
+ <did>
+ <container label="Box" type="Box">4</container>
+ <unittitle>--- ---- <title linktype="simple">The Earth</title>. London: Thomas Ward and Company, <unitdate calendar="gregorian" era="ce">1837.</unitdate></unittitle>
+ <physdesc> 2 copies, variant bindings.</physdesc>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.20" score="1" C-ORDER="27">
+ <did>
+ <container label="Box" type="Box">7</container>
+ <unittitle>--- --- <title linktype="simple">The Feathered Tribes of the British Islands</title>. London: Whittaker &amp; Company, <unitdate calendar="gregorian" era="ce">1834.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.21" score="1" C-ORDER="28">
+ <did>
+ <container label="Box" type="Box">4</container>
+ <unittitle>--- ---- <title linktype="simple">The Heavens</title>. London: Thomas Ward and Company, <unitdate calendar="gregorian" era="ce">1835.</unitdate></unittitle>
+ <physdesc> 3 copies, (2 vol.) variant bindings.</physdesc>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.22" score="1" C-ORDER="29">
+ <did>
+ <container label="Box" type="Box">4</container>
+ <unittitle>--- ---- <title linktype="simple">The Heavens</title>. London: Thomas Ward and Company, <unitdate calendar="gregorian" era="ce">1836.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.23" score="1" C-ORDER="30">
+ <did>
+ <container label="Box" type="Box">4</container>
+ <unittitle>--- ---- <title linktype="simple">Man, as a Moral and Accountable Being</title>. London: William S. Orr and Company, <unitdate calendar="gregorian" era="ce">1840.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.24" score="1" C-ORDER="31">
+ <did>
+ <container label="Box" type="Box">4</container>
+ <unittitle>--- ---- <title linktype="simple">Man in his Intellectual Faculties and Adaptations</title>. London: James Blackwood, <unitdate calendar="gregorian" era="ce">1858.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.25" score="1" C-ORDER="32">
+ <did>
+ <container label="Box" type="Box">5</container>
+ <unittitle>--- ---- <title linktype="simple">The Natural History of Birds</title>. London: Orr and Smith, <unitdate calendar="gregorian" era="ce">1834.</unitdate></unittitle>
+ <physdesc> 2 copies, variant bindings.</physdesc>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.26" score="1" C-ORDER="33">
+ <did>
+ <container label="Box" type="Box">4</container>
+ <unittitle>--- ---- <title linktype="simple">The Sea</title>. London: Thomas Ward and Company, <unitdate calendar="gregorian" era="ce">1835.</unitdate></unittitle>
+ <physdesc> 3 copies, variant bindings.</physdesc>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.27" score="1" C-ORDER="34">
+ <did>
+ <container label="Box" type="Box">5</container>
+ <unittitle>--- ---- <title linktype="simple">Spring</title>. London: Thomas Ward and Company, <unitdate calendar="gregorian" era="ce">1837.</unitdate></unittitle>
+ <physdesc> 2 copies, variant bindings.</physdesc>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.28" score="1" C-ORDER="35">
+ <did>
+ <container label="Box" type="Box">5</container>
+ <unittitle>--- ---- <title linktype="simple">Summer</title>. London: Thomas Ward and Company, <unitdate calendar="gregorian" era="ce">1837.</unitdate></unittitle>
+ <physdesc> 2 copies, variant bindings.</physdesc>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.29" score="1" C-ORDER="36">
+ <did>
+ <container label="Box" type="Box">5</container>
+ <unittitle>--- ---- <title linktype="simple">Winter</title>. London: Thomas Ward and Company, <unitdate calendar="gregorian" era="ce">1837.</unitdate></unittitle>
+ <physdesc> 2 copies, variant bindings.</physdesc>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.30" score="1" C-ORDER="37">
+ <did>
+ <container label="Box" type="Box">5</container>
+ <unittitle>(Noel, B.W.) <title linktype="simple">History of the Society for Promoting Female Education in the East</title>. London: Edward Suter, <unitdate calendar="gregorian" era="ce">1847.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.31" score="2" C-ORDER="38">
+ <did>
+ <container label="Box" type="Box">3</container>
+ <unittitle>Percy, Bishop, trans. Northern Antiquities, or an Historical Account of the Manners, Customs, Religion and Laws, Maritime Expeditions and Discoveries, Language and Literature of the Ancient Scandinavians.... <unitdate calendar="gregorian" era="ce">1847.</unitdate></unittitle>
+</did>
+<note>
+ <p>Translated from the French of M. Mallet by Bishop Percy. London, Henry G. Bohn.</p>
+ </note>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.32" score="1" C-ORDER="40">
+ <did>
+ <container label="Box" type="Box">7</container>
+ <unittitle><title linktype="simple">The Perennial: A Collection of Moral and Religious Poetry</title>. London: William Darton and Son, <unitdate calendar="gregorian" era="ce"><emph render="italic">ca. </emph>1840-1850.</unitdate></unittitle>
+ <physdesc> 2 copies, variant bindings.</physdesc>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.33" score="1" C-ORDER="41">
+ <did>
+ <container label="Box" type="Box">7</container>
+ <unittitle><title linktype="simple">The Scripture Pocket-Book for 1851</title>. London: The Religious Tract Society, <unitdate calendar="gregorian" era="ce">1851.</unitdate></unittitle>
+ <physdesc> Unusual folding leather binding.</physdesc>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.34" score="1" C-ORDER="42">
+ <did>
+ <container label="Box" type="Box">7</container>
+ <unittitle><title linktype="simple">Shells, and their Inmates</title>. London: The Religious Tract Society, <unitdate calendar="gregorian" era="ce">1841.</unitdate></unittitle>
+ <physdesc> 2 copies, variant bindings.</physdesc>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.35" score="2" C-ORDER="43">
+ <did>
+ <container label="Box" type="Box">5</container>
+ <unittitle><title linktype="simple">Sherwood, Mrs. Caroline Mordaunt; or the Governess</title>. London: William Darton and Son, <unitdate calendar="gregorian" era="ce">n.d. (1834).</unitdate></unittitle>
+ </did>
+ <note>
+ <p>The UCLA Library Special Collections, Charles E. Young Research Library has this cataloged: CBC S55c 1835</p>
+ </note>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.36" score="2" C-ORDER="45">
+ <did>
+ <container label="Box" type="Box">5</container>
+ <unittitle>--- ---- <title linktype="simple">Social Tales for the Young</title>. London: Darton and Clark, <unitdate calendar="gregorian" era="ce"><emph render="italic">ca. </emph>1835.</unitdate></unittitle>
+ </did>
+ <note>
+ <p>The UCLA Library Special Collections, Charles E. Young Research Library has this cataloged: CBC S55 soc 1835</p>
+ </note>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.37" score="1" C-ORDER="47">
+ <did>
+ <container label="Box" type="Box">5</container>
+ <unittitle>--- ---- Another copy. <unitdate calendar="gregorian" era="ce"><emph render="italic">ca. </emph>1850.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.38" score="1" C-ORDER="48">
+ <did>
+ <container label="Box" type="Box">5</container>
+ <unittitle>(Spencer, Edmund) <title linktype="simple">Sketches of Germany and the Germans With a Glance at Poland, Hungary, and Switzerland, in 1834, 1835, and 1836</title>. London: Whittaker and Company, <unitdate calendar="gregorian" era="ce">1836.</unitdate></unittitle>
+ <physdesc> 2 vol.</physdesc>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.39" score="1" C-ORDER="49">
+ <did>
+ <container label="Box" type="Box">7</container>
+ <unittitle><title linktype="simple">Tales of the Great and Brave</title>. London: Harvey and Darton, <unitdate calendar="gregorian" era="ce">1838.</unitdate></unittitle>
+ <physdesc> 4 copies, variant bindings.</physdesc>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.40" score="1" C-ORDER="50">
+ <did>
+ <container label="Box" type="Box">6</container>
+ <unittitle>Waterhouse, Joseph. <title linktype="simple">Vah-ta-ah, the Feejeean Princess: With Occasional Allusions to Feejeean Customs; and Illustrations of Feejeean Life</title>. London: Hamilton, Adams, and Company, <unitdate calendar="gregorian" era="ce">1857.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.41" score="1" C-ORDER="51">
+ <did>
+ <container label="Box" type="Box">6</container>
+ <unittitle>Williams, John. <title linktype="simple">A Narrative of Missionary Enterprises in the South Sea Islands; With Remarks Upon the Natural History of the Islands, Origin, Languages, Tradition, and Usages of the Inhabitants</title>. London: John Snow, <unitdate calendar="gregorian" era="ce">1837.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.42" score="1" C-ORDER="52">
+ <did>
+ <container label="Box" type="Box">6</container>
+ <unittitle>--- ---- Another copy. <unitdate calendar="gregorian" era="ce">1838.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.43" score="1" C-ORDER="53">
+ <did>
+ <container label="Box" type="Box">6</container>
+ <unittitle>--- ---- Another copy. <unitdate calendar="gregorian" era="ce">1839.</unitdate></unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.5" score="1" C-ORDER="54">
+ <did>
+ <unittitle>Books about George Baxter</unittitle>
+ </did>
+ <c02 level="item" id="c02-1.8.7.5.2" score="1" C-ORDER="55">
+ <did>
+ <container label="Box" type="Box">6</container>
+ <unittitle><title linktype="simple">The Baxter Times, a Monthly Magazine for Nineteenth Century Color Print Collectors</title>. vol.1. London: Courier Press, <unitdate calendar="gregorian" era="ce">June 1923-May-1924.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.5.3" score="1" C-ORDER="56">
+ <did>
+ <container label="Box" type="Box">3</container>
+ <unittitle>Lewis, C.T. Courtney. <title linktype="simple">George Baxter, the Picture Printer</title>. London: Sampson Low, Marston and Company, Limited, <unitdate calendar="gregorian" era="ce">n.d.</unitdate> Limited edition, no.425.</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.5.4" score="1" C-ORDER="57">
+ <did>
+ <container label="Box" type="Box">8</container>
+ <unittitle><title linktype="simple">Baxter Society Quarterly Journal</title>. <unitdate calendar="gregorian" era="ce">January 1921-April 1932.</unitdate></unittitle>
+ <physdesc> 28 items.</physdesc>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.5.5" score="1" C-ORDER="58">
+ <did>
+ <container label="Box" type="Box">8</container>
+ <unittitle>Ephemera and pamphlets relating to the Baxter Society.</unittitle>
+ <physdesc> 10 items.</physdesc>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.5.6" score="1" C-ORDER="59">
+ <did>
+ <container label="Box" type="Box">9</container>
+ <unittitle><title linktype="simple">Baxter Times</title>. <unitdate calendar="gregorian" era="ce">June 10, 1923-November 10, 1925.</unitdate></unittitle>
+ <physdesc> 27 items.</physdesc>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.5.7" score="1" C-ORDER="60">
+ <did>
+ <container label="Box" type="Box">9</container>
+ <unittitle><title linktype="simple">Collector</title> and <title linktype="simple">Baxter Times</title>. <unitdate calendar="gregorian" era="ce">December 10, 1925-June 10, 1927.</unitdate></unittitle>
+ <physdesc> 14 items.</physdesc>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.5.8" score="2" C-ORDER="61">
+ <did>
+ <container label="Box" type="Box">9</container>
+ <unittitle>Auction catalogues of Baxter colour prints. <unitdate calendar="gregorian" era="ce">October 25, 1923-July 28, 1938.</unitdate></unittitle>
+ <physdesc> 21 items.</physdesc>
+ </did>
+ <note>
+ <p>Box 8 and 9 were a gift of Bennett and Marshall. August, 1966</p>
+ </note>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.5.9" score="1" C-ORDER="63">
+ <did>
+ <container label="Box" type="Box">10</container>
+ <unittitle>Exhibition of Baxter's Oil Pictures. Broadside.</unittitle>
+ <physdesc> 17.5 × 11.25. 1 item.</physdesc>
+ </did>
+ </c02>
+ </c01>
+ </dsc>
+ </archdesc>
+</ead>
