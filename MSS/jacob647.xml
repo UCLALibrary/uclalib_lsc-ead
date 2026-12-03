@@ -1,0 +1,607 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ead>
+ 
+ 
+ 
+ 
+ 
+ <eadheader repositoryencoding="iso15511" countryencoding="iso3166-1" dateencoding="iso8601" scriptencoding="iso15924" audience="internal" langencoding="iso639-2b" findaidstatus="edited-full-draft"><eadid xmlns:cdlpath="http://www.cdlib.org/path/" countrycode="us" identifier="ark:/13030/kt5p300680" mainagencycode="CLU-SC" publicid="PUBLIC &quot;-//University of California, Los&#10;Angeles::Library::Dept. of Special Collections//TEXT&#10;(US::CLU::647::Carrie Jacobs-Bond Papers)//EN&quot; &quot;jacob647.sgm&quot;" cdlpath:parent="ark:/13030/tf129008pn" cdlpath:grandparent="ark:/13030/tf8z09p95s">jacob647.xml</eadid><filedesc>
+ <titlestmt>
+ <titleproper>Finding Aid for the Carrie Jacobs-Bond Papers, ca. 1920-1930</titleproper><titleproper type="filing">Jacobs-Bond (Carrie) Papers</titleproper>
+ <author>Processed by Hilda Bohem; machine-readable finding aid created by Alight Tsai and Caroline Cubé</author>
+ </titlestmt>
+ <publicationstmt>
+ <publisher>UCLA Library, Department of Special Collections</publisher>
+ <address>
+ <addressline>Manuscripts Division</addressline>
+ <addressline>Room A1713, Charles E. Young Research Library</addressline>
+ <addressline>Box 951575</addressline>
+ <addressline>Los Angeles, CA 90095-1575</addressline>
+ <addressline>Email: spec-coll@library.ucla.edu</addressline>
+ <addressline>URL: http://www.library.ucla.edu/libraries/special/scweb/</addressline>
+ </address>
+ <date calendar="gregorian" era="ce">© 2002</date>
+ <p>The Regents of the University of California. All rights reserved.</p>
+ </publicationstmt>
+ <notestmt>
+ <note>
+ <p>
+ <subject source="cdl"/>
+ <subject source="cdl"/>
+ <subject source="cdl"/>
+ <subject source="cdl"/>
+ </p>
+ </note>
+ </notestmt>
+ </filedesc><profiledesc>
+ <creation>Text converted and initial EAD tagging provided by Apex Data Services, <date calendar="gregorian" era="ce">September 2001</date>. Frontmatter gathered from MARC record. Supplementary encoding and revision supplied by Alight Tsai and Caroline Cubé.</creation>
+ <langusage>Description is in <language>English.</language></langusage>
+ </profiledesc><revisiondesc>
+ <change>
+ <date calendar="gregorian" era="ce" normal="20040323">March 23, 2004</date>
+ <item>PUBLIC "-//University of California, Los
+Angeles::Library::Dept. of Special Collections//TEXT
+(US::CLU::647::Carrie Jacobs-Bond Papers)//EN" "jacob647.sgm" converted from EAD 1.0 to 2002 by v1to02.cdl.xsl (2004-09-16).</item>
+ </change>
+ </revisiondesc></eadheader>
+ <frontmatter>
+ <titlepage>
+ <titleproper>Finding Aid for the Carrie Jacobs-Bond Papers, ca. 1920-1930</titleproper>
+ <num>Collection number: 647</num>
+ <publisher>UCLA Library, Department of Special Collections
+<lb/>Manuscripts Division
+<lb/><extptr linktype="simple" show="embed" actuate="onload"/><lb/>Los Angeles, CA</publisher>
+ <list type="simple">
+ <head>Contact Information</head>
+ <item>Manuscripts Division</item>
+ <item>UCLA Library, Department of Special Collections</item>
+ <item>Room A1713, Charles E. Young Research Library</item>
+ <item>Box 951575</item>
+ <item>Los Angeles, CA 90095-1575</item>
+ <item>Telephone: 310/825-4988 (10:00 a.m. - 4:45 p.m., Pacific 
+Time)</item>
+ <item>Email: spec-coll@library.ucla.edu</item>
+ <item>URL: http://www.library.ucla.edu/libraries/special/scweb/</item>
+ </list>
+ <list type="deflist">
+ <defitem>
+ <label>Processed by:</label>
+ <item>Hilda Bohem, December 1972</item>
+ </defitem>
+ <defitem>
+ <label>Encoded by:</label>
+ <item>Alight Tsai</item>
+ </defitem>
+ <defitem>
+ <label>Encoding supervision by:</label>
+ <item>Caroline Cubé</item>
+ </defitem>
+ <defitem>
+ <label>Text converted and initial container list EAD tagging by:</label>
+ <item>Apex Data Services</item>
+ </defitem>
+ <defitem>
+ <label>Online finding aid edited by:</label>
+ <item>Josh Fiala, March 2003</item>
+ </defitem>
+ </list>
+ <p>© 2002 The Regents of the University of California. All rights reserved.</p>
+ </titlepage>
+ </frontmatter>
+ <archdesc level="collection" id="archdesc-1.3">
+ <did id="did-1.8.1">
+ <head>Descriptive Summary</head>
+ <unittitle label="Title">Carrie Jacobs-Bond Papers, </unittitle>
+<unitdate calendar="gregorian" era="ce" type="inclusive">ca. 1920-1930</unitdate>
+ <unitid label="Collection number" countrycode="US" repositorycode="CLUS">647</unitid>
+ <origination label="Creator">Jacobs-Bond, Carrie, 1862-1946</origination>
+ <physdesc label="Extent"><extent>3 boxes (1.5 linear ft.) </extent>
+<extent>3 oversize boxes</extent></physdesc>
+ <repository label="Repository">
+ <corpname>University of California, Los Angeles. Library. <subarea>Department of Special Collections.</subarea></corpname>
+ <address>
+ <addressline>Los Angeles, California 90095-1575</addressline>
+ </address>
+ </repository>
+ <abstract label="Abstract">Carrie Jacobs-Bond (1862-1946) was a song composer, and president of the publishing firm of Carrie Jacobs Bond &amp; Son. The collection consists of music and poetry manuscripts by Carrie Jacobs-Bond, citations and tribute books in honor of her, scrapbooks, clippings, and autographed photographs of celebrated persons. Some photographs have been removed from the collection and are now in Collections 974 and 99.</abstract>
+ <physloc label="Physical location">Stored off-site at SRLF. Advance notice is required for access to the collection. Please contact the UCLA Library, Department of Special Collections Reference Desk for paging information.</physloc>
+ <langmaterial label="Language">
+ <language langcode="eng">English.</language>
+ </langmaterial>
+ </did>
+ <descgrp type="admininfo" id="descgrp-1.8.2">
+ <head>Administrative Information</head>
+ <userestrict>
+ <head>Restrictions on Use and Reproduction</head>
+ <p>Property rights to the physical object belong to the UCLA Library, Department of Special Collections. Literary rights, including copyright, are retained by the creators and their heirs. It is the responsibility of the researcher to determine who holds the copyright and pursue the
+copyright owner or his or her heir for permission to publish where The UC Regents do not hold the copyright.</p>
+ </userestrict>
+ <accessrestrict>
+ <head>Restrictions on Access</head>
+ <p>COLLECTION STORED OFF-SITE AT SRLF: Advance notice required for access.</p>
+ </accessrestrict>
+ <altformavail>
+ <head>Additional Physical Form Available</head>
+ <p>A copy of the original version of this online finding aid is available at the UCLA Department of Special Collections for in-house consultation and may be obtained for a fee. Please contact:</p>
+ <p>
+ <list type="simple">
+ <item>Public Services Division</item>
+ <item>UCLA Library, Department of Special Collections</item>
+ <item>Room A1713, Charles E. Young Research Library</item>
+ <item>Box 951575</item>
+ <item>Los Angeles, CA 90095-1575</item>
+ <item>Telephone: 310/825-4988 (10:00 a.m. - 4:45 p.m., Pacific 
+Time)</item>
+ <item>Email: spec-coll@library.ucla.edu</item>
+ </list>
+ </p>
+ </altformavail>
+ <acqinfo>
+ <head>Provenance/Source of Acquisition</head>
+ <p>Carrie Jacobs-Bond, bequest.</p>
+ </acqinfo>
+ <prefercite>
+ <head>Preferred Citation</head>
+ <p>[Identification of item], Carrie Jacobs-Bond Papers (Collection 647). Department of Special Collections, Charles E. Young Research Library, University of California, Los Angeles.</p>
+ </prefercite>
+<odd>
+<head>UCLA Catalog Record ID</head>
+<p> UCLA Catalog Record ID: <extref actuate="onrequest" show="new" href="http://catalog.library.ucla.edu/vwebv/holdingsInfo?bibId=4233207">4233207</extref></p>
+</odd>
+ </descgrp>
+ <bioghist id="bioghist-1.8.3">
+ <head>Biography</head>
+ <p>Carrie Jacobs-Bond was born on August 11, 1862 in Janesville, Wisconsin; composed some 200 songs including <title linktype="simple">I love you truly</title>, <title linktype="simple">A perfect day</title>, and <title linktype="simple">Lovely hour</title>; became president of the publishing firm of Carrie Jacobs Bond &amp; Son; published books include <title linktype="simple">Little stories in verse as unpretentious as the wild rose</title> (1905), <title linktype="simple">A perfect day and other poems, from the songs of Carrie Jacobs-Bond</title> (c. 1926), <title linktype="simple">The roads of melody</title> (c. 1927), and <title linktype="simple">The end-of-the-road</title> (c. 1940); she died in Hollywood, California on December 28, 1946.</p>
+ </bioghist>
+ <scopecontent id="scopecontent-1.8.4">
+ <head>Scope and Content</head>
+ <p>Collection consists of music and poetry manuscripts by Carrie Jacobs-Bond, citations and tribute books in honor of her, scrapbooks, clippings, and autographed photographs of celebrated persons. Manuscripts include <title linktype="simple">I love you truly</title>, <title linktype="simple">O haunting melody</title>, <title linktype="simple">My son, Dear pal of mine</title>, <title linktype="simple">I've done my work</title>, <title linktype="simple">Your song</title>, <title linktype="simple">Sunset</title>, <title linktype="simple">The soul of you</title>, <title linktype="simple">Robin Adair</title>, <title linktype="simple">Days on the lazy river</title>, <title linktype="simple">The forget-me-not</title>, <title linktype="simple">Democracy</title>, and <title linktype="simple">A vision</title>. Some photographs have been removed from the collection and are now in Collections 974 and 99.</p>
+ </scopecontent>
+ <arrangement id="arrangement-1.8.5">
+ <head>Organization and Arrangement</head>
+ <p>Arranged in the following series: <list type="ordered"><item>Books (Box 1).</item><item>Manuscripts (Boxes 2, 6).</item><item>Poems by Carrie Jacobs-Bond published by Volland (Box 3).</item><item>Scrapbooks (Boxes 4-6).</item></list></p>
+ </arrangement>
+ <controlaccess id="controlaccess-1.8.6">
+ <head>Indexing Terms</head>
+ <p>The following terms have been used to index the description of this collection in the library's online public access catalog.</p>
+ <persname encodinganalog="600" role="subject">Jacobs-Bond, Carrie, 1862-1946--Archives.</persname>
+ <occupation source="lcsh" encodinganalog="650">Women composers--California--Los Angeles--Archival resources.</occupation>
+ <occupation source="lcsh" encodinganalog="650">Women poets, American--California--Los Angeles--Archival resources.</occupation>
+ <genreform source="aat" encodinganalog="655">Manuscripts for publication.</genreform>
+ </controlaccess>
+ <dsc type="in-depth" id="dsc-1.8.7" score="1" C-ORDER="1" MAX-C-ORDER="67">
+ <head>Container List</head>
+ <c01 level="file" id="c01-1.8.7.2" score="1" C-ORDER="2">
+ <did>
+ <unittitle>Books</unittitle>
+ </did>
+ <c02 level="item" id="c02-1.8.7.2.2" score="1" C-ORDER="3">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <unittitle>Fulton, Robert Edison. <title linktype="simple">One man caravan</title>. New York: Harcourt, Brace, [<unitdate calendar="gregorian" era="ce">c. 1937</unitdate>]. (The author inscribes the book to Aunt Carrie).</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.2.3" score="1" C-ORDER="4">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <unittitle>Sedgwick, S.N. <title linktype="simple">The master of the commandery</title>. London: Pearson, [<unitdate calendar="gregorian" era="ce">ca. 1929</unitdate>] (annotated by CJB).</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.2.4" score="1" C-ORDER="5">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <unittitle>Arnold, Julian B. <title linktype="simple">Giants in dressing gowns</title>. Chicago: Argus, <unitdate calendar="gregorian" era="ce">1942.</unitdate> (contains several pages of reminiscences about CJB).</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.2.5" score="1" C-ORDER="6">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <unittitle>Verbeck, Blanche Harriman. Moods. Los Angeles: Nissle [<unitdate calendar="gregorian" era="ce">c. 1943</unitdate>] (the author inscribes the book to My beloved Aunt Carrie Jacobs Bond).</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.2.6" score="1" C-ORDER="7">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <unittitle>Irvine, Alexander. <title linktype="simple">My cathedral</title>. Belfast: Quota [<unitdate calendar="gregorian" era="ce">1936</unitdate>] (annotated by CJB).</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.2.7" score="1" C-ORDER="8">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <unittitle>Day, Holman. <title linktype="simple">The ship of joy</title>. [San Francisco: Schwabacher-Frey, <unitdate calendar="gregorian" era="ce">c. 1931</unitdate>] (annotated by CJB).</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.2.8" score="1" C-ORDER="9">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <unittitle>Thompson, Dave. <title linktype="simple">Songs that mothers used to sing</title>. Chicago: McClurg, <unitdate calendar="gregorian" era="ce">1931.</unitdate> (inscribed by CJB to her granddaughter).</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.2.9" score="1" C-ORDER="10">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <unittitle>French, Edwin M.C. <title linktype="simple">Senator Vest, champion of the dog</title>. Boston: Meador [<unitdate calendar="gregorian" era="ce">c. 1930</unitdate>] (presentation from the author).</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.2.10" score="1" C-ORDER="11">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <unittitle>Hard, Margaret. <title linktype="simple">This is Kate</title>. New York: Holt [<unitdate calendar="gregorian" era="ce">c. 1944</unitdate>] (For CJB from Jamie).</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.2.11" score="1" C-ORDER="12">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <unittitle>Cooke, Marjorie Benton. <title linktype="simple">Bambi</title>. Garden City: Doubleday, Page, <unitdate calendar="gregorian" era="ce">1941.</unitdate> (presentation copy from the author).</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.7.2.12" score="1" C-ORDER="13">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <unittitle>Packet of cards for the books from the CJB Collection which have been disbersed, showing their locations.</unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.3" score="1" C-ORDER="14">
+ <did>
+ <unittitle>Manuscripts</unittitle>
+ </did>
+ <c02 level="item" id="c02-1.8.7.3.2" score="1" C-ORDER="15">
+ <did>
+ <container label="Box" type="Box">2</container>
+ <unittitle>To the memory of a friend of mine (poem).</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.3.3" score="1" C-ORDER="16">
+ <did>
+ <container label="Box" type="Box">2</container>
+ <unittitle>The runaway couple (poem).</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.3.4" score="1" C-ORDER="17">
+ <did>
+ <container label="Box" type="Box">2</container>
+ <unittitle>Untitled poem, begins: Make light at hint of trouble...</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.3.5" score="1" C-ORDER="18">
+ <did>
+ <container label="Box" type="Box">2</container>
+ <unittitle>Untitled poem, begins: Dear God, our greatest living friend...</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.3.6" score="1" C-ORDER="19">
+ <did>
+ <container label="Box" type="Box">2</container>
+ <unittitle>Untitled poem, begins: Come in dear friend and rest a while...</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.3.7" score="1" C-ORDER="20">
+ <did>
+ <container label="Box" type="Box">2</container>
+ <unittitle>Santa Claus invites you to Beverly Hills Hotel (poem).</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.3.8" score="1" C-ORDER="21">
+ <did>
+ <container label="Box" type="Box">2</container>
+ <unittitle>Untitled poem, begins: Today I went to Fairyland...</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.3.9" score="1" C-ORDER="22">
+ <did>
+ <container label="Box" type="Box">2</container>
+ <unittitle>Untitled poem, begins: My first is a woman...</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.3.10" score="1" C-ORDER="23">
+ <did>
+ <container label="Box" type="Box">2</container>
+ <unittitle>A desert song (poem).</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.3.11" score="1" C-ORDER="24">
+ <did>
+ <container label="Box" type="Box">2</container>
+ <unittitle>A flying flag (poem by CJB and Harriet Miller McMinn.).</unittitle>
+ <physdesc> Typed.</physdesc>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.3.12" score="1" C-ORDER="25">
+ <did>
+ <container label="Box" type="Box">2</container>
+ <unittitle>I believe.</unittitle>
+ <physdesc> (Framed poem, typed).</physdesc>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.3.13" score="1" C-ORDER="26">
+ <did>
+ <container label="Box" type="Box">2</container>
+ <unittitle>2 descriptive pieces, untitled, <unitdate calendar="gregorian" era="ce">dated 1929 and 1931.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.3.14" score="1" C-ORDER="27">
+ <did>
+ <container label="Box" type="Box">2</container>
+ <unittitle><title linktype="simple">The life of Michael, a true story of a little dog</title>.</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.3.15" score="2" C-ORDER="28">
+ <did>
+ <container label="Box" type="Box">2</container>
+ <unittitle>Medal of the Tenth Chicago and Music Festival, <unitdate calendar="gregorian" era="ce">August 1939.</unitdate></unittitle>
+ </did>
+ <scopecontent>
+ <p>(Also includes a scrapbook).</p>
+ </scopecontent>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.3.16" score="1" C-ORDER="30">
+ <did>
+ <container label="Box" type="Box">2</container>
+ <unittitle>Guestbook: First Annual Celebration of Birthday Anniversary of Our beloved Carrie Jacobs Bond. <unitdate calendar="gregorian" era="ce">August 11, 1925.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.3.17" score="1" C-ORDER="31">
+ <did>
+ <container label="Box" type="Box">2</container>
+ <unittitle>Tribute book from The Emplyees of Barker Brothers, Los Angeles, <unitdate calendar="gregorian" era="ce">May 9, 1923.</unitdate></unittitle>
+ <physdesc> (Autographs).</physdesc>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.3.18" score="1" C-ORDER="32">
+ <did>
+ <container label="Box" type="Box">2</container>
+ <unittitle>Tribute book from The First Christian Church of Santa Barbara. <unitdate calendar="gregorian" era="ce">August 11, 1934.</unitdate></unittitle>
+ <physdesc> (Autographs).</physdesc>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.7.3.19" score="1" C-ORDER="33">
+ <did>
+ <container label="Box" type="Box">2</container>
+ <unittitle>4 citations of honor.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.7.3.20" score="1" C-ORDER="34">
+ <did>
+ <container label="Box" type="Box">2</container>
+ <unittitle>18 signed presentation photographs, 2 of Mrs. Bond, 1 motto.</unittitle>
+ <physdesc> (Framed).</physdesc>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.4" score="1" C-ORDER="35">
+ <did>
+ <unittitle>Poems by CJB Published By Volland, Framed and Gift Boxed</unittitle>
+ </did>
+ <c02 level="item" id="c02-1.8.7.4.2" score="1" C-ORDER="36">
+ <did>
+ <container label="Box" type="Box">3</container>
+ <unittitle>Ain't it funny.</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.3" score="1" C-ORDER="37">
+ <did>
+ <container label="Box" type="Box">3</container>
+ <unittitle>A friend.</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.4" score="1" C-ORDER="38">
+ <did>
+ <container label="Box" type="Box">3</container>
+ <unittitle>Here's to somebody, staunch and true.</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.5" score="1" C-ORDER="39">
+ <did>
+ <container label="Box" type="Box">3</container>
+ <unittitle>I love you truly, truly dear.</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.6" score="1" C-ORDER="40">
+ <did>
+ <container label="Box" type="Box">3</container>
+ <unittitle>My mother.</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.7" score="1" C-ORDER="41">
+ <did>
+ <container label="Box" type="Box">3</container>
+ <unittitle>Out in life's garden where sympathy grew.</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.4.8" score="1" C-ORDER="42">
+ <did>
+ <container label="Box" type="Box">3</container>
+ <unittitle>To you.</unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.5" score="1" C-ORDER="43">
+ <did>
+ <unittitle>Manuscripts</unittitle>
+ </did>
+ <c02 level="file" id="c02-1.8.7.5.2" score="1" C-ORDER="44">
+ <did>
+ <container label="Box" type="Box">6</container>
+ <unittitle>Music by CJB.</unittitle>
+ <physdesc> (In red morocco folder).</physdesc>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.5.3" score="1" C-ORDER="45">
+ <did>
+ <container label="Box" type="Box">6</container>
+ <unittitle><title linktype="simple">I love you truly</title>. (Orchestration for introduction).</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.5.4" score="1" C-ORDER="46">
+ <did>
+ <container label="Box" type="Box">6</container>
+ <unittitle><title linktype="simple">O haunting memory</title>. (Orchestration by Adolf Tandler).</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.5.5" score="1" C-ORDER="47">
+ <did>
+ <container label="Box" type="Box">6</container>
+ <unittitle><title linktype="simple">My son</title> (?).</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.5.6" score="1" C-ORDER="48">
+ <did>
+ <container label="Box" type="Box">6</container>
+ <unittitle><title linktype="simple">Dear pal of mine</title>.</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.5.7" score="1" C-ORDER="49">
+ <did>
+ <container label="Box" type="Box">6</container>
+ <unittitle><title linktype="simple">I've done my work</title>.</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.5.8" score="1" C-ORDER="50">
+ <did>
+ <container label="Box" type="Box">6</container>
+ <unittitle><title linktype="simple">Your song</title>.</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.5.9" score="1" C-ORDER="51">
+ <did>
+ <container label="Box" type="Box">6</container>
+ <unittitle><title linktype="simple">Sunset</title>.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.7.5.10" score="1" C-ORDER="52">
+ <did>
+ <container label="Box" type="Box">6</container>
+ <unittitle><title linktype="simple">The soul of you</title>. (Also orchestration).</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.5.11" score="1" C-ORDER="53">
+ <did>
+ <container label="Box" type="Box">6</container>
+ <unittitle><title linktype="simple">Robin Adair</title>.</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.5.12" score="1" C-ORDER="54">
+ <did>
+ <container label="Box" type="Box">6</container>
+ <unittitle><title linktype="simple">Days on the lazy river</title>.</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.5.13" score="1" C-ORDER="55">
+ <did>
+ <container label="Box" type="Box">6</container>
+ <unittitle><title linktype="simple">The forget-me-not</title>.</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.5.14" score="1" C-ORDER="56">
+ <did>
+ <container label="Box" type="Box">6</container>
+ <unittitle><title linktype="simple">Democracy</title>.</unittitle>
+ </did>
+ </c02>
+ <c02 level="item" id="c02-1.8.7.5.15" score="1" C-ORDER="57">
+ <did>
+ <container label="Box" type="Box">6</container>
+ <unittitle><title linktype="simple">A vision</title>.</unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="item" id="c01-1.8.7.6" score="1" C-ORDER="58">
+ <did>
+ <container label="Box" type="Box">6</container>
+ <unittitle>Thankful, (Framed poem, lettered by Herbert Hollick, signed by CJB).</unittitle>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.7" score="1" C-ORDER="59">
+ <did>
+ <container label="Box" type="Box">6</container>
+ <unittitle>3 citations of honor.</unittitle>
+ </did>
+ </c01>
+ <c01 level="item" id="c01-1.8.7.8" score="1" C-ORDER="60">
+ <did>
+ <container label="Box" type="Box">6</container>
+ <unittitle>Tribute poem by Margaret Woodin-Couché.</unittitle>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.9" score="1" C-ORDER="61">
+ <did>
+ <container label="Box" type="Box">6</container>
+ <unittitle>12 presentation, signed photographs, among them Bispham, David and Jeritza, Maria.</unittitle>
+ </did>
+ </c01>
+ <c01 level="file" id="c01-1.8.7.10" score="1" C-ORDER="62">
+ <did>
+ <unittitle>Scrapbooks</unittitle>
+ </did>
+ <c02 level="file" id="c02-1.8.7.10.2" score="1" C-ORDER="63">
+ <did>
+ <container label="Box" type="Box">6</container>
+ <unitid label="Item">no.1:</unitid>
+ <unittitle>Carrie Jacobs Bond from Iron River Central School. Scrapbook of clippings, photographs, art work and verse compiled by the students and staff of the school on the occasion of Mrs. Bond's visit to the city, <unitdate calendar="gregorian" era="ce">December 1938.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.7.10.3" score="1" C-ORDER="64">
+ <did>
+ <container label="Box" type="Box">5</container>
+ <unitid label="Item">no.2:</unitid>
+ <unittitle>Scrapbook of news clippings and birthday cards commemorating Mrs. Bond's 80th birthday. <unitdate calendar="gregorian" era="ce">August 1942.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.7.10.4" score="1" C-ORDER="65">
+ <did>
+ <container label="Box" type="Box">5</container>
+ <unitid label="Item">no.3:</unitid>
+ <unittitle>Album of photographs of Mrs. Bond in chronological order.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.7.10.5" score="1" C-ORDER="66">
+ <did>
+ <container label="Box" type="Box">4</container>
+ <unitid label="Item">no.4:</unitid>
+ <unittitle>Photographic album of the Bond Shop - Carrie Jacobs-Bond &amp; Son, Publishers of music, Chicago consisting of interiors of the firm, an apartment, and samples of the houses publications.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.8.7.10.6" score="1" C-ORDER="67">
+ <did>
+ <container label="Box" type="Box">4</container>
+ <unitid label="Item">no.5:</unitid>
+ <unittitle>Album of autographed letters from celebrities and figures of note.</unittitle>
+ </did>
+ </c02>
+ </c01>
+ </dsc>
+ <separatedmaterial id="separatedmaterial-1.8.8">
+<head>Items Removed from Collection</head>
+ <note>
+ <p>The following portraits have been removed from the Carrie Jacobs Bond Collection. Their location is indicated.</p>
+ </note>
+ <p>
+ <list type="simple">
+ <item>Collection 974: Adams, Maude</item>
+ <item>Collection 974: Anglin, Margaret</item>
+ <item>Collection 974: Bacon, Frank</item>
+ <item>Collection 99: Burdette, Robert Jones</item>
+ <item>Collection 974: Burke, Billie</item>
+ <item>Collection 974: Cowell, Jane</item>
+ <item>Collection 974: Davis, Jessie Bartlett</item>
+ <item>Collection 974: Fileds, Gracie (Stansfield, Grace) 2 portraits</item>
+ <item>Collection 974: Forbes-Robertson, Johnston</item>
+ <item>Collection 974: Forbes-Robertson, Gertrude</item>
+ <item>Collection 99: Halliburton, Richard</item>
+ <item>Collection 99: Harding, Warren Gamaliel</item>
+ <item>Collection 974: Moore, Grace</item>
+ <item>Collection 974: Nevin, Ethelbert</item>
+ <item>Collection 974: Nielson Alice</item>
+ <item>Collection 974: Robson, Eleanor</item>
+ <item>Collection 974: Robson, May</item>
+ <item>Collection 974: Terry, Ellen - 2 portraits, one on a post card with message</item>
+ <item>Collection 974: Thomas, John Charles</item>
+ <item>Collection 974: Warde, Frederick Backham</item>
+ <item>Collection 974: Ware, Helen</item>
+ <item>Collection 974: Netherslol, Olga. (framed in art nouveau gilt metal frame)</item>
+ </list>
+ </p>
+ </separatedmaterial>
+ </archdesc>
+</ead>
