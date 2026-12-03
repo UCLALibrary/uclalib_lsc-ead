@@ -1,0 +1,131 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ead>
+ 
+ 
+ 
+ 
+ 
+ <eadheader repositoryencoding="iso15511" countryencoding="iso3166-1" dateencoding="iso8601" scriptencoding="iso15924" audience="internal" langencoding="iso639-2b" findaidstatus="edited-full-draft"><eadid xmlns:cdlpath="http://www.cdlib.org/path/" countrycode="us" identifier="ark:/13030/kt9w1015xb" mainagencycode="CLU-SC" publicid="PUBLIC &quot;-//University of California, Los&#10;Angeles::Library::Dept. of Special Collections//TEXT&#10;(US::CLU::650::Playbills Relating to Captain James Cook)//EN&quot; &quot;cookc650.xml&quot;&#10;" cdlpath:parent="ark:/13030/tf129008pn" cdlpath:grandparent="ark:/13030/tf8z09p95s">cookc650.xml</eadid><filedesc>
+ <titlestmt>
+ <titleproper>Finding Aid for the Playbills Relating to Captain James Cook, 1786-1818</titleproper><titleproper type="filing">Cook (James, Captain) Playbills</titleproper>
+ <author>Processed by Manuscripts Division staff; machine-readable finding aid created by Caroline Cubé</author>
+ </titlestmt>
+ <publicationstmt>
+ <date calendar="gregorian" era="ce">© 2003</date>
+ <p>The Regents of the University of California. All rights reserved.</p>
+ </publicationstmt>
+ </filedesc><profiledesc>
+ <creation>Text rekeyed by Caroline Cubé from in-house card file, <date calendar="gregorian" era="ce">unknown year</date>. Machine-readable finding aid derived from rekeyed finding aid, encoding added via Notetab Pro. Online finding aid edited by Josh Fiala. Date of source: <date calendar="gregorian" era="ce">unknown</date>.</creation>
+ <langusage>Description is in <language>English.</language></langusage>
+ </profiledesc><revisiondesc>
+ <change>
+ <date calendar="gregorian" era="ce" normal="20040323">March 23, 2004</date>
+ <item>PUBLIC "-//University of California, Los
+Angeles::Library::Dept. of Special Collections//TEXT
+(US::CLU::650::Playbills Relating to Captain James Cook)//EN" "cookc650.xml"
+ converted from EAD 1.0 to 2002 by v1to02.cdl.xsl (2004-09-16).</item>
+ </change>
+ </revisiondesc></eadheader>
+ <frontmatter>
+ <titlepage>
+ <titleproper>Finding Aid for the Playbills Relating to Captain James Cook, 1786-1818</titleproper>
+ <num>Collection number: 650</num>
+ <publisher>UCLA Library, Department of Special Collections
+<lb/>Manuscripts Division
+<lb/><extptr linktype="simple" actuate="onload" show="embed"/><lb/>Los Angeles, CA</publisher>
+ <list type="deflist">
+ <defitem>
+ <label>Processed by:</label>
+ <item>Manuscripts Division staff</item>
+ </defitem>
+ <defitem>
+ <label>Encoded by:</label>
+ <item>Caroline Cubé</item>
+ </defitem>
+ <defitem>
+ <label>Online finding aid edited by:</label>
+ <item>Josh Fiala, October 2003</item>
+ </defitem>
+ </list>
+ <p>© 2003 The Regents of the University of California. All rights reserved.</p>
+ </titlepage>
+ </frontmatter>
+ <archdesc level="collection" id="archdesc-1.3">
+ <did id="did-1.8.1">
+ <head>Descriptive Summary</head>
+ <unittitle label="Title">Playbills Relating to Captain James Cook, </unittitle>
+<unitdate calendar="gregorian" era="ce" type="inclusive">1786-1818</unitdate>
+<unitid label="Collection number" repositorycode="CLU-SC" countrycode="US">650</unitid>
+ <physdesc label="Extent">
+ <extent>1 oversize box</extent>
+ </physdesc>
+ <repository label="Repository">
+ <corpname>University of California, Los Angeles. Library. 
+<subarea>Dept. of Special Collections.</subarea></corpname>
+ <address>
+ <addressline>Los Angeles, California 90095-1575</addressline>
+ </address>
+ </repository>
+ <abstract label="Abstract">Captain James Cook (1728-1779) joined the British Navy as a seaman in 1755 and rose rapidly in rank during the Seven Year's War. He surveyed the St. Lawrence River, and played an important role in the capture of Quebec. In 1759, he became master of flagship Northumberland, and spent summers from 1763-67 surveying the coast of Newfoundland. He made three voyages to the South Pacific, explored New Zealand and Australia, and discovered New Caledonia, Norfolk Island and the Sandwich (Hawaiian) Islands. The collection consists of playbills for the play <title linktype="simple">Omai</title> and for <title linktype="simple">Captain Cook</title>.</abstract>
+ <physloc label="Physical location">Stored off-site at SRLF. Advance notice is required for access to the collection. Please contact the UCLA Library, Department of Special Collections Reference Desk for paging information.</physloc>
+ <langmaterial label="Language">
+ <language langcode="eng">English.</language>
+ </langmaterial>
+ </did>
+ <descgrp type="admininfo" id="descgrp-1.8.2">
+ <head>Administrative Information</head>
+ <userestrict>
+ <head>Restrictions on Use and Reproduction</head>
+ <p>Property rights to the physical object belong to the UCLA Library, Department of Special Collections. Literary rights, including copyright, are retained by the creators and their heirs. It is the responsibility of the researcher to determine who holds the copyright and pursue the copyright owner or his or her heir for permission to publish where The UC Regents do not hold the copyright.</p>
+ </userestrict>
+ <accessrestrict>
+ <head>Restrictions on Access</head>
+ <p>COLLECTION STORED OFF-SITE AT SRLF: Advance notice required for access.</p>
+ </accessrestrict>
+ <prefercite>
+ <head>Preferred Citation</head>
+ <p>[Identification of item], Playbills Relating to Captain James Cook (Collection 650). Department of Special Collections, Charles E. Young Research Library, University of California, Los Angeles.</p>
+ </prefercite>
+<odd>
+<head>UCLA Catalog Record ID</head>
+<p> UCLA Catalog Record ID: <extref actuate="onrequest" show="new" href="http://catalog.library.ucla.edu/vwebv/holdingsInfo?bibId=4233592">4233592</extref></p>
+</odd>
+ </descgrp>
+ <bioghist id="bioghist-1.8.3">
+ <head>Biography</head>
+ <p>Cook was born on October 27, 1728 at Marton-in-Cleveland near Whitby, Yorkshire, England; first apprenticed to a storekeeper at Staithes, then in 1746 with Walker Brothers, shipowners at Whitby; joined British Navy as a seaman in 1755, rising rapidly in rank during the Seven Year's War; surveyed the St. Lawrence River, and played an important role in the capture of Quebec; in 1759, he became master of flagship Northumberland, and spent summers from 1763-67 surveying the coast of Newfoundland; made three voyages to the South Pacific; in the Endeavor he explored New Zealand and Australia, where the botanist Joseph Banks studied the plant life; on his next voyage in the Resolution, he discovered New Caledonia and Norfolk Island; he discovered the Sandwich (Hawaiian) Islands on his final trip, but was slain by natives at Kealakekua Bay on February 14, 1779.</p>
+ </bioghist>
+ <scopecontent id="scopecontent-1.8.4">
+ <head>Scope and Content</head>
+ <p>Collection consists of two playbills relating to Captain James Cook, performed in England. They are for the play <title linktype="simple">Omai</title>, performed on April 6, 1786 and for <title linktype="simple">Captain Cook</title>, performed September 13, 1818.</p>
+ </scopecontent>
+ <controlaccess id="controlaccess-1.8.5">
+ <head>Indexing Terms</head>
+ <p>The following terms have been used to index the description of this collection in the library's online public access catalog.</p>
+ <persname role="subject" source="lcnaf" encodinganalog="600">Cook, James, 1728-1779.</persname>
+ <genreform source="aat" encodinganalog="655">Playbills.</genreform>
+ </controlaccess>
+ <dsc type="analyticover" id="dsc-1.8.6" score="2" C-ORDER="1" MAX-C-ORDER="3">
+ <head>Container List</head>
+ <note>
+ <p>
+ <emph render="italic">Description derived from in-house card file.</emph>
+ </p>
+ </note>
+ <c01 level="collection" id="c01-1.8.6.3" score="2" C-ORDER="3">
+ <did>
+ <unittitle>Playbills Relating to Captain James Cook. v.p. (England) <unitdate calendar="gregorian" era="ce">1786 and 1818</unitdate></unittitle>
+ <physdesc> (2 items)</physdesc>
+ </did>
+ <scopecontent>
+ <p>
+ <list type="simple">
+ <item>1 playbill for <emph render="italic">Omai</emph>, performed April 6, 1786.</item>
+ <item>1 playbill for <emph render="italic">Captain Cook</emph>, performed September 13, 1818.</item>
+ </list>
+ </p>
+ </scopecontent>
+ </c01>
+ </dsc>
+ </archdesc>
+</ead>
