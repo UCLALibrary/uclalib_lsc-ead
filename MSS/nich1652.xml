@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ead>
+  <eadheader countryencoding="iso3166-1" dateencoding="iso8601" findaidstatus="in_progress" langencoding="iso639-2b" repositoryencoding="iso15511">
+    <eadid xmlns:cdlpath="http://www.cdlib.org/path/" countrycode="US" mainagencycode="US-CLU-SC" url="http://www.oac.cdlib.org/findaid/ark:/[ark]" identifier="ark:/13030/c8fx7hpp" cdlpath:parent="ark:/13030/tf129008pn" cdlpath:grandparent="ark:/13030/tf8z09p95s">nich1652.xml</eadid>
+    <filedesc>
+      <titlestmt>
+        <titleproper type="filing">Nichols (Dudley) collection of material about</titleproper>
+        <titleproper>Finding Aid for the Collection of Material about Dudley Nichols
+            <num>LSC.1652</num></titleproper>
+        <author>Finding aid prepared by Shira Peltzman, 2021.</author>
+      </titlestmt>
+      <publicationstmt>
+        <publisher>UCLA Library Special Collections</publisher>
+        <p><date>Online finding aid last updated 2021 January 5.</date></p>
+        <address>
+          <addressline>Room A1713, Charles E. Young Research Library</addressline>
+          <addressline>Box 951575</addressline>
+          <addressline>Los Angeles, CA 90095-1575</addressline>
+          <addressline>spec-coll@library.ucla.edu</addressline>
+          <addressline>URL: <extptr href="https://www.library.ucla.edu/special-collections" show="new" title="https://www.library.ucla.edu/special-collections" linktype="simple"/></addressline>
+        </address>
+      </publicationstmt>
+    </filedesc>
+    <profiledesc>
+      <creation>This finding aid was produced using ArchivesSpace on <date>2021-01-05 11:18:50
+          -0800</date>.</creation>
+      <langusage>Finding aid is in English.</langusage>
+      <descrules>Describing Archives: A Content Standard</descrules>
+    </profiledesc>
+  </eadheader>
+  <archdesc level="collection" id="archdesc-1.2">
+    <did id="did-1.2.1">
+      <repository>
+        <corpname>UCLA Library Special Collections</corpname>
+      </repository>
+      <unittitle>Collection of material about Dudley Nichols</unittitle>
+      <origination label="Creator">
+        <persname rules="rda" source="naf">Nichols, Dudley</persname>
+      </origination>
+      <unitid repositorycode="US-CLU-SC" countrycode="US">LSC.1652</unitid>
+      <physdesc altrender="whole">
+        <extent altrender="materialtype spaceoccupied">0.5 Linear Feet</extent>
+        <extent altrender="carrier">(1 box)</extent>
+      </physdesc>
+      <unitdate calendar="gregorian" datechar="creation" normal="1936/1958" type="inclusive">1936-1958</unitdate>
+      <physloc id="aspace_209218a064b8e14f9a189b6895739319">Stored off-site. All requests to access
+        special collections material must be made in advance using the request button located on
+        this page.</physloc>
+      <langmaterial id="aspace_a360a1edc7357186883a846b94aef538">Materials are in
+        English.</langmaterial>
+    </did>
+    <accessrestrict id="aspace_0644c7d5966283fa5de0491df36ab2b5">
+      <head>Conditions Governing Access</head>
+      <p>Portions of collection unprocessed. Please contact Special Collections reference
+        (spec-coll@library.ucla.edu) for more information.</p>
+    </accessrestrict>
+    <userestrict id="aspace_e05fa4aa646341187450c9366cd443d1">
+      <head>Conditions Governing Reproduction and Use</head>
+      <p>Property rights to the physical objects belong to the UCLA Library Special Collections. All
+        other rights, including copyright, are retained by the creators and their heirs. It is the
+        responsibility of the researcher to determine who holds the copyright and pursue the
+        copyright owner or his or her heir for permission to publish where The UC Regents do not
+        hold the copyright.</p>
+    </userestrict>
+    <prefercite id="aspace_1d2ef617884c33b4820963fb76f505fe">
+      <head>Preferred Citation</head>
+      <p>[Identification of item], Collection of Material about Dudley Nichols (Collection 1652).
+        UCLA Library Special Collections, Charles E. Young Research Library, University of
+        California, Los Angeles.</p>
+    </prefercite>
+    <processinfo id="aspace_b583db021fc9df7e37b7c917cb303624">
+      <head>Processing Information</head>
+      <p>Collections are processed to a variety of levels depending on the work necessary to make
+        them usable, their perceived user interest and research value, availability of staff and
+        resources, and competing priorities. Library Special Collections provides a standard level
+        of preservation and access for all collections and, when time and resources permit, conducts
+        more intensive processing. These materials have been arranged and described according to
+        national and local standards and best practices.</p>
+    </processinfo>
+    <odd id="aspace_b819b2cbbc30087e2e5e78373eab9e44">
+      <head>UCLA Catalog Record ID</head>
+      <p>UCLA Catalog Record ID: <extref actuate="onrequest" show="new" href="http://catalog.library.ucla.edu/vwebv/holdingsInfo?bibId=4232760">4232760</extref></p>
+    </odd>
+    <scopecontent id="aspace_7886eb61bbb950a06eb2e47af39372fe">
+      <head>Scope and Contents</head>
+      <p>Collection consists of personal and business financial records, published articles,
+        correspondence, and memorabilia.</p>
+    </scopecontent>
+    <dsc type="combined" id="dsc-1.2.8" score="0" C-ORDER="1" MAX-C-ORDER="1"/>
+  </archdesc>
+</ead>
