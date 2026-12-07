@@ -1,0 +1,1528 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ead>
+ 
+ 
+ 
+ 
+ 
+ <eadheader repositoryencoding="iso15511" countryencoding="iso3166-1" dateencoding="iso8601" scriptencoding="iso15924" audience="internal" langencoding="iso639-2b" findaidstatus="unverified-full-draft"><eadid xmlns:cdlpath="http://www.cdlib.org/path/" countrycode="us" identifier="ark:/13030/kt7h4nd031" mainagencycode="CLU-SC" publicid="PUBLIC &quot;-//University of California, Los Angeles::Library::Dept. of Special Collections//TEXT (US::CLU-SC::1672::E.R. Hagemann Papers and Collection of Detective Fiction)//EN&quot; &quot;hage1672.xml&quot;" cdlpath:parent="ark:/13030/tf129008pn" cdlpath:grandparent="ark:/13030/tf8z09p95s">hage1672.xml</eadid><filedesc>
+ <titlestmt>
+ <titleproper>Finding Aid of the E.R. Hagemann Papers and Collection of Detective Fiction</titleproper><titleproper type="filing">Hagemann (E.R.) Papers and Collection of Detective Fiction</titleproper>
+ <author>Processed by Manuscripts Division Staff</author>
+ </titlestmt>
+ <publicationstmt>
+ <date calendar="gregorian" era="ce">© 2004</date>
+ <p>The Regents of the University of California. All rights reserved.</p>
+ </publicationstmt>
+ </filedesc><profiledesc>
+ <creation>Machine-readable finding aid created by ByteManagers using OAC finding aid conversion service specifications.
+Machine-readable finding aid derived from in-house paper finding aid.
+Date of source: <date calendar="gregorian" era="ce"/></creation>
+ <langusage>
+ <language>English</language>
+ </langusage>
+ </profiledesc><revisiondesc>
+ <change>
+ <date calendar="gregorian" era="ce" normal="20040323">March 23, 2004</date>
+ <item>PUBLIC "-//University of California, Los Angeles::Library::Dept. of Special Collections//TEXT (US::CLU-SC::1672::E.R. Hagemann Papers and Collection of Detective Fiction)//EN" "hage1672.xml" converted from EAD 1.0 to 2002 by v1to02.cdl.xsl (2004-09-16).</item>
+ </change>
+ </revisiondesc></eadheader>
+ <frontmatter>
+ <titlepage>
+ <titleproper>Finding Aid of the E.R. Hagemann Papers and Collection of Detective Fiction</titleproper>
+ <publisher>UCLA Library, Department of Special Collections
+<lb/>Manuscripts Division<lb/><extptr linktype="simple" actuate="onload" show="embed"/><lb/>Los Angeles, CA</publisher>
+ <list type="deflist">
+ <defitem>
+ <label>Processed by:</label>
+ <item>Manuscripts Division staff</item>
+ </defitem>
+ <defitem>
+ <label>Encoded by:</label>
+ <item>ByteManagers using OAC finding aid conversion service specifications</item>
+ </defitem>
+ <defitem>
+ <label>Encoding supervision and revision by:</label>
+ <item>Caroline Cubé</item>
+ </defitem>
+ <defitem>
+ <label>Edited by:</label>
+ <item>Josh Fiala, August 2004</item>
+ </defitem>
+ </list>
+ <p>© 2004 The Regents of the University of California. All rights reserved.</p>
+ </titlepage>
+ </frontmatter>
+ <archdesc level="collection" id="archdesc-1.3">
+ <did id="did-1.8.1">
+ <head>Descriptive Summary</head>
+ <unittitle label="Title">E.R. Hagemann Papers and Collection of Detective Fiction, </unittitle>
+<unitdate calendar="gregorian" era="ce" type="inclusive" normal="1930/1991">ca.1930-1991</unitdate>
+ <unitid label="Collection number" repositorycode="CLUSC" countrycode="US">1672</unitid>
+ <origination label="Creator" encodinganalog="100">
+ <persname source="lcnaf">Hagemann, E.R. (Edward R.), 1921- </persname>
+ </origination>
+ <physdesc encodinganalog="300" label="Extent"><extent>14 boxes (7 linear ft.)</extent>
+<extent>27 cartons (27 linear ft.) </extent>
+<extent>2 oversize boxes</extent></physdesc>
+ <repository label="Repository">
+ <corpname source="lcnaf">University of California, Los Angeles. Library.
+Department of Special Collections.</corpname>
+ <address>
+ <addressline>Los Angeles, California 90095-1575</addressline>
+ </address>
+ </repository>
+ <abstract label="Abstract">Edward R. Hagemann (b.1921) taught in the English department at UCLA. His published works include <title linktype="simple">A comprehensive index to Black Mask, 1920-1951: with brief annotations, preface, and editorial apparatus</title> (c1982) and <title linktype="simple">German and Austrian expressionism in the United States, 1900-1939: chronology and bibliography</title> (1985). The collection consists of 15 boxes of files relating to detective fiction, 841 titles of books and journals principally relating to detective fiction, and a bibliography and chronology of crime fiction and crime fact.</abstract>
+ <physloc label="Physical location">Stored off-site at SRLF. Advance notice is required for access to the collection. Please contact the UCLA Library, Department of Special Collections Reference Desk for paging information.</physloc>
+ <langmaterial label="Language">
+ <language langcode="eng">English.</language>
+ </langmaterial>
+ </did>
+ <descgrp type="admininfo" id="descgrp-1.8.2">
+ <head>Administrative Information</head>
+ <accessrestrict encodinganalog="506">
+ <head>Restrictions on Access</head>
+ <p>COLLECTION STORED OFF-SITE AT SRLF: Advance notice required for access.</p>
+ <p>PARTIALLY PROCESSED COLLECTION UNAVAILABLE FOR USE: Boxes 1-27 and 29 contain books that have not been processed. Inquiries regarding these materials should be directed, in writing, to the Manuscripts Librarian, UCLA Department of Special Collections.</p>
+ </accessrestrict>
+ <userestrict encodinganalog="540">
+ <head>Restrictions on Use and Reproduction</head>
+ <p>Property rights to the physical object belong to the UCLA Library, Department of Special Collections. Literary rights, including copyright, are retained by the creators and their heirs. It is the responsibility of the researcher to determine who holds the copyright and pursue the
+copyright owner or his or her heir for permission to publish where The UC Regents do not hold the copyright.</p>
+ </userestrict>
+ <prefercite>
+ <head>Preferred Citation</head>
+ <p>[Identification of item], E.R. Hagemann Papers and Collection of Detective Fiction (Collection 1672). Department of Special Collections, University Research Library, UCLA.</p>
+ </prefercite>
+<odd>
+<head>UCLA Catalog Record ID</head>
+<p> UCLA Catalog Record ID: <extref actuate="onrequest" show="new" href="http://catalog.library.ucla.edu/vwebv/holdingsInfo?bibId=4233105">4233105</extref></p>
+</odd>
+ </descgrp>
+ <bioghist encodinganalog="545" id="bioghist-1.8.3">
+ <head>Biography</head>
+ <p>Edward R. Hagemann taught in the English department at UCLA; his published works include <title linktype="simple">A comprehensive index to Black Mask, 1920-1951: with brief annotations, preface, and editorial apparatus</title> (c1982) and <title linktype="simple">German and Austrian expressionism in the United States, 1900-1939: chronology and bibliography</title> (1985).</p>
+ </bioghist>
+ <scopecontent encodinganalog="520" id="scopecontent-1.8.4">
+ <head>Scope and Content</head>
+ <p>Collection consists of 15 boxes of files relating to detective fiction and 841 titles of books and journals principally relating to detective fiction. Includes film noir scripts and reviews, materials on Los Angeles, tough guy fiction, pulp fiction, material on <title linktype="simple">Dr. Jekyll and Mr. Hyde</title>, <title linktype="simple">The island of Dr. Moreau</title>, <title linktype="simple">Dracula</title>, and <title linktype="simple">Frankenstein</title>, and on Dashiell Hammett, Paul Cain, Raoul Whitfield, John D. MacDonald, Ross MacDonald, and James M. Cain. Also includes a bibliography and chronology of crime fiction and crime fact.</p>
+ </scopecontent>
+ <controlaccess id="controlaccess-1.8.5">
+ <head>Indexing Terms</head>
+ <p>The following terms have been used to index the description of this collection in the repository's online public access catalog.</p>
+ <controlaccess>
+ <head>Subjects</head>
+ <persname source="lcnaf" encodinganalog="600">Hagemann, E.R. (Edmund R.), 1921- --Archives.</persname>
+ <corpname source="lcnaf" encodinganalog="610">University of California, Los Angeles. Dept. of English--Faculty--Archival resources.</corpname>
+ <occupation source="lcsh" encodinganalog="650">Literature teachers--California--Los Angeles--Archival resources.</occupation>
+ </controlaccess>
+ </controlaccess>
+ <dsc type="in-depth" id="dsc-1.8.6" score="1" C-ORDER="1" MAX-C-ORDER="205">
+ <head>Container List</head>
+ <c01 id="c01-1.3.6.2" level="series" score="1" C-ORDER="2">
+ <did>
+ <unittitle>Film Noir Scripts</unittitle>
+ </did>
+ <c02 level="file" id="c02-1.3.6.2.2" score="1" C-ORDER="3">
+ <did>
+ <container type="Box" label="Box">28</container>
+ <container type="Folder" label="Folder">1</container>
+ <unittitle><title linktype="simple">The asphalt jungle</title>.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.2.3" score="1" C-ORDER="4">
+ <did>
+ <container type="Box" label="Box">28</container>
+ <container type="Folder" label="Folder">2</container>
+ <unittitle><title linktype="simple">The big sleep</title>.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.2.4" score="1" C-ORDER="5">
+ <did>
+ <container type="Box" label="Box">28</container>
+ <container type="Folder" label="Folder">3</container>
+ <unittitle><title linktype="simple">The big sleep</title> - shooting script.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.2.5" score="1" C-ORDER="6">
+ <did>
+ <container type="Box" label="Box">28</container>
+ <container type="Folder" label="Folder">4</container>
+ <unittitle><title linktype="simple">The brasher doubloon</title>.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.2.6" score="1" C-ORDER="7">
+ <did>
+ <container type="Box" label="Box">28</container>
+ <container type="Folder" label="Folder">5</container>
+ <unittitle><title linktype="simple">Chinatown</title>.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.2.7" score="1" C-ORDER="8">
+ <did>
+ <container type="Box" label="Box">28</container>
+ <container type="Folder" label="Folder">6</container>
+ <unittitle><title linktype="simple">The contract</title>.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.2.8" score="1" C-ORDER="9">
+ <did>
+ <container type="Box" label="Box">28</container>
+ <container type="Folder" label="Folder">7</container>
+ <unittitle><title linktype="simple">Farewell, my lovely</title>.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.2.9" score="1" C-ORDER="10">
+ <did>
+ <container type="Box" label="Box">30</container>
+ <container type="Folder" label="Folder">1</container>
+ <unittitle><title linktype="simple">The glass key</title>.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.2.10" score="1" C-ORDER="11">
+ <did>
+ <container type="Box" label="Box">30</container>
+ <container type="Folder" label="Folder">2</container>
+ <unittitle><title linktype="simple">High Sierra</title>.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.2.11" score="1" C-ORDER="12">
+ <did>
+ <container type="Box" label="Box">30</container>
+ <container type="Folder" label="Folder">3</container>
+ <unittitle><title linktype="simple">In a lonely place</title>.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.2.12" score="1" C-ORDER="13">
+ <did>
+ <container type="Box" label="Box">30</container>
+ <container type="Folder" label="Folder">4</container>
+ <unittitle><title linktype="simple">Lady in the lake</title>.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.2.13" score="1" C-ORDER="14">
+ <did>
+ <container type="Box" label="Box">30</container>
+ <container type="Folder" label="Folder">5</container>
+ <unittitle><title linktype="simple">Laura</title>.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.2.14" score="1" C-ORDER="15">
+ <did>
+ <container type="Box" label="Box">30</container>
+ <container type="Folder" label="Folder">6</container>
+ <unittitle><title linktype="simple">Little Caesar</title>.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.2.15" score="1" C-ORDER="16">
+ <did>
+ <container type="Box" label="Box">31</container>
+ <container type="Folder" label="Folder">1</container>
+ <unittitle><title linktype="simple">Out of the past</title>.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.2.16" score="1" C-ORDER="17">
+ <did>
+ <container type="Box" label="Box">31</container>
+ <container type="Folder" label="Folder">2</container>
+ <unittitle><title linktype="simple">The outfit</title>.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.2.17" score="1" C-ORDER="18">
+ <did>
+ <container type="Box" label="Box">31</container>
+ <container type="Folder" label="Folder">3</container>
+ <unittitle><title linktype="simple">White heat</title>.</unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 id="c01-1.3.6.3" level="series" score="1" C-ORDER="19">
+ <did>
+ <unittitle>Film Noir Reviews</unittitle>
+ </did>
+ <c02 level="file" id="c02-1.3.6.3.2" score="1" C-ORDER="20">
+ <did>
+ <container type="Box" label="Box">31</container>
+ <container type="Folder" label="Folder">4</container>
+ <unittitle>Part 1, <unitdate calendar="gregorian" era="ce">1940-1944.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.3.3" score="1" C-ORDER="21">
+ <did>
+ <container type="Box" label="Box">31</container>
+ <container type="Folder" label="Folder">5</container>
+ <unittitle>Part 2, <unitdate calendar="gregorian" era="ce">1944-1946.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.3.4" score="1" C-ORDER="22">
+ <did>
+ <container type="Box" label="Box">31</container>
+ <container type="Folder" label="Folder">6</container>
+ <unittitle>Part 3, <unitdate calendar="gregorian" era="ce">1946-1947.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.3.5" score="1" C-ORDER="23">
+ <did>
+ <container type="Box" label="Box">31</container>
+ <container type="Folder" label="Folder">7</container>
+ <unittitle>Part 4, <unitdate calendar="gregorian" era="ce">1947-1951.</unitdate></unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="series" id="c01-1.3.6.4" score="1" C-ORDER="24">
+ <did>
+ <unittitle>Film Noir</unittitle>
+ </did>
+ <c02 level="file" id="c02-1.3.6.4.2" score="1" C-ORDER="25">
+ <did>
+ <container type="Box" label="Box">31</container>
+ <container type="Folder" label="Folder">8</container>
+ <unittitle>Some selected articles for back-up, etc.</unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 id="c01-1.3.6.5" level="series" score="1" C-ORDER="26">
+ <did>
+ <unittitle>Dashiell Hammett</unittitle>
+ </did>
+ <c02 level="file" id="c02-1.3.6.5.2" score="1" C-ORDER="27">
+ <did>
+ <container type="Box" label="Box">32</container>
+ <container type="Folder" label="Folder">1</container>
+ <unittitle>Dashiell -- and others -- in context: In the marketplace <unitdate calendar="gregorian" era="ce">1929-1934</unitdate>: A chronology.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.5.3" score="1" C-ORDER="28">
+ <did>
+ <container type="Box" label="Box">32</container>
+ <container type="Folder" label="Folders">2-3</container>
+ <unittitle>Original appearances of stories.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.5.4" score="1" C-ORDER="29">
+ <did>
+ <container type="Box" label="Box">32</container>
+ <container type="Folder" label="Folder">4</container>
+ <unittitle>His letters to <title linktype="simple">Black Mask</title>.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.5.5" score="1" C-ORDER="30">
+ <did>
+ <container type="Box" label="Box">32</container>
+ <container type="Folder" label="Folder">5</container>
+ <unittitle>EQ's introductions &amp; headnotes to DH stories.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.5.6" score="1" C-ORDER="31">
+ <did>
+ <container type="Box" label="Box">32</container>
+ <container type="Folder" label="Folder">6</container>
+ <unittitle>Mundell's checklist.</unittitle>
+ <physdesc> (Photocopy)</physdesc>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.5.7" score="1" C-ORDER="32">
+ <did>
+ <container type="Box" label="Box">32</container>
+ <container type="Folder" label="Folder">7</container>
+ <unittitle>Nolan's Casebook with his updates (2).</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.5.8" score="1" C-ORDER="33">
+ <did>
+ <container type="Box" label="Box">32</container>
+ <container type="Folder" label="Folder">8</container>
+ <unittitle>Red Harvest - Xerox of novel &amp; collation.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.5.9" score="1" C-ORDER="34">
+ <did>
+ <container type="Box" label="Box">32</container>
+ <container type="Folder" label="Folder">9</container>
+ <unittitle>From “The cleansing of Poisonville” to Red Harvest.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.5.10" score="1" C-ORDER="35">
+ <did>
+ <container type="Box" label="Box">32</container>
+ <container type="Folder" label="Folder">10</container>
+ <unittitle><title linktype="simple">Dashiell Hamlett: A Descriptive Bibliography</title> (<unitdate calendar="gregorian" era="ce">1979</unitdate>), with “Some contributions toward a definitive bibiography of Dashiell Hammett” by E.R. Hagemann.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.5.11" score="1" C-ORDER="36">
+ <did>
+ <container type="Box" label="Box">33</container>
+ <container type="Folder" label="Folder">1</container>
+ <unittitle>Checklist of articles, etc. - Part 1, <unitdate calendar="gregorian" era="ce">1929-1977.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.5.12" score="1" C-ORDER="37">
+ <did>
+ <container type="Box" label="Box">33</container>
+ <container type="Folder" label="Folder">2</container>
+ <unittitle>Checklist of articles, etc. - Part 2, <unitdate calendar="gregorian" era="ce">1978-1983.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.5.13" score="1" C-ORDER="38">
+ <did>
+ <container type="Box" label="Box">33</container>
+ <container type="Folder" label="Folder">3</container>
+ <unittitle>Background material for <title linktype="simple">Falcon</title>, etc.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.5.14" score="1" C-ORDER="39">
+ <did>
+ <container type="Box" label="Box">33</container>
+ <container type="Folder" label="Folder">4</container>
+ <unittitle>Notes on (mostly) unpublished stories.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.5.15" score="1" C-ORDER="40">
+ <did>
+ <container type="Box" label="Box">33</container>
+ <container type="Folder" label="Folder">5</container>
+ <unittitle>Personal letters (notes).</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.5.16" score="1" C-ORDER="41">
+ <did>
+ <container type="Box" label="Box">33</container>
+ <container type="Folder" label="Folder">6</container>
+ <unittitle><title linktype="simple">The Thin Man</title> (condensed).</unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 id="c01-1.3.6.6" level="series" score="1" C-ORDER="42">
+ <did>
+ <unittitle>Paul Cain</unittitle>
+ </did>
+ <c02 level="file" id="c02-1.3.6.6.2" score="1" C-ORDER="43">
+ <did>
+ <container type="Box" label="Box">33</container>
+ <container type="Folder" label="Folder">7</container>
+ <unittitle><title linktype="simple">Introducing Paul Cain and his Fast One: A forgotten hard-boiled writer</title> - a forgotten gangster novel.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.6.3" score="1" C-ORDER="44">
+ <did>
+ <container type="Box" label="Box">33</container>
+ <container type="Folder" label="Folder">8</container>
+ <unittitle>Three collected stories and 1 article (uncollected).</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.6.4" score="1" C-ORDER="45">
+ <did>
+ <container type="Box" label="Box">33</container>
+ <container type="Folder" label="Folder">9</container>
+ <unittitle>Various data on his life / biography.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.6.5" score="1" C-ORDER="46">
+ <did>
+ <container type="Box" label="Box">33</container>
+ <container type="Folder" label="Folder">10</container>
+ <unittitle>FAE <title linktype="simple">Fast One</title>.</unittitle>
+ <physdesc> (Xerox copy)</physdesc>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.6.6" score="1" C-ORDER="47">
+ <did>
+ <container type="Box" label="Box">33</container>
+ <container type="Folder" label="Folder">11</container>
+ <unittitle>Plot summary of <title linktype="simple">Fast One</title> with notes, etc.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.6.7" score="1" C-ORDER="48">
+ <did>
+ <container type="Box" label="Box">33</container>
+ <container type="Folder" label="Folder">12</container>
+ <unittitle>Collation of <title linktype="simple">Fast One</title> - BM &amp; FAE &amp; reviews.</unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 id="c01-1.3.6.7" level="series" score="1" C-ORDER="49">
+ <did>
+ <unittitle>Raoul Whitfield</unittitle>
+ </did>
+ <c02 level="file" id="c02-1.3.6.7.2" score="1" C-ORDER="50">
+ <did>
+ <container type="Box" label="Box">34</container>
+ <container type="Folder" label="Folder">1</container>
+ <unittitle>Jo Gar stories in <title linktype="simple">Black Mask</title>, notes.</unittitle>
+ <physdesc> (Photocopy)</physdesc>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.7.3" score="1" C-ORDER="51">
+ <did>
+ <container type="Box" label="Box">34</container>
+ <container type="Folder" label="Folder">2</container>
+ <unittitle>2 stories reprinted in <title linktype="simple">EQMM</title>.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.7.4" score="1" C-ORDER="52">
+ <did>
+ <container type="Box" label="Box">34</container>
+ <container type="Folder" label="Folder">3</container>
+ <unittitle>Jo Gar tales in <title linktype="simple">Cosmopolitan</title>.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.7.5" score="1" C-ORDER="53">
+ <did>
+ <container type="Box" label="Box">34</container>
+ <container type="Folder" label="Folder">4</container>
+ <unittitle>Autobiographical &amp; biographical data with pertinent letters, etc.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.7.6" score="1" C-ORDER="54">
+ <did>
+ <container type="Box" label="Box">34</container>
+ <container type="Folder" label="Folder">5</container>
+ <unittitle>Jo Gar in the 'Rainbow Diamonds' series.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.7.7" score="1" C-ORDER="55">
+ <did>
+ <container type="Box" label="Box">34</container>
+ <container type="Folder" label="Folder">6</container>
+ <unittitle>Sundry reviews of his books.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.7.8" score="1" C-ORDER="56">
+ <did>
+ <container type="Box" label="Box">34</container>
+ <container type="Folder" label="Folder">7</container>
+ <unittitle>Selected and uncollected stories.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.7.9" score="1" C-ORDER="57">
+ <did>
+ <container type="Box" label="Box">34</container>
+ <container type="Folder" label="Folder">8</container>
+ <unittitle>Raoul Whitfield checklist.</unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="series" id="c01-1.3.6.8" score="1" C-ORDER="58">
+ <did>
+ <unittitle>John D. MacDonald</unittitle>
+ </did>
+ <c02 level="file" id="c02-1.3.6.8.2" score="1" C-ORDER="59">
+ <did>
+ <container type="Box" label="Box">34</container>
+ <container type="Folder" label="Folder">9</container>
+ <unittitle>Sundry articles &amp; obituary.</unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="series" id="c01-1.3.6.9" score="1" C-ORDER="60">
+ <did>
+ <unittitle>Ross MacDonald</unittitle>
+ </did>
+ <c02 level="file" id="c02-1.3.6.9.2" score="1" C-ORDER="61">
+ <did>
+ <container type="Box" label="Box">34</container>
+ <container type="Folder" label="Folder">10</container>
+ <unittitle>Random notes &amp; obituaries.</unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="series" id="c01-1.3.6.10" score="1" C-ORDER="62">
+ <did>
+ <unittitle>James M. Cain</unittitle>
+ </did>
+ <c02 level="file" id="c02-1.3.6.10.2" score="1" C-ORDER="63">
+ <did>
+ <container type="Box" label="Box">34</container>
+ <container type="Folder" label="Folder">11</container>
+ <unittitle>Uncollected stores.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.10.3" score="1" C-ORDER="64">
+ <did>
+ <container type="Box" label="Box">34</container>
+ <container type="Folder" label="Folder">12</container>
+ <unittitle>Articles &amp; bibliography (still valid but old).</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.10.4" score="1" C-ORDER="65">
+ <did>
+ <container type="Box" label="Box">34</container>
+ <container type="Folder" label="Folder">13</container>
+ <unittitle>Film script by Styron / Phillips on Snyder / Gray.</unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 id="c01-1.3.6.11" level="series" score="1" C-ORDER="66">
+ <did>
+ <unittitle>Crime Fiction Miscellany</unittitle>
+ </did>
+ <c02 level="file" id="c02-1.3.6.11.2" score="1" C-ORDER="67">
+ <did>
+ <container type="Box" label="Box">34</container>
+ <container type="Folder" label="Folder">14</container>
+ <unittitle>Carroll John Daly.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.11.3" score="1" C-ORDER="68">
+ <did>
+ <container type="Box" label="Box">34</container>
+ <container type="Folder" label="Folder">15</container>
+ <unittitle>Frank Gruber - Brass Nuckles &amp; 2 QQ tales &amp; notes.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.11.4" score="1" C-ORDER="69">
+ <did>
+ <container type="Box" label="Box">34</container>
+ <container type="Folder" label="Folder">16</container>
+ <unittitle>Erle Stanley Gardner - chiefly bibliographic.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.11.5" score="1" C-ORDER="70">
+ <did>
+ <container type="Box" label="Box">34</container>
+ <container type="Folder" label="Folders">17-18</container>
+ <container type="Box" label="Box">35</container>
+ <container type="Folder" label="Folders">1-3</container>
+ <unittitle>Robert L. Bellem</unittitle>
+ </did>
+ <c03 level="file" id="c03-1.3.6.11.5.2" score="1" C-ORDER="71">
+ <did>
+ <container type="Box" label="Box">34</container>
+ <container type="Folder" label="Folder">17</container>
+ <unittitle>Slanguage in Dan Turner stories by ERH.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.11.5.3" score="1" C-ORDER="72">
+ <did>
+ <container type="Box" label="Box">34</container>
+ <container type="Folder" label="Folder">18</container>
+ <unittitle>Dan Turner in <title linktype="simple">Spicy Detective</title> - notes on slanguage.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.11.5.4" score="1" C-ORDER="73">
+ <did>
+ <container type="Box" label="Box">35</container>
+ <container type="Folder" label="Folder">1</container>
+ <unittitle>Turner in <title linktype="simple">Hollywood Detective</title> - notes on slanguage.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.11.5.5" score="1" C-ORDER="74">
+ <did>
+ <container type="Box" label="Box">35</container>
+ <container type="Folder" label="Folder">2</container>
+ <unittitle>Catch-all on his career, books, etc.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.11.5.6" score="1" C-ORDER="75">
+ <did>
+ <container type="Box" label="Box">35</container>
+ <container type="Folder" label="Folder">3</container>
+ <unittitle>Appearances and pseudonyms, etc.</unittitle>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.11.6" score="1" C-ORDER="76">
+ <did>
+ <container type="Box" label="Box">35</container>
+ <container type="Folder" label="Folder">4</container>
+ <unittitle>S.S. Van Dine - short crime pieces, starring Philo Vance.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.11.7" score="1" C-ORDER="77">
+ <did>
+ <container type="Box" label="Box">42</container>
+ <container type="Folder" label="Folder">12</container>
+ <unittitle>Crime fiction by Garland Publishing.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.11.8" score="1" C-ORDER="78">
+ <did>
+ <container type="Box" label="Box">42</container>
+ <container type="Folder" label="Folder">17</container>
+ <unittitle>Mystery genres.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.11.9" score="1" C-ORDER="79">
+ <did>
+ <container type="Box" label="Box">42</container>
+ <container type="Folder" label="Folder">18</container>
+ <unittitle>Parker, Robert B.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.11.10" score="1" C-ORDER="80">
+ <did>
+ <container type="Box" label="Box">42</container>
+ <container type="Folder" label="Folder">19</container>
+ <unittitle>Pulps.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.11.11" score="1" C-ORDER="81">
+ <did>
+ <container type="Box" label="Box">42</container>
+ <container type="Folder" label="Folder">20</container>
+ <unittitle>The Shadow.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.11.12" score="1" C-ORDER="82">
+ <did>
+ <container type="Box" label="Box">42</container>
+ <container type="Folder" label="Folder">21</container>
+ <unittitle>Sherlock Holmes.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.11.13" score="1" C-ORDER="83">
+ <did>
+ <container type="Box" label="Box">42</container>
+ <container type="Folder" label="Folder">22</container>
+ <unittitle>Small world of murder - KenKnight, Brian.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.11.14" score="1" C-ORDER="84">
+ <did>
+ <container type="Box" label="Box">42</container>
+ <container type="Folder" label="Folder">23</container>
+ <unittitle>Torres, Edwin.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.11.15" score="1" C-ORDER="85">
+ <did>
+ <container type="Box" label="Box">42</container>
+ <container type="Folder" label="Folder">25</container>
+ <unittitle>Wambaugh, Joseph.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.11.16" score="1" C-ORDER="86">
+ <did>
+ <container type="Box" label="Box">42</container>
+ <container type="Folder" label="Folder">26</container>
+ <unittitle>Westlake, Donald.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.11.17" score="1" C-ORDER="87">
+ <did>
+ <container type="Box" label="Box">42</container>
+ <container type="Folder" label="Folder">27</container>
+ <unittitle>Willeford, Charles.</unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="series" id="c01-1.3.6.12" score="1" C-ORDER="88">
+ <did>
+ <unittitle>Detective Fiction</unittitle>
+ </did>
+ <c02 level="file" id="c02-1.3.6.12.2" score="1" C-ORDER="89">
+ <did>
+ <container type="Box" label="Box">35</container>
+ <container type="Folder" label="Folder">7</container>
+ <unittitle>Dorothy Sayers - article.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.12.3" score="1" C-ORDER="90">
+ <did>
+ <container type="Box" label="Box">35</container>
+ <container type="Folder" label="Folder">8</container>
+ <unittitle>Dorothy Sayers - Second Crime Omnibus introduction, <unitdate calendar="gregorian" era="ce">1932.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.12.4" score="1" C-ORDER="91">
+ <did>
+ <container type="Box" label="Box">35</container>
+ <container type="Folder" label="Folder">9</container>
+ <unittitle>Private eye articles.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.12.5" score="1" C-ORDER="92">
+ <did>
+ <container type="Box" label="Box">35</container>
+ <container type="Folder" label="Folder">10</container>
+ <unittitle>Pendo - Chandler on film.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.12.6" score="1" C-ORDER="93">
+ <did>
+ <container type="Box" label="Box">35</container>
+ <container type="Folder" label="Folder">11</container>
+ <unittitle>S.S. Van Dine - introduction / bibliography.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.12.7" score="1" C-ORDER="94">
+ <did>
+ <container type="Box" label="Box">35</container>
+ <container type="Folder" label="Folder">12</container>
+ <unittitle>Frederic Brown - Checklist of uncollected fiction.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.12.8" score="1" C-ORDER="95">
+ <did>
+ <container type="Box" label="Box">35</container>
+ <container type="Folder" label="Folder">13</container>
+ <unittitle>Hjortsberg - “Falling Angel” (<title linktype="simple">Playboy</title>).</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.12.9" score="1" C-ORDER="96">
+ <did>
+ <container type="Box" label="Box">35</container>
+ <container type="Folder" label="Folder">14</container>
+ <unittitle>Defunct - issues of <unitdate calendar="gregorian" era="ce">1980-1982.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.12.10" score="1" C-ORDER="97">
+ <did>
+ <container type="Box" label="Box">36</container>
+ <container type="Folder" label="Folder">1</container>
+ <unittitle>Harry S. Keeler: notes, etc.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.12.11" score="1" C-ORDER="98">
+ <did>
+ <container type="Box" label="Box">36</container>
+ <container type="Folder" label="Folder">2</container>
+ <unittitle><title linktype="simple">Chinese tongs</title>.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.12.12" score="1" C-ORDER="99">
+ <did>
+ <container type="Box" label="Box">36</container>
+ <container type="Folder" label="Folder">3</container>
+ <unittitle><title linktype="simple">100 Years of Detective Fiction</title> - Lilly Library, Indiana University.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.12.13" score="1" C-ORDER="100">
+ <did>
+ <container type="Box" label="Box">36</container>
+ <container type="Folder" label="Folder">4</container>
+ <unittitle>Detective fiction poster - Hollywood Detective Movies / Films Incorporated.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.12.14" score="1" C-ORDER="101">
+ <did>
+ <container type="Box" label="Box">36</container>
+ <container type="Folder" label="Folder">5</container>
+ <unittitle>Five Flash Casey stories from <title linktype="simple">Black Mask</title>.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.12.15" score="1" C-ORDER="102">
+ <did>
+ <container type="Box" label="Box">36</container>
+ <container type="Folder" label="Folder">6</container>
+ <unittitle>Raymond Chandler - articles.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.12.16" score="1" C-ORDER="103">
+ <did>
+ <container type="Box" label="Box">36</container>
+ <container type="Folder" label="Folder">7</container>
+ <unittitle>Dunne: <title linktype="simple">True Confessions</title>.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.12.17" score="1" C-ORDER="104">
+ <did>
+ <container type="Box" label="Box">42</container>
+ <container type="Folder" label="Folder">8</container>
+ <unittitle>Adrian H. Goldstone library.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.12.18" score="1" C-ORDER="105">
+ <did>
+ <container type="Box" label="Box">42</container>
+ <container type="Folder" label="Folder">8</container>
+ <unittitle>Ball, John.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.12.19" score="1" C-ORDER="106">
+ <did>
+ <container type="Box" label="Box">42</container>
+ <container type="Folder" label="Folder">10</container>
+ <unittitle>Bogart, Humphrey.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.12.20" score="1" C-ORDER="107">
+ <did>
+ <container type="Box" label="Box">42</container>
+ <container type="Folder" label="Folder">14</container>
+ <unittitle>Grella, George.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.12.21" score="1" C-ORDER="108">
+ <did>
+ <container type="Box" label="Box">42</container>
+ <container type="Folder" label="Folder">15</container>
+ <unittitle>Lewis, Michael Z.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.12.22" score="1" C-ORDER="109">
+ <did>
+ <container type="Box" label="Box">43</container>
+ <container type="Folder" label="Folder">2</container>
+ <unittitle>City of San Francisco (4 November 1975) - Dashiell Hammett's San Francisco <unitdate calendar="gregorian" era="ce">1975.</unitdate></unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="series" id="c01-1.3.6.13" score="1" C-ORDER="110">
+ <did>
+ <unittitle>Detective Fiction Miscellany</unittitle>
+ </did>
+ <c02 level="file" id="c02-1.3.6.13.2" score="1" C-ORDER="111">
+ <did>
+ <container type="Box" label="Box">35</container>
+ <container type="Folder" label="Folders">5-6</container>
+ <unittitle>Parts 1-2.</unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 id="c01-1.3.6.14" level="series" score="1" C-ORDER="112">
+ <did>
+ <unittitle>History</unittitle>
+ </did>
+ <c02 id="c02-1.3.6.14.2" level="file" score="1" C-ORDER="113">
+ <did>
+ <container type="Box" label="Boxes">36-37</container>
+ <unittitle>Los Angeles, <unitdate calendar="gregorian" era="ce">1929-1990 and n.d.</unitdate></unittitle>
+ </did>
+ <c03 level="file" id="c03-1.3.6.14.2.2" score="1" C-ORDER="114">
+ <did>
+ <container type="Box" label="Box">36</container>
+ <container type="Folder" label="Folder">8</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">1970-1975.</unitdate></unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.14.2.3" score="1" C-ORDER="115">
+ <did>
+ <container type="Box" label="Box">36</container>
+ <container type="Folder" label="Folder">9</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">1976.</unitdate></unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.14.2.4" score="1" C-ORDER="116">
+ <did>
+ <container type="Box" label="Box">36</container>
+ <container type="Folder" label="Folder">10</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">1977.</unitdate></unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.14.2.5" score="1" C-ORDER="117">
+ <did>
+ <container type="Box" label="Box">36</container>
+ <container type="Folder" label="Folder">11</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">1978.</unitdate></unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.14.2.6" score="1" C-ORDER="118">
+ <did>
+ <container type="Box" label="Box">36</container>
+ <container type="Folder" label="Folder">12</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">1979.</unitdate></unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.14.2.7" score="1" C-ORDER="119">
+ <did>
+ <container type="Box" label="Box">36</container>
+ <container type="Folder" label="Folder">13</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">1980.</unitdate></unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.14.2.8" score="1" C-ORDER="120">
+ <did>
+ <container type="Box" label="Box">37</container>
+ <container type="Folder" label="Folder">1</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">1981.</unitdate></unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.14.2.9" score="1" C-ORDER="121">
+ <did>
+ <container type="Box" label="Box">37</container>
+ <container type="Folder" label="Folder">2</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">1982.</unitdate></unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.14.2.10" score="1" C-ORDER="122">
+ <did>
+ <container type="Box" label="Box">37</container>
+ <container type="Folder" label="Folder">3</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">1983-1986.</unitdate></unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.14.2.11" score="1" C-ORDER="123">
+ <did>
+ <container type="Box" label="Box">37</container>
+ <container type="Folder" label="Folder">4</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">1985.</unitdate></unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.14.2.12" score="1" C-ORDER="124">
+ <did>
+ <container type="Box" label="Box">37</container>
+ <container type="Folder" label="Folder">5</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">1987.</unitdate></unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.14.2.13" score="1" C-ORDER="125">
+ <did>
+ <container type="Box" label="Box">37</container>
+ <container type="Folder" label="Folder">6</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">1988.</unitdate></unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.14.2.14" score="1" C-ORDER="126">
+ <did>
+ <container type="Box" label="Box">37</container>
+ <container type="Folder" label="Folder">7</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">1989.</unitdate></unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.14.2.15" score="1" C-ORDER="127">
+ <did>
+ <container type="Box" label="Box">37</container>
+ <container type="Folder" label="Folder">8</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">1990.</unitdate></unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.14.2.16" score="1" C-ORDER="128">
+ <did>
+ <container type="Box" label="Box">37</container>
+ <container type="Folder" label="Folder">9</container>
+ <unittitle>Early 20th century architecture, etc.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.14.2.17" score="1" C-ORDER="129">
+ <did>
+ <container type="Box" label="Box">37</container>
+ <container type="Folder" label="Folder">10</container>
+ <unittitle>Architecture articles, <unitdate calendar="gregorian" era="ce">1978-1979.</unitdate></unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.14.2.18" score="1" C-ORDER="130">
+ <did>
+ <container type="Box" label="Box">37</container>
+ <container type="Folder" label="Folders">11-12</container>
+ <unittitle>Art scene in the <unitdate calendar="gregorian" era="ce">1980s.</unitdate></unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.14.2.19" score="1" C-ORDER="131">
+ <did>
+ <container type="Box" label="Box">37</container>
+ <container type="Folder" label="Folder">13</container>
+ <unittitle>Rob Wagner's Beverly Hills Script, <unitdate calendar="gregorian" era="ce">1929.</unitdate></unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.14.2.20" score="1" C-ORDER="132">
+ <did>
+ <container type="Box" label="Box">37</container>
+ <container type="Folder" label="Folder">14</container>
+ <unittitle>Rob Wagner's Script, <unitdate calendar="gregorian" era="ce">1930, 1932</unitdate> et seq.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.14.2.21" score="1" C-ORDER="133">
+ <did>
+ <container type="Box" label="Box">37</container>
+ <container type="Folder" label="Folder">15</container>
+ <unittitle><title linktype="simple">Motion Picture Almanac</title>, <unitdate calendar="gregorian" era="ce">1929-1930.</unitdate></unittitle>
+ </did>
+ </c03>
+ <c03 id="c03-1.3.6.14.2.22" level="file" score="1" C-ORDER="134">
+ <did>
+ <container type="Box" label="Box">38</container>
+ <container type="Folder" label="Folders">1-4</container>
+ <unittitle><title linktype="simple">Los Angeles in the '30s</title>, <unitdate calendar="gregorian" era="ce">1929-1941</unitdate></unittitle>
+ </did>
+ <c04 level="file" id="c04-1.3.6.14.2.22.2" score="1" C-ORDER="135">
+ <did>
+ <container type="Box" label="Box">38</container>
+ <container type="Folder" label="Folder">1</container>
+ <unittitle>Part 1, <unitdate calendar="gregorian" era="ce">1929-1932.</unitdate></unittitle>
+ </did>
+ </c04>
+ <c04 level="file" id="c04-1.3.6.14.2.22.3" score="1" C-ORDER="136">
+ <did>
+ <container type="Box" label="Box">38</container>
+ <container type="Folder" label="Folder">2</container>
+ <unittitle>Part 2, <unitdate calendar="gregorian" era="ce">1933-1935.</unitdate></unittitle>
+ </did>
+ </c04>
+ <c04 level="file" id="c04-1.3.6.14.2.22.4" score="1" C-ORDER="137">
+ <did>
+ <container type="Box" label="Box">38</container>
+ <container type="Folder" label="Folder">3</container>
+ <unittitle>Part 3, <unitdate calendar="gregorian" era="ce">1936-1938.</unitdate></unittitle>
+ </did>
+ </c04>
+ <c04 level="file" id="c04-1.3.6.14.2.22.5" score="1" C-ORDER="138">
+ <did>
+ <container type="Box" label="Box">38</container>
+ <container type="Folder" label="Folder">4</container>
+ <unittitle>Part 4 with addendum, <unitdate calendar="gregorian" era="ce">1939-1941.</unitdate></unittitle>
+ </did>
+ </c04>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.14.2.23" score="1" C-ORDER="139">
+ <did>
+ <container type="Box" label="Box">38</container>
+ <container type="Folder" label="Folder">5</container>
+ <unittitle>Postcards.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.14.2.24" score="1" C-ORDER="140">
+ <did>
+ <container type="Box" label="Box">38</container>
+ <container type="Folder" label="Folder">6</container>
+ <unittitle>Gambling ships, etc.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.14.2.25" score="1" C-ORDER="141">
+ <did>
+ <container type="Box" label="Box">38</container>
+ <container type="Folder" label="Folder">8</container>
+ <unittitle>Los Angeles / Hollywood notes on some novels.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.14.2.26" score="1" C-ORDER="142">
+ <did>
+ <container type="Box" label="Box">38</container>
+ <container type="Folder" label="Folders">10-12</container>
+ <unittitle>Miscellany.</unittitle>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.14.3" score="1" C-ORDER="143">
+ <did>
+ <container type="Box" label="Box">38</container>
+ <container type="Folder" label="Folder">7</container>
+ <unittitle>George Wharton James - California missions.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.14.4" score="1" C-ORDER="144">
+ <did>
+ <container type="Box" label="Box">38</container>
+ <container type="Folder" label="Folder">9</container>
+ <unittitle>Carey McWilliams file.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.14.5" score="1" C-ORDER="145">
+ <did>
+ <container type="Box" label="Boxes">39-40</container>
+ <unittitle>Historic / modern Hollywood, <unitdate calendar="gregorian" era="ce">1970-1987</unitdate></unittitle>
+ </did>
+ <c03 level="file" id="c03-1.3.6.14.5.2" score="1" C-ORDER="146">
+ <did>
+ <container type="Box" label="Box">39</container>
+ <container type="Folder" label="Folder">1</container>
+ <unittitle>Part 1, <unitdate calendar="gregorian" era="ce">1970, 1972-1974.</unitdate></unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.14.5.3" score="1" C-ORDER="147">
+ <did>
+ <container type="Box" label="Box">39</container>
+ <container type="Folder" label="Folder">2</container>
+ <unittitle>Part 2, <unitdate calendar="gregorian" era="ce">1975-1977.</unitdate></unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.14.5.4" score="1" C-ORDER="148">
+ <did>
+ <container type="Box" label="Box">39</container>
+ <container type="Folder" label="Folder">3</container>
+ <unittitle>Part 3, <unitdate calendar="gregorian" era="ce">1978-1979.</unitdate></unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.14.5.5" score="1" C-ORDER="149">
+ <did>
+ <container type="Box" label="Box">39</container>
+ <container type="Folder" label="Folder">4</container>
+ <unittitle>Part 4, <unitdate calendar="gregorian" era="ce">1980 (January-June).</unitdate></unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.14.5.6" score="1" C-ORDER="150">
+ <did>
+ <container type="Box" label="Box">39</container>
+ <container type="Folder" label="Folder">5</container>
+ <unittitle>Part 5, <unitdate calendar="gregorian" era="ce">1980 (July-December).</unitdate></unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.14.5.7" score="1" C-ORDER="151">
+ <did>
+ <container type="Box" label="Box">39</container>
+ <container type="Folder" label="Folder">6</container>
+ <unittitle>Part 6, <unitdate calendar="gregorian" era="ce">1981-1982.</unitdate></unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.14.5.8" score="1" C-ORDER="152">
+ <did>
+ <container type="Box" label="Box">39</container>
+ <container type="Folder" label="Folder">7</container>
+ <unittitle>Part 7, <unitdate calendar="gregorian" era="ce">1983-1986.</unitdate></unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.14.5.9" score="1" C-ORDER="153">
+ <did>
+ <container type="Box" label="Box">39</container>
+ <container type="Folder" label="Folder">8</container>
+ <unittitle>Part 8, <unitdate calendar="gregorian" era="ce">1987.</unitdate></unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.14.5.10" score="1" C-ORDER="154">
+ <did>
+ <container type="Box" label="Box">40</container>
+ <container type="Folder" label="Folder">1</container>
+ <unittitle>Part 9, <unitdate calendar="gregorian" era="ce">1988-1980.</unitdate></unittitle>
+ </did>
+ </c03>
+ </c02>
+ </c01>
+ <c01 id="c01-1.3.6.15" level="series" score="1" C-ORDER="155">
+ <did>
+ <unittitle>
+ <title linktype="simple">Tough-guy</title>
+ </unittitle>
+ </did>
+ <c02 level="file" id="c02-1.3.6.15.2" score="1" C-ORDER="156">
+ <did>
+ <container type="Box" label="Box">40</container>
+ <container type="Folder" label="Folder">2</container>
+ <unittitle>Articles, <unitdate calendar="gregorian" era="ce">1980-1991.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.15.3" score="1" C-ORDER="157">
+ <did>
+ <container type="Box" label="Box">40</container>
+ <container type="Folder" label="Folder">3</container>
+ <unittitle>Gangster / Outlaw salmagundI <unitdate calendar="gregorian" era="ce">1920s-1930s.</unitdate></unittitle>
+ </did>
+ </c02>
+ <c02 id="c02-1.3.6.15.4" level="file" score="1" C-ORDER="158">
+ <did>
+ <container type="Box" label="Boxes">40-41</container>
+ <unittitle>Chronology, <unitdate calendar="gregorian" era="ce">1929-1934</unitdate></unittitle>
+ </did>
+ <c03 level="file" id="c03-1.3.6.15.4.2" score="1" C-ORDER="159">
+ <did>
+ <container type="Box" label="Box">40</container>
+ <container type="Folder" label="Folder">4</container>
+ <unittitle>Prisons &amp; prison outbreaks, <unitdate calendar="gregorian" era="ce">1929-1931.</unitdate></unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.15.4.3" score="1" C-ORDER="160">
+ <did>
+ <container type="Box" label="Box">40</container>
+ <container type="Folder" label="Folder">5</container>
+ <unittitle>Speakeasy &amp; kidnapping items.</unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.15.4.4" score="1" C-ORDER="161">
+ <did>
+ <container type="Box" label="Box">40</container>
+ <container type="Folder" label="Folder">6</container>
+ <unittitle>Bang! Boom! <unitdate calendar="gregorian" era="ce">1929-1934.</unitdate></unittitle>
+ </did>
+ </c03>
+ <c03 id="c03-1.3.6.15.4.5" level="file" score="1" C-ORDER="162">
+ <did>
+ <container type="Box" label="Boxes">40-41</container>
+ <unittitle>Back-up &amp; Support, <unitdate calendar="gregorian" era="ce">1929-1934</unitdate></unittitle>
+ </did>
+ <c04 level="file" id="c04-1.3.6.15.4.5.2" score="1" C-ORDER="163">
+ <did>
+ <container type="Box" label="Box">40</container>
+ <container type="Folder" label="Folder">7</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">1929.</unitdate></unittitle>
+ </did>
+ </c04>
+ <c04 level="file" id="c04-1.3.6.15.4.5.3" score="1" C-ORDER="164">
+ <did>
+ <container type="Box" label="Box">40</container>
+ <container type="Folder" label="Folder">8</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">1930.</unitdate></unittitle>
+ </did>
+ </c04>
+ <c04 level="file" id="c04-1.3.6.15.4.5.4" score="1" C-ORDER="165">
+ <did>
+ <container type="Box" label="Box">40</container>
+ <container type="Folder" label="Folder">9</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">1931.</unitdate></unittitle>
+ </did>
+ </c04>
+ <c04 level="file" id="c04-1.3.6.15.4.5.5" score="1" C-ORDER="166">
+ <did>
+ <container type="Box" label="Box">40</container>
+ <container type="Folder" label="Folder">10</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">1932.</unitdate></unittitle>
+ </did>
+ </c04>
+ <c04 level="file" id="c04-1.3.6.15.4.5.6" score="1" C-ORDER="167">
+ <did>
+ <container type="Box" label="Box">41</container>
+ <container type="Folder" label="Folder">1</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">1933.</unitdate></unittitle>
+ </did>
+ </c04>
+ <c04 level="file" id="c04-1.3.6.15.4.5.7" score="1" C-ORDER="168">
+ <did>
+ <container type="Box" label="Box">41</container>
+ <container type="Folder" label="Folder">2</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">1934.</unitdate></unittitle>
+ </did>
+ </c04>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.15.5" score="1" C-ORDER="169">
+ <did>
+ <container type="Box" label="Box">42</container>
+ <container type="Folder" label="Folder">13</container>
+ <unittitle>Gangsters.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.15.6" score="1" C-ORDER="170">
+ <did>
+ <container type="Box" label="Box">42</container>
+ <container type="Folder" label="Folder">16</container>
+ <unittitle>McCoy, Horace.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.15.7" score="1" C-ORDER="171">
+ <did>
+ <container type="Box" label="Box">42</container>
+ <container type="Folder" label="Folder">24</container>
+ <unittitle>Vachss, Andrew.</unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="series" id="c01-1.3.6.16" score="1" C-ORDER="172">
+ <did>
+ <unittitle>
+ <title linktype="simple">Dr. Jekyll &amp; Mr. Hyde</title>
+ </unittitle>
+ </did>
+ <c02 level="file" id="c02-1.3.6.16.2" score="1" C-ORDER="173">
+ <did>
+ <container type="Box" label="Box">41</container>
+ <container type="Folder" label="Folder">3</container>
+ <unittitle>RLS biographical data with photo.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.3" score="1" C-ORDER="174">
+ <did>
+ <container type="Box" label="Box">41</container>
+ <container type="Folder" label="Folder">4</container>
+ <unittitle>First edition title pages &amp; 2 critical articles.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.4" score="1" C-ORDER="175">
+ <did>
+ <container type="Box" label="Box">41</container>
+ <container type="Folder" label="Folder">5</container>
+ <unittitle>Psychiatric articles.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.5" score="1" C-ORDER="176">
+ <did>
+ <container type="Box" label="Box">41</container>
+ <container type="Folder" label="Folder">6</container>
+ <unittitle>Some reviews of some performances.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.16.6" score="1" C-ORDER="177">
+ <did>
+ <container type="Box" label="Box">41</container>
+ <container type="Folder" label="Folder">7</container>
+ <unittitle>Graphic rendition of novel.</unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 id="c01-1.3.6.17" level="series" score="1" C-ORDER="178">
+ <did>
+ <unittitle>
+ <title linktype="simple">The Island of Dr. Moreau</title>
+ </unittitle>
+ </did>
+ <c02 level="file" id="c02-1.3.6.17.2" score="1" C-ORDER="179">
+ <did>
+ <container type="Box" label="Box">41</container>
+ <container type="Folder" label="Folder">8</container>
+ <unittitle>H.G. Wells biographical &amp; critical articles &amp; photograph.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.17.3" score="1" C-ORDER="180">
+ <did>
+ <container type="Box" label="Box">41</container>
+ <container type="Folder" label="Folder">9</container>
+ <unittitle>First edition title pages, contemporary reviews &amp; data.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.17.4" score="1" C-ORDER="181">
+ <did>
+ <container type="Box" label="Box">41</container>
+ <container type="Folder" label="Folder">10</container>
+ <unittitle>Some performances.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.17.5" score="1" C-ORDER="182">
+ <did>
+ <container type="Box" label="Box">41</container>
+ <container type="Folder" label="Folder">11</container>
+ <unittitle>Some other first edition title pages.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.17.6" score="1" C-ORDER="183">
+ <did>
+ <container type="Box" label="Box">41</container>
+ <container type="Folder" label="Folder">12</container>
+ <unittitle>Articles on evolution (generally).</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.17.7" score="1" C-ORDER="184">
+ <did>
+ <container type="Box" label="Box">41</container>
+ <container type="Folder" label="Folder">13</container>
+ <unittitle>Articles on the human brain.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.17.8" score="1" C-ORDER="185">
+ <did>
+ <container type="Box" label="Box">41</container>
+ <container type="Folder" label="Folder">14</container>
+ <unittitle>A small miscellany.</unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="series" id="c01-1.3.6.18" score="1" C-ORDER="186">
+ <did>
+ <unittitle>
+ <title linktype="simple">Count Dracula</title>
+ </unittitle>
+ </did>
+ <c02 level="file" id="c02-1.3.6.18.2" score="1" C-ORDER="187">
+ <did>
+ <container type="Box" label="Box">41</container>
+ <container type="Folder" label="Folders">15-17</container>
+ <unittitle>Clippings, <unitdate calendar="gregorian" era="ce">1971-1985</unitdate></unittitle>
+ </did>
+ <c03 level="file" id="c03-1.3.6.18.2.2" score="1" C-ORDER="188">
+ <did>
+ <container type="Box" label="Box">41</container>
+ <container type="Folder" label="Folder">15</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">1971-1974.</unitdate></unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.18.2.3" score="1" C-ORDER="189">
+ <did>
+ <container type="Box" label="Box">41</container>
+ <container type="Folder" label="Folder">16</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">1975-1977.</unitdate></unittitle>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.3.6.18.2.4" score="1" C-ORDER="190">
+ <did>
+ <container type="Box" label="Box">41</container>
+ <container type="Folder" label="Folder">17</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">1978-1979, 1981, 1985.</unitdate></unittitle>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.18.3" score="1" C-ORDER="191">
+ <did>
+ <container type="Box" label="Box">41</container>
+ <container type="Folder" label="Folder">18</container>
+ <unittitle>First edition (photocopy), contemporary reviews, Dracula's Guest, map, etc.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.18.4" score="1" C-ORDER="192">
+ <did>
+ <container type="Box" label="Box">41</container>
+ <container type="Folder" label="Folder">19</container>
+ <unittitle>Blood &amp; transfusion, teaching notes &amp; Byron.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.18.5" score="1" C-ORDER="193">
+ <did>
+ <container type="Box" label="Box">41</container>
+ <container type="Folder" label="Folder">20</container>
+ <unittitle>Miscellaneous articles (photocopy) &amp; poster.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.18.6" score="1" C-ORDER="194">
+ <did>
+ <container type="Box" label="Box">42</container>
+ <container type="Folder" label="Folder">1</container>
+ <unittitle>“Vampires, dwarves, and other witches among the Ontario Kashubs” by Jan L. Perkowski, <unitdate calendar="gregorian" era="ce">1972.</unitdate></unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 id="c01-1.3.6.19" level="series" score="1" C-ORDER="195">
+ <did>
+ <unittitle>
+ <title linktype="simple">Frankenstein</title>
+ </unittitle>
+ </did>
+ <c02 level="file" id="c02-1.3.6.19.2" score="1" C-ORDER="196">
+ <did>
+ <container type="Box" label="Box">42</container>
+ <container type="Folder" label="Folder">2</container>
+ <unittitle>Miscellany of pop culture articles, etc.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.19.3" score="1" C-ORDER="197">
+ <did>
+ <container type="Box" label="Box">42</container>
+ <container type="Folder" label="Folder">3</container>
+ <unittitle>Reviews, first edition title pages &amp; Mary Shelley's <unitdate calendar="gregorian" era="ce">1831</unitdate> introduction.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.19.4" score="1" C-ORDER="198">
+ <did>
+ <container type="Box" label="Box">42</container>
+ <container type="Folder" label="Folder">4</container>
+ <unittitle>Three critical articles, ERH's notes of structure and map.</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.19.5" score="1" C-ORDER="199">
+ <did>
+ <container type="Box" label="Box">42</container>
+ <container type="Folder" label="Folder">5</container>
+ <unittitle>“Spare parts.”</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.19.6" score="1" C-ORDER="200">
+ <did>
+ <container type="Box" label="Box">42</container>
+ <container type="Folder" label="Folder">6</container>
+ <unittitle>ERH class notes &amp; pertinent clippings (background).</unittitle>
+ </did>
+ </c02>
+ <c02 level="file" id="c02-1.3.6.19.7" score="1" C-ORDER="201">
+ <did>
+ <container type="Box" label="Box">42</container>
+ <container type="Folder" label="Folder">7</container>
+ <unittitle>Hysteria.</unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="series" id="c01-1.3.6.20" score="1" C-ORDER="202">
+ <did>
+ <unittitle>Pulps</unittitle>
+ </did>
+ <c02 level="file" id="c02-1.3.6.20.2" score="1" C-ORDER="203">
+ <did>
+ <container type="Box" label="Box">42</container>
+ <container type="Folder" label="Folder">11</container>
+ <unittitle>Brand, Max.</unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="series" id="c01-1.3.6.21" score="1" C-ORDER="204">
+ <did>
+ <unittitle>History</unittitle>
+ </did>
+ <c02 level="file" id="c02-1.3.6.21.2" score="1" C-ORDER="205">
+ <did>
+ <container type="Box" label="Box">43</container>
+ <container type="Folder" label="Folder">1</container>
+ <unittitle>Los Angeles - <title linktype="simple">Life</title> (<unitdate calendar="gregorian" era="ce">August 1982</unitdate>) - Marilyn Monroe cover, <unitdate calendar="gregorian" era="ce">1982.</unitdate></unittitle>
+ </did>
+ </c02>
+ </c01>
+ </dsc>
+ <relatedmaterial encodinganalog="544" id="relatedmaterial-1.8.7">
+ <head>Related Material</head>
+ <p><extref linktype="simple" href="http://www.oac.cdlib.org/findaid/ark:/13030/kt209nc25r" actuate="onload" show="new"><unittitle>E.R. Hagemann Papers (Collection 1453).</unittitle></extref>
+Available at the Department of Special Collections, UCLA.</p>
+ </relatedmaterial>
+ </archdesc>
+</ead>
