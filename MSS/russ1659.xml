@@ -1,139 +1,48 @@
-<?xml version='1.0' encoding='utf-8'?>
-<ead>
- 
- 
- 
- 
- 
- <eadheader repositoryencoding="iso15511" countryencoding="iso3166-1" dateencoding="iso8601" scriptencoding="iso15924" audience="internal" langencoding="iso639-2b" findaidstatus="edited-full-draft"><eadid xmlns:cdlpath="http://www.cdlib.org/path/" countrycode="us" identifier="ark:/13030/kt3f59q1f1" mainagencycode="CLU-SC" publicid="PUBLIC &quot;-//University of California, Los&#10;Angeles::Library::Dept. of Special Collections//TEXT&#10;(US::CLU-SC::1659::Bruce Alexander Russell Papers)//EN&quot; &quot;russ1659.xml&quot;&#10;" cdlpath:parent="ark:/13030/tf129008pn" cdlpath:grandparent="ark:/13030/tf8z09p95s">russ1659.xml</eadid><filedesc>
- <titlestmt>
- <titleproper>Finding Aid for the Bruce Alexander Russell Papers, ca. 1939-1963</titleproper><titleproper type="filing">Russell (Bruce A.) Papers</titleproper>
- <author>Processed by Kayla Landesman; machine-readable finding aid created by Caroline Cubé</author>
- </titlestmt>
- <publicationstmt>
- <date calendar="gregorian" era="ce">© 2003</date>
- <p>The Regents of the University of California. All rights reserved.</p>
- </publicationstmt>
- </filedesc><profiledesc>
- <creation>Text rekeyed by Caroline Cubé from in-house card file, <date calendar="gregorian" era="ce">November 2003</date>. Machine-readable finding aid derived from rekeyed finding aid, encoding added via Notetab Pro. Online finding aid edited by Josh Fiala. Date of source: <date calendar="gregorian" era="ce">1980</date>.</creation>
- <langusage>Description is in <language>English.</language></langusage>
- </profiledesc><revisiondesc>
- <change>
- <date calendar="gregorian" era="ce" normal="20040323">March 23, 2004</date>
- <item>PUBLIC "-//University of California, Los
-Angeles::Library::Dept. of Special Collections//TEXT
-(US::CLU-SC::1659::Bruce Alexander Russell Papers)//EN" "russ1659.xml"
- converted from EAD 1.0 to 2002 by v1to02.cdl.xsl (2004-09-16).</item>
- </change>
- </revisiondesc></eadheader>
- <frontmatter>
- <titlepage>
- <titleproper>Finding Aid for the Bruce Alexander Russell Papers, ca. 1939-1963</titleproper>
- <num>Collection number: 1659</num>
- <publisher>UCLA Library, Department of Special Collections
-<lb/>Manuscripts Division
-<lb/><extptr linktype="simple" actuate="onload" show="embed"/><lb/>Los Angeles, CA</publisher>
- <list type="deflist">
- <defitem>
- <label>Processed by:</label>
- <item>Kayla Landesman, 1980</item>
- </defitem>
- <defitem>
- <label>Encoded by:</label>
- <item>Caroline Cubé</item>
- </defitem>
- <defitem>
- <label>Online finding aid edited by:</label>
- <item>Josh Fiala, March 2004</item>
- </defitem>
- </list>
- <p>© 2003 The Regents of the University of California. All rights reserved.</p>
- </titlepage>
- </frontmatter>
- <archdesc level="collection" id="archdesc-1.3">
- <did id="did-1.8.1">
- <head>Descriptive Summary</head>
- <unittitle label="Title">Bruce Alexander Russell Papers, </unittitle><unitdate calendar="gregorian" era="ce" type="inclusive">ca. 1939-1963</unitdate>
- <unitid countrycode="US" repositorycode="CLUSC" label="Collection number">1659</unitid>
- <origination label="Creator">
- <persname role="subject" source="aacr2">Russell, Bruce Alexander</persname>
- </origination>
- <physdesc label="Extent">
- <extent>42 oversize boxes</extent>
- </physdesc>
- <repository label="Repository">
- <corpname>University of California, Los Angeles. Library. 
-<subarea>Dept. of Special Collections.</subarea></corpname>
- <address>
- <addressline>Los Angeles, California 90095-1575</addressline>
- </address>
- </repository>
- <abstract label="Abstract">Bruce Alexander Russell (1903-1963) was a UCLA alumnus. He worked as a cartoonist for the <title linktype="simple">Los Angeles evening herald</title> (1925-26), and a staff artist (1927-34) and political cartoonist (1934-63) for the <title linktype="simple">Los Angeles times</title>. He won a Pulitzer Prize for cartoons in 1946, was named The Edward A. Dickson UCLA Alumnus of the Year for 1951, served as a member of President Eisenhower's Cartoonists Committee, and was the president of the American Association of Editorial Cartoonists (1960-61). The collection consists of editorial cartoons by Russell published in the <title linktype="simple">Los Angeles times</title>.</abstract>
- <physloc label="Physical location">Stored off-site at SRLF. Advance notice is required for access to the collection. Please contact the UCLA Library, Department of Special Collections Reference Desk for paging information.</physloc>
- <langmaterial label="Language">
- <language langcode="eng">English.</language>
- </langmaterial>
- </did>
- <descgrp type="admininfo" id="descgrp-1.8.2">
- <head>Administrative Information</head>
- <userestrict>
- <head>Restrictions on Use and Reproduction</head>
- <p>Property rights to the physical object belong to the UCLA Library, Department of Special Collections. Literary rights, including copyright, are retained by the creators and their heirs. It is the responsibility of the researcher to determine who holds the copyright and pursue the
-copyright owner or his or her heir for permission to publish where The UC Regents do not hold the copyright.</p>
- </userestrict>
- <accessrestrict>
- <head>Restrictions on Access</head>
- <p>COLLECTION STORED OFF-SITE AT SRLF: Advance notice required for access.</p>
- <p>PARTIALLY PROCESSED COLLECTION UNAVAILABLE FOR USE: Inquiries regarding these materials should be directed, in writing, to the Manuscripts Librarian, UCLA Department of Special Collections.</p>
- </accessrestrict>
- <prefercite>
- <head>Preferred Citation</head>
- <p>[Identification of item], Bruce Alexander Russell Papers (Collection 1659). Department of Special Collections, Charles E. Young Research Library, University of California, Los Angeles.</p>
- </prefercite>
-<odd>
-<head>UCLA Catalog Record ID</head>
-<p> UCLA Catalog Record ID: <extref actuate="onrequest" show="new" href="http://catalog.library.ucla.edu/vwebv/holdingsInfo?bibId=4233710">4233710</extref></p>
-</odd>
- </descgrp>
- <bioghist id="bioghist-1.8.3">
- <head>Biography</head>
- <p>Russell was born on August 4, 1903 in Los Angeles, California; graduated from UCLA, 1926; worked as a cartoonist for the <title linktype="simple">Los Angeles evening herald</title>, 1925-26; staff artist (1927-34) and political cartoonist (1934-63) for the <title linktype="simple">Los Angeles times</title>; won Pulitzer Prize for cartoons in 1946, and named The Edward A. Dickson UCLA Alumnus of the Year for 1951; served as a member of President Eisenhower's Cartoonists Committee, and as president of the American Association of Editorial Cartoonists, 1960-61; he died on December 18, 1963.</p>
- </bioghist>
- <scopecontent id="scopecontent-1.8.4">
- <head>Scope and Content</head>
- <p>Collection consists of editorial cartoons by Russell published in the <title linktype="simple">Los Angeles times</title>.</p>
- </scopecontent>
- <controlaccess id="controlaccess-1.8.5">
- <head>Indexing Terms</head>
- <p>The following terms have been used to index the description of this collection in the library's online public access catalog.</p>
- <persname role="subject" source="aacr2" encodinganalog="600">Russell, Bruce Alexander--Archives.</persname>
- <occupation source="lcsh" encodinganalog="650">Editorial cartoonists--California--Los Angeles--Archival resources.</occupation>
- <genreform source="aat" encodinganalog="655">Editorial cartoons.</genreform>
- </controlaccess>
- <dsc type="analyticover" id="dsc-1.8.6" score="2" C-ORDER="1" MAX-C-ORDER="3">
- <head>Container List</head>
- <note>
- <p>
- <emph render="italic">Description derived from in-house card file.</emph>
- </p>
- </note>
- <c01 level="collection" id="c01-1.8.6.3" score="2" C-ORDER="3">
- <did>
- <origination>Russell, Bruce Alexander, 1903-1963 
-</origination>
- <unittitle>Papers. <unitdate calendar="gregorian" era="ce">ca. 1939-1963</unitdate></unittitle>
- <physdesc> (42 oversize boxes, unsorted)</physdesc>
- </did>
- <scopecontent>
- <p>Russell was a Los Angeles cartoonist and the collection consists of editorial cartoons published in the <title linktype="simple">Los Angeles Times</title> between World War II and 1961.</p>
- <p>
- <list type="simple">
- <item>1. Caricatures and cartoons.</item>
- <item>x. Cartoons.</item>
- </list>
- </p>
- </scopecontent>
- </c01>
- </dsc>
- </archdesc>
+<?xml version="1.0" encoding="utf-8"?>
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:isbn:1-931666-22-9 https://www.loc.gov/ead/ead.xsd"><eadheader countryencoding="iso3166-1" dateencoding="iso8601" findaidstatus="unprocessed" langencoding="iso639-2b" repositoryencoding="iso15511"><eadid countrycode="US" mainagencycode="US-CLU-SC" url="https://www.oac.cdlib.org/findaid/ark:/13030/kt3f59q1f1/">russ1659.xml</eadid><filedesc><titlestmt><titleproper type="filing">Russell (Bruce A.) Papers</titleproper><titleproper>Finding Aid for the Bruce Alexander Russell Papers <num>LSC.1659</num></titleproper><author>Finding aid prepared by Kayla Landesman; front matter and EAD XML code edited by Caroline Cubé, 2026.</author></titlestmt><publicationstmt><publisher>UCLA Library Special Collections</publisher><p><date>Online finding aid last updated 2026 December 7.</date></p><address><addressline>Room A1713, Charles E. Young Research Library</addressline><addressline>Box 951575</addressline><addressline>Los Angeles, CA 90095-1575</addressline><addressline>Business Number: 310-825-4988</addressline><addressline>Fax Number: 310-206-1864</addressline><addressline>AskLSC@library.ucla.edu</addressline><addressline>URL: <extptr xlink:href="https://www.library.ucla.edu/visit/locations/library-special-collections/" xlink:show="new" xlink:title="https://www.library.ucla.edu/visit/locations/library-special-collections/" xlink:type="simple"/></addressline></address><p>Finding aid description and metadata in this record are licensed under a Creative Commons Public Domain Designation (CC0 1.0 Universal). See <extref xlink:actuate="onRequest" xlink:show="new" xlink:href="https://n2t.net/ark:/21198/r2q81b7n">LSC's Metadata Rights Statement</extref> for more information.</p></publicationstmt></filedesc><profiledesc><creation>This finding aid was produced using ArchivesSpace on <date>2026-12-07 12:59:59 -0800</date>.</creation><langusage>Finding aid is in <language>English.</language></langusage><descrules>Describing Archives: A Content Standard</descrules></profiledesc></eadheader><archdesc level="collection">
+  <did>
+    <repository>
+      <corpname>UCLA Library Special Collections</corpname>
+    </repository>
+    <unittitle>Bruce Alexander Russell papers</unittitle>
+    <origination label="Creator">
+      <persname rules="rda" source="local">Russell, Bruce Alexander</persname>
+    </origination>
+    <unitid>LSC.1659</unitid>
+    <physdesc altrender="whole">
+      <extent altrender="materialtype spaceoccupied">42 oversize boxes</extent>
+    </physdesc>
+    <unitdate datechar="creation" normal="1939/1963" type="inclusive">circa 1939-1963</unitdate>
+    <abstract id="aspace_c15c7c0a14bd969d3dbc34978d254096" label="Abstract">Bruce Alexander Russell (1903-1963) was a UCLA alumnus. He worked as a cartoonist for the <title render="italic">Los Angeles evening herald</title> (1925-26), and a staff artist (1927-34) and political cartoonist (1934-63) for the <title render="italic">Los Angeles times</title>. He won a Pulitzer Prize for cartoons in 1946, was named The Edward A. Dickson UCLA Alumnus of the Year for 1951, served as a member of President Eisenhower's Cartoonists Committee, and was the president of the American Association of Editorial Cartoonists (1960-61). The collection consists of editorial cartoons by Russell published in the <title render="italic">Los Angeles times</title>.</abstract>
+    <physloc id="aspace_1bb134ba165b5855bf4a7440b174c12e" label="Physical location">Stored off-site. All requests to access special collections material must be made in advance using the request button located on this page.</physloc>
+    <langmaterial id="aspace_01178f8005fa623efd8692c455ed73c3">Materials are in English.</langmaterial>
+  </did>
+  <accessrestrict id="aspace_2f26a7e3b30d8fb92d9a8763168db259">
+    <head>Restrictions on Access</head>
+<p>UNPROCESSED COLLECTION: Material may be unavailable for access. Please contact Special Collections reference (AskLSC@library.ucla.edu) for more information.</p>  </accessrestrict>
+  <userestrict id="aspace_7872eda49f858d512186818f64da1156">
+    <head>Restrictions on Use and Reproduction</head>
+<p>Property rights to the objects belong to UCLA Library Special Collections. All other rights, including copyright, are retained by the creators and their heirs. It is the responsibility of the researcher to determine who holds the copyright and pursue the copyright owner or his or her heir for permission to publish where The UC Regents do not hold the copyright.</p>  </userestrict>
+  <odd id="aspace_80f4a411103bb355bb8511b6a977f57b">
+    <head>UCLA Catalog Record ID</head>
+<p>UCLA Catalog Record ID: <extref xlink:actuate="onRequest" xlink:show="new" xlink:href="https://search.library.ucla.edu/permalink/01UCS_LAL/trta7g/alma9942337103606533">9942337103606533</extref></p>  </odd>
+  <prefercite id="aspace_4b0fc9951ec3bd60550b0a985a584c9d">
+    <head>Preferred Citation</head>
+<p>[Identification of item], Bruce Alexander Russell Papers (Collection 1659). UCLA Library Special Collections, Charles E. Young Research Library, University of California, Los Angeles.</p>  </prefercite>
+  <processinfo id="aspace_0b3e2fd53fe055099dbc85dd33b996d3">
+    <head>Processing Information</head>
+<p>All finding aids: Collections are processed to a variety of levels depending on the work necessary to make them usable, their perceived user interest and research value, availability of staff and resources, and competing priorities. Library Special Collections provides a standard level of preservation and access for all collections and, when time and resources permit, conducts more intensive processing. These materials have been arranged and described according to national and local standards and best practices.</p><p>We are committed to providing ethical, inclusive, and anti-racist description of the materials we steward, and to remediating existing description of our materials that contains language that may be offensive or cause harm. We invite you to submit feedback about how our collections are described, and how they could be described more accurately, by filling out the form located on our website: <extref xlink:actuate="onRequest" xlink:show="new" xlink:href="https://n2t.net/ark:/21198/r2zs2tnj">Report Problematic Content and Description in UCLA's Library Collections and Archives.</extref></p>  </processinfo>
+  <bioghist id="aspace_356f146e63415fe5a480226bba249eba">
+    <head>Biography</head>
+<p>Russell was born on August 4, 1903 in Los Angeles, California; graduated from UCLA, 1926; worked as a cartoonist for the <title render="italic">Los Angeles evening herald</title>, 1925-26; staff artist (1927-34) and political cartoonist (1934-63) for the <title render="italic">Los Angeles times</title>; won Pulitzer Prize for cartoons in 1946, and named The Edward A. Dickson UCLA Alumnus of the Year for 1951; served as a member of President Eisenhower's Cartoonists Committee, and as president of the American Association of Editorial Cartoonists, 1960-61; he died on December 18, 1963.</p>  </bioghist>
+  <scopecontent id="aspace_6dead07b9e399075aa04a179467ffb58">
+    <head>Scope and Content</head>
+<p>Collection consists of editorial cartoons by Russell published in the <title render="italic">Los Angeles times</title>.</p>  </scopecontent>
+  <controlaccess>
+    <subject authfilenumber="http://id.loc.gov/authorities/subjects/sh85040974" source="lcsh">Editorial cartoons</subject>
+    <occupation source="lcsh">Editorial cartoonists -- California -- Los Angeles -- Archives.</occupation>
+    <persname rules="rda" source="local">Russell, Bruce Alexander -- Archives</persname>
+  </controlaccess>
+  <dsc><c01 id="aspace_ref10_dvl" level="recordgrp"><did><unittitle>Papers.</unittitle><unitdate datechar="creation">ca. 1939-1963</unitdate><physdesc id="aspace_9410b185bcd355a3dce3c3c903438889" label="General Physical Description note">(42 oversize boxes, unsorted)</physdesc></did><processinfo id="aspace_3cbe35206d3c41ed6008230a5d27dfe5"><head>Processing Information</head><p><emph render="italic">Description derived from in-house card file.</emph></p></processinfo><scopecontent id="aspace_87c3f7f8aff43ae357a7b4da8de895c2"><head>Scope and Content</head><p>Russell was a Los Angeles cartoonist and the collection consists of editorial cartoons published in the <title render="italic">Los Angeles Times</title> between World War II and 1961.</p><p><list type="simple"><item>1. Caricatures and cartoons.</item><item>x. Cartoons.</item></list> </p></scopecontent></c01></dsc>
+</archdesc>
 </ead>
