@@ -1,0 +1,423 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ead>
+ 
+ 
+ 
+ 
+ 
+ <eadheader repositoryencoding="iso15511" countryencoding="iso3166-1" dateencoding="iso8601" scriptencoding="iso15924" audience="internal" langencoding="iso639-2b" findaidstatus="edited-full-draft"><eadid xmlns:cdlpath="http://www.cdlib.org/path/" countrycode="us" identifier="ark:/13030/tf7q2nb541" mainagencycode="CLU-SC" publicid="PUBLIC &quot;-//University of California, Los&#10;Angeles::Library::Dept. of Special Collections//TEXT&#10;(US::CLU::1660::Jim Thompson Papers)//EN&quot; &quot;thom1660.sgm&quot;" cdlpath:parent="ark:/13030/tf129008pn" cdlpath:grandparent="ark:/13030/tf8z09p95s">thom1660.xml</eadid><filedesc>
+ <titlestmt>
+ <titleproper>Finding Aid for the Jim Thompson Papers, 1955-1958</titleproper><titleproper type="filing">Thompson (Jim) Papers</titleproper>
+ <author>Processed by Manuscripts Division staff; machine-readable finding aid created by Caroline Cubé</author>
+ </titlestmt>
+ <publicationstmt>
+ <publisher>UCLA Library, Department of Special Collections</publisher>
+ <address>
+ <addressline>Manuscripts Division</addressline>
+ <addressline>Room A1713, Charles E. Young Research Library</addressline>
+ <addressline>Box 951575</addressline>
+ <addressline>Los Angeles, CA 90095-1575</addressline>
+ <addressline>Email: spec-coll@library.ucla.edu</addressline>
+ <addressline>URL: http://www.library.ucla.edu/libraries/special/scweb/</addressline>
+ </address>
+ <date calendar="gregorian" era="ce">© 1998</date>
+ <p>The Regents of the University of California. All rights reserved.</p>
+ </publicationstmt>
+ <notestmt>
+ <note>
+ <p>
+ <subject source="CDL">Arts and Humanities -- Literature -- Fiction</subject>
+ <subject source="CDL">Arts and Humanities -- Journalism</subject>
+ <subject source="CDL">Arts and Humanities -- Film, Television and Broadcasting</subject>
+ <subject source="CDL">Geographical (By Place) -- United States (excluding California) -- New York</subject>
+ <subject source="CDL">Geographical (By Place) -- California -- Los Angeles Area</subject>
+ </p>
+ </note>
+ </notestmt>
+ </filedesc><profiledesc>
+ <creation>Machine-readable finding aid derived from database containing container list structure and data, encoding added via MS Access or other database program, <date calendar="gregorian" era="ce">1998</date>. Frontmatter gathered from MARC record. Supplementary encoding and revision supplied by Caroline Cubé.</creation>
+ <langusage>Description is in <language>English.</language></langusage>
+ </profiledesc><revisiondesc>
+ <change>
+ <date calendar="gregorian" era="ce" normal="20040323">March 23, 2004</date>
+ <item>PUBLIC "-//University of California, Los
+Angeles::Library::Dept. of Special Collections//TEXT
+(US::CLU::1660::Jim Thompson Papers)//EN" "thom1660.sgm" converted from EAD 1.0 to 2002 by v1to02.cdl.xsl (2004-09-16).</item>
+ </change>
+ </revisiondesc></eadheader>
+ <frontmatter>
+ <titlepage>
+ <titleproper>Finding Aid for the Jim Thompson Papers, 1955-1958</titleproper>
+ <num>Collection number: 1660</num>
+ <publisher>UCLA Library, Department of Special Collections
+<lb/>Manuscripts Division
+<lb/><extptr linktype="simple" show="embed" actuate="onload"/><lb/>Los Angeles, CA</publisher>
+ <list type="simple">
+ <head>Contact Information</head>
+ <item>Manuscripts Division</item>
+ <item>UCLA Library, Department of Special Collections</item>
+ <item>Room A1713, Charles E. Young Research Library</item>
+ <item>Box 951575</item>
+ <item>Los Angeles, CA 90095-1575</item>
+ <item>Telephone: 310/825-4988 (10:00 a.m. - 4:45 p.m., Pacific 
+Time)</item>
+ <item>Email: spec-coll@library.ucla.edu</item>
+ <item>URL: http://www.library.ucla.edu/libraries/special/scweb/</item>
+ </list>
+ <list type="deflist">
+ <defitem>
+ <label>Processed by:</label>
+ <item>Manuscripts Division staff, 1998</item>
+ </defitem>
+ <defitem>
+ <label>Encoded by:</label>
+ <item>Caroline Cubé</item>
+ </defitem>
+ <defitem>
+ <label>Online finding aid edited by:</label>
+ <item>Josh Fiala, November 2002</item>
+ </defitem>
+ </list>
+ <p>© 1998 The Regents of the University of California. All rights reserved.</p>
+ </titlepage>
+ </frontmatter>
+ <archdesc level="collection" id="archdesc-1.3">
+ <did id="did-1.8.1">
+ <head>Descriptive Summary</head>
+ <unittitle label="Title">Jim Thompson Papers, </unittitle>
+<unitdate calendar="gregorian" era="ce" type="inclusive">1955-1958</unitdate>
+ <unitid label="Collection number" countrycode="US" repositorycode="CLUS">1660</unitid>
+ <origination label="Creator">Thompson, Jim, 1906-1977</origination>
+ <physdesc label="Extent">
+ <extent>2 boxes (1 linear ft.) </extent>
+ </physdesc>
+ <repository label="Repository">
+ <corpname>University of California, Los Angeles. Library. <subarea>Department of Special Collections.</subarea></corpname>
+ <address>
+ <addressline>Los Angeles, California 90095-1575</addressline>
+ </address>
+ </repository>
+ <abstract label="Abstract">James Myers Thompson (1906-1977) was a journalist for the <title linktype="simple">New York Daily News</title> and the <title linktype="simple">Los Angeles Times Mirror</title>. He also wrote screenplays and mystery and suspense novels. The collection consists of typescripts written by Thompson.</abstract>
+ <physloc label="Physical location">Stored off-site at SRLF. Advance notice is required for access to the collection. Please contact the UCLA Library, Department of Special Collections Reference Desk for paging information.</physloc>
+ <langmaterial label="Language">
+ <language langcode="eng">English.</language>
+ </langmaterial>
+ </did>
+ <descgrp type="admininfo" id="descgrp-1.8.2">
+ <head>Administrative Information</head>
+ <userestrict>
+ <head>Restrictions on Use and Reproduction</head>
+ <p>Property rights to the physical object belong to the UCLA Library, Department of Special Collections. Literary rights, including copyright, are retained by the creators and their heirs. It is the responsibility of the researcher to determine who holds the copyright and pursue the
+copyright owner or his or her heir for permission to publish where The UC Regents do not hold the copyright.</p>
+ </userestrict>
+ <accessrestrict>
+ <head>Restrictions on Access</head>
+ <p>COLLECTION STORED OFF-SITE AT SRLF: Advance notice required for access.</p>
+ </accessrestrict>
+ <altformavail>
+ <head>Additional Physical Form Available</head>
+ <p>A copy of the original version of this online finding aid is available at the UCLA Department of Special Collections for in-house consultation and may be obtained for a fee. Please contact:</p>
+ <p>
+ <list type="simple">
+ <item>Public Services Division</item>
+ <item>UCLA Library, Department of Special Collections</item>
+ <item>Room A1713, Charles E. Young Research Library</item>
+ <item>Box 951575</item>
+ <item>Los Angeles, CA 90095-1575</item>
+ <item>Telephone: 310/825-4988 (10:00 a.m. - 4:45 p.m., Pacific 
+Time)</item>
+ <item>Email: spec-coll@library.ucla.edu</item>
+ </list>
+ </p>
+ </altformavail>
+ <acqinfo>
+ <head>Provenance/Source of Acquisition</head>
+ <p>Gift of Alberta H. Thompson, 1989-94.</p>
+ </acqinfo>
+ <prefercite>
+ <head>Preferred Citation</head>
+ <p>[Identification of item], Jim Thompson Papers (Collection 1660). Department of Special Collections, Charles E. Young Research Library, University of California, Los Angeles.</p>
+ </prefercite>
+<odd>
+<head>UCLA Catalog Record ID</head>
+<p> UCLA Catalog Record ID: <extref actuate="onrequest" show="new" href="http://catalog.library.ucla.edu/vwebv/holdingsInfo?bibId=3222526">3222526</extref></p>
+</odd>
+ </descgrp>
+ <bioghist id="bioghist-1.8.3">
+ <head>Biography</head>
+ <p>James Myers Thompson was born in Anadarko, Oklahoma, in 1906; BA, University of Nebraska; married wife, Alberta, in 1931; associated with the Federal Writers Project in the 1930s; journalist, <title linktype="simple">New York Daily News</title> and <title linktype="simple">Los Angeles Times Mirror</title>; best known for his mystery and suspense paperback books, he wrote 34 novels, including <title linktype="simple">The killer inside me</title> (1953), <title linktype="simple">After dark, my sweet</title> (1955), <title linktype="simple">The getaway</title> (1959), <title linktype="simple">The grifters</title> (1963), and <title linktype="simple">Pop. 1280</title> (1964); also wrote screenplays, teaming with Stanley Kubrick on <title linktype="simple">The killing</title> (1956) and <title linktype="simple">Paths of glory</title> (1957); several of Thompson's novels were adapted for film, including <title linktype="simple">The getaway</title> (1972), <title linktype="simple">The killer inside me</title> (1976), <title linktype="simple">After dark, my sweet</title> (1990), <title linktype="simple">The kill-off</title> (1990), and <title linktype="simple">The grifters</title> (1990); died April 7, 1977.</p>
+ </bioghist>
+ <scopecontent id="scopecontent-1.8.4">
+ <head>Scope and Content</head>
+ <p>Collection consists of typescripts by writer Jim Thompson. Titles include: <title linktype="simple">Concrete pastures</title>, <title linktype="simple">The expensive sky</title>, <title linktype="simple">Kingdom come</title>, <title linktype="simple">Very nice for framing</title>, <title linktype="simple">The voice of murder</title>, <title linktype="simple">Sunset and Cienega</title>, <title linktype="simple">Mitch Allison</title>, <title linktype="simple">The getaway</title>, <title linktype="simple">Ironside</title>, and <title linktype="simple">McKenzie's Raiders</title>. </p>
+ </scopecontent>
+ <arrangement id="arrangement-1.8.5">
+ <head>Organization and Arrangement</head>
+ <p>Arranged in the following series: <list type="ordered"><item>Collection arranged by title.</item></list></p>
+ </arrangement>
+ <controlaccess id="controlaccess-1.8.6">
+ <head>Indexing Terms</head>
+ <p>The following terms have been used to index the description of this collection in the library's online public access catalog.</p>
+ <persname encodinganalog="600" role="subject">Thompson, Jim, 1906-1977--Archives.</persname>
+ <occupation source="lcsh" encodinganalog="650">Novelists, American--20th century--Archival resources.</occupation>
+ <subject source="lcsh" encodinganalog="650">Detective and mystery stories--Archival resources.</subject>
+ <subject source="lcsh" encodinganalog="650">Crime--Fiction--Archival resources.</subject>
+ <genreform source="aat" encodinganalog="655">Manuscripts for publication.</genreform>
+ <genreform source="rbgenr" encodinganalog="655">Typescripts.</genreform>
+ </controlaccess>
+ <dsc type="in-depth" id="dsc-1.8.7" score="1" C-ORDER="1" MAX-C-ORDER="36">
+ <head>Container List</head>
+ <c01 level="series" id="c01-1.8.7.2" score="1" C-ORDER="2">
+ <did>
+ <unittitle>
+ <title linktype="simple">Concrete Pastures</title>
+ </unittitle>
+ </did>
+ <c02 level="file" id="c02-1.8.7.2.2" score="2" C-ORDER="3">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <container label="Folder" type="Folder">1</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">n.d.</unitdate> Synopsis of novel.</unittitle>
+<physdesc> 40pp. Typescript with corrections. Pages renumbered beginning with p. 20.</physdesc>
+ </did>
+<scopecontent>
+<p>Also, notes <emph render="italic">re</emph> December 1955 publication and screen treatment.</p>
+</scopecontent>
+ </c02>
+ </c01>
+ <c01 level="series" id="c01-1.8.7.3" score="1" C-ORDER="5">
+ <did>
+ <unittitle>
+ <title linktype="simple">The Expensive Sky</title>
+ </unittitle>
+ </did>
+ <c02 level="file" id="c02-1.8.7.3.2" score="1" C-ORDER="6">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <container label="Folder" type="Folder">2</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">n.d.</unitdate></unittitle>
+<physdesc> 194pp. Typescript with holograph corrections.</physdesc>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="series" id="c01-1.8.7.4" score="1" C-ORDER="7">
+ <did>
+ <unittitle>
+ <title linktype="simple">Kingdom Come</title>
+ </unittitle>
+ </did>
+ <c02 level="file" id="c02-1.8.7.4.2" score="1" C-ORDER="8">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <container label="Folder" type="Folder">3</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">n.d.</unitdate> Robert Mills Limited Agency.</unittitle>
+<physdesc> 54pp. Photocopy with corrections.</physdesc>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="series" id="c01-1.8.7.5" score="1" C-ORDER="9">
+ <did>
+ <unittitle>
+ <title linktype="simple">Very Nice for Framing</title>
+ </unittitle>
+ </did>
+ <c02 level="file" id="c02-1.8.7.5.2" score="1" C-ORDER="10">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <container label="Folder" type="Folder">4</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">n.d.</unitdate> Ad Schulberg [Agency].</unittitle>
+<physdesc> 45pp. Typescript.</physdesc>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="series" id="c01-1.8.7.6" score="1" C-ORDER="11">
+ <did>
+ <unittitle>
+ <title linktype="simple">The Voice of Murder</title>
+ </unittitle>
+ </did>
+ <c02 level="file" id="c02-1.8.7.6.2" score="1" C-ORDER="12">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <container label="Folder" type="Folder">5</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">n.d.</unitdate> 3 character screenplay. Ad Schulberg [Agency].</unittitle>
+<physdesc> 39pp. Typescript.</physdesc>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="series" id="c01-1.8.7.7" score="1" C-ORDER="13">
+ <did>
+ <unittitle>
+ <title linktype="simple">Sunset and Cienega</title>
+ </unittitle>
+ </did>
+ <c02 level="file" id="c02-1.8.7.7.2" score="1" C-ORDER="14">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <container label="Folder" type="Folder">6</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">n.d.</unitdate> Sample novel. Ad Schulberg [Agency].</unittitle>
+<physdesc> 44pp. Typescript</physdesc>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="series" id="c01-1.8.7.8" score="1" C-ORDER="15">
+ <did>
+ <unittitle>
+ <title linktype="simple">Mitch Allison</title>
+ </unittitle>
+ </did>
+ <c02 level="file" id="c02-1.8.7.8.2" score="1" C-ORDER="16">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <container label="Folder" type="Folder">7</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">n.d.</unitdate> Robert P. Mills [Agency].</unittitle>
+<physdesc> 48pp. Typescript(c) with holograph corrections.</physdesc>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="series" id="c01-1.8.7.9" score="1" C-ORDER="17">
+ <did>
+ <unittitle>
+ <title linktype="simple">The Getaway</title>
+ </unittitle>
+ </did>
+ <c02 level="file" id="c02-1.8.7.9.2" score="1" C-ORDER="18">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <container label="Folder" type="Folder">8</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">n.d.</unitdate> Robert P. Mills [Agency].</unittitle>
+<physdesc> 167pp. Typescript(c) with holograph corrections.</physdesc>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="series" id="c01-1.8.7.10" score="1" C-ORDER="19">
+ <did>
+ <unittitle>
+ <title linktype="simple">Ironside</title>
+ </unittitle>
+ </did>
+ <c02 level="file" id="c02-1.8.7.10.2" score="1" C-ORDER="20">
+ <did>
+ <container label="Box" type="Box">1</container>
+ <container label="Folder" type="Folder">9</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">n.d.</unitdate> Robert Mills Agency.</unittitle>
+<physdesc> 155pp. Typescript. </physdesc>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="series" id="c01-1.8.7.11" score="1" C-ORDER="21">
+ <did>
+ <unittitle>
+ <title linktype="simple">McKenzie's Raiders</title>
+ </unittitle>
+ </did>
+ <c02 level="subseries" id="c02-1.8.7.11.2" score="1" C-ORDER="22">
+ <did>
+ <unittitle>Indian Agent</unittitle>
+ </did>
+ <c03 level="file" id="c03-1.8.7.11.2.2" score="1" C-ORDER="23">
+ <did>
+ <container label="Box" type="Box">2</container>
+ <container label="Folder" type="Folder">1</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">August 22, 1958.</unitdate> 10B.</unittitle>
+<physdesc> 40pp. Mimeograph.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="subseries" id="c02-1.8.7.11.3" score="1" C-ORDER="24">
+ <did>
+ <unittitle>Death Patrol</unittitle>
+ </did>
+ <c03 level="file" id="c03-1.8.7.11.3.2" score="1" C-ORDER="25">
+ <did>
+ <container label="Box" type="Box">2</container>
+ <container label="Folder" type="Folder">2</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">October 6, 1958.</unitdate> 19B.</unittitle>
+<physdesc> 39pp. Mimeograph.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ <c02 level="subseries" id="c02-1.8.7.11.4" score="1" C-ORDER="26">
+ <did>
+ <unittitle>Joe Ironhat</unittitle>
+ </did>
+ <c03 level="file" id="c03-1.8.7.11.4.2" score="1" C-ORDER="27">
+ <did>
+ <container label="Box" type="Box">2</container>
+ <container label="Folder" type="Folder">3</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">December 19, 1958.</unitdate> 28B.</unittitle>
+<physdesc> 38pp. Mimeograph.</physdesc>
+ </did>
+ </c03>
+ <c03 level="file" id="c03-1.8.7.11.4.3" score="1" C-ORDER="28">
+ <did>
+ <container label="Box" type="Box">2</container>
+ <container label="Folder" type="Folder">4</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">December 19, 1958.</unitdate> 28B. Another copy.</unittitle>
+<physdesc> 38pp. Photocopy.</physdesc>
+ </did>
+ </c03>
+ </c02>
+ </c01>
+ <c01 level="series" id="c01-1.8.7.12" score="1" C-ORDER="29">
+ <did>
+ <unittitle>
+ <title linktype="simple">Billington</title>
+ </unittitle>
+ </did>
+ <c02 level="file" id="c02-1.8.7.12.2" score="1" C-ORDER="30">
+ <did>
+ <container label="Box" type="Box">2</container>
+ <container label="Folder" type="Folder">5</container>
+ <unittitle>Oceanside, <unitdate calendar="gregorian" era="ce">[June 1957]</unitdate> 26pp. Typescript.</unittitle>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="series" id="c01-1.8.7.13" score="1" C-ORDER="31">
+ <did>
+ <unittitle>
+ <title linktype="simple">The Unholy Grail</title>
+ </unittitle>
+ </did>
+ <c02 level="file" id="c02-1.8.7.13.2" score="1" C-ORDER="32">
+ <did>
+ <container label="Box" type="Box">2</container>
+ <container label="Folder" type="Folder">6</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">July 22, 1960.</unitdate> First draft. Series 522, story no.21.</unittitle>
+<physdesc> 37pp. Mimeograph.</physdesc>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="series" id="c01-1.8.7.14" score="1" C-ORDER="33">
+ <did>
+ <unittitle>
+ <title linktype="simple">Pop. 1280</title>
+ </unittitle>
+ </did>
+ <c02 level="file" id="c02-1.8.7.14.2" score="1" C-ORDER="34">
+ <did>
+ <container label="Box" type="Box">2</container>
+ <container label="Folder" type="Folder">7</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">[February 5, 1964].</unitdate> McIntosh, McKee &amp; Dodds, literary representatives.</unittitle>
+<physdesc> 211pp. Typescript(c). Acidic paper.</physdesc>
+ </did>
+ </c02>
+ </c01>
+ <c01 level="series" id="c01-1.8.7.15" score="1" C-ORDER="35">
+ <did>
+ <unittitle>
+ <title linktype="simple">South of Heaven</title>
+ </unittitle>
+ </did>
+ <c02 level="file" id="c02-1.8.7.15.2" score="1" C-ORDER="36">
+ <did>
+ <container label="Box" type="Box">2</container>
+ <container label="Folder" type="Folder">8</container>
+ <unittitle><unitdate calendar="gregorian" era="ce">n.d.</unitdate> End sample.</unittitle>
+<physdesc> 101pp. Typescript.</physdesc>
+ </did>
+ </c02>
+ </c01>
+ </dsc>
+ </archdesc>
+</ead>
