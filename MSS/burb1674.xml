@@ -1,107 +1,49 @@
-<?xml version='1.0' encoding='utf-8'?>
-<ead>
-  <eadheader countryencoding="iso3166-1" dateencoding="iso8601" findaidstatus="in_progress" langencoding="iso639-2b" repositoryencoding="iso15511">
-    <eadid xmlns:cdlpath="http://www.cdlib.org/path/" countrycode="US" mainagencycode="US-CLU-SC" url="http://www.oac.cdlib.org/findaid/ark:/[ark]" identifier="ark:/13030/c82j6k39" cdlpath:parent="ark:/13030/tf129008pn" cdlpath:grandparent="ark:/13030/tf8z09p95s">city1674.xml</eadid>
-    <filedesc>
-      <titlestmt>
-        <titleproper type="filing">City of Burbank underground water rights litigation records </titleproper>
-        <titleproper>Finding Aid for the City of Burbank Underground Water Rights Litigation Records
-            <num>LSC.1674</num></titleproper>
-        <author>Finding aid prepared by Shira Peltzman, 2021.</author>
-      </titlestmt>
-      <publicationstmt>
-        <publisher>UCLA Library Special Collections</publisher>
-        <p><date>Online finding aid last updated 2021 January 8.</date></p>
-        <address>
-          <addressline>Room A1713, Charles E. Young Research Library</addressline>
-          <addressline>Box 951575</addressline>
-          <addressline>Los Angeles, CA 90095-1575</addressline>
-          <addressline>spec-coll@library.ucla.edu</addressline>
-          <addressline>URL: <extptr href="https://www.library.ucla.edu/special-collections" show="new" title="https://www.library.ucla.edu/special-collections" linktype="simple"/></addressline>
-        </address>
-      </publicationstmt>
-    </filedesc>
-    <profiledesc>
-      <creation>This finding aid was produced using ArchivesSpace on <date>2021-01-08 15:04:01
-          -0800</date>.</creation>
-      <langusage>Finding aid is in English.</langusage>
-      <descrules>Describing Archives: A Content Standard</descrules>
-    </profiledesc>
-  </eadheader>
-  <archdesc level="collection" id="archdesc-1.2">
-    <did id="did-1.2.1">
-      <repository>
-        <corpname>UCLA Library Special Collections</corpname>
-      </repository>
-      <unittitle>City of Burbank underground water rights litigation records </unittitle>
-      <origination label="Source">
-        <persname role="dnr" rules="dacs" source="local">Woodburn, Merle L. </persname>
-      </origination>
-      <unitid repositorycode="US-CLU-SC" countrycode="US">LSC.1674</unitid>
-      <physdesc altrender="whole">
-        <extent altrender="materialtype spaceoccupied">26 Linear Feet</extent>
-        <extent altrender="carrier">(26 cartons)</extent>
-      </physdesc>
-      <unitdate calendar="gregorian" datechar="creation" normal="1940/1978" type="inclusive">1940-1978</unitdate>
-      <physloc id="aspace_6872165250eb2419472907e5b07637fe">Stored off-site. All requests to access
-        special collections material must be made in advance using the request button located on
-        this page.</physloc>
-      <langmaterial id="aspace_a06c042386f9e827f458a7fef0fffbec">Materials are in
-        English.</langmaterial>
-    </did>
-    <accessrestrict id="aspace_1c52f08c28220753e236305760d9b50e">
-      <head>Conditions Governing Access</head>
-      <p>Open for research. All requests to access special collections materials must be made in
-        advance using the request button located on this page.</p>
-    </accessrestrict>
-    <userestrict id="aspace_73372fb7f311791471a2e8ee97d5d61d">
-      <head>Conditions Governing Reproduction and Use</head>
-      <p>Copyright to portions of this collection has been assigned to the UCLA Library Special
-        Collections. The library can grant permission to publish for materials to which it holds the
-        copyright. All requests for permission to publish must be submitted in writing to the UCLA
-        Library Special Collections Librarian Special Collections. Credit shall be given as follows:
-        The Regents of the University of California on behalf of the UCLA Library Special
-        Collections.</p>
-    </userestrict>
-    <prefercite id="aspace_7683c3a119f3f901a8cfd5a2039e5beb">
-      <head>Preferred Citation</head>
-      <p>[Identification of item], City of Burbank Underground Water Rights Litigation Records
-        (Collection 1674). UCLA Library Special Collections, Charles E. Young Research Library,
-        University of California, Los Angeles.</p>
-    </prefercite>
-    <acqinfo id="aspace_5559cc7f202c96d0b4e99e4eaa531fb9">
-      <head>Immediate Source of Acquisition</head>
-      <p>Gift of Merle L. Woodburn, City Clerk, Burbank, CA, 1990.</p>
-    </acqinfo>
-    <processinfo id="aspace_5671fe06e56af216afd9d0029de187d6">
-      <head>Processing Information</head>
-      <p>Collections are processed to a variety of levels depending on the work necessary to make
-        them usable, their perceived user interest and research value, availability of staff and
-        resources, and competing priorities. Library Special Collections provides a standard level
-        of preservation and access for all collections and, when time and resources permit, conducts
-        more intensive processing. These materials have been arranged and described according to
-        national and local standards and best practices.</p>
-    </processinfo>
-    <odd id="aspace_495dfc68a06ea380598d2627e402183e">
-      <head>UCLA Catalog Record ID</head>
-      <p>UCLA Catalog Record ID: <extref actuate="onrequest" show="new" href="http://catalog.library.ucla.edu/vwebv/holdingsInfo?bibId=709519">709519</extref></p>
-    </odd>
-    <bioghist id="aspace_26fe6f0a46d181b7583b74a5339d39c3">
-      <head>Administrative/Biographical History</head>
-      <p>Burbank is an incorporated city 11 miles north of downtown Los Angeles, California, in the
-        eastern San Fernando Valley; the city's name comes from Dr. David Burbank, a LA dentist who
-        arrived in 1866 and became an early subdivider; the town of Burbank was founded in 1887 on
-        part of the Providencia Rancho.</p>
-    </bioghist>
-    <scopecontent id="aspace_a7850ef98ff4ad24e04107e13e7e21ba">
-      <head>Scope and Contents</head>
-      <p>Collection consists of court documents, correspondence, and historical research information
-        related to litigation (1940-78) between the City of Los Angeles and the cities of Burbank,
-        Glendale, and San Fernando over the rights to underground water.</p>
-    </scopecontent>
-    <controlaccess id="controlaccess-1.2.10">
+<?xml version="1.0" encoding="utf-8"?>
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:isbn:1-931666-22-9 https://www.loc.gov/ead/ead.xsd"><eadheader countryencoding="iso3166-1" dateencoding="iso8601" findaidstatus="unprocessed" langencoding="iso639-2b" repositoryencoding="iso15511"><eadid countrycode="US" mainagencycode="US-CLU-SC" url="https://oac.cdlib.org/findaid/ark:/13030/c82j6k39/">burb1674.xml</eadid><filedesc><titlestmt><titleproper type="filing">Burbank (City of) underground water rights litigation records </titleproper><titleproper>Finding Aid for the City of Burbank Underground Water Rights Litigation Records  <num>LSC.1674</num></titleproper><author>Finding aid prepared by Shira Peltzman, 2021; front matter and EAD XML code edited by Caroline Cubé, 2026.</author></titlestmt><publicationstmt><publisher>UCLA Library Special Collections</publisher><p><date>Online finding aid last updated 2026 December 9.</date></p><address><addressline>Room A1713, Charles E. Young Research Library</addressline><addressline>Box 951575</addressline><addressline>Los Angeles, CA 90095-1575</addressline><addressline>Business Number: 310-825-4988</addressline><addressline>Fax Number: 310-206-1864</addressline><addressline>AskLSC@library.ucla.edu</addressline><addressline>URL: <extptr xlink:href="https://www.library.ucla.edu/visit/locations/library-special-collections/" xlink:show="new" xlink:title="https://www.library.ucla.edu/visit/locations/library-special-collections/" xlink:type="simple"/></addressline></address><p>Finding aid description and metadata in this record are licensed under a Creative Commons Public Domain Designation (CC0 1.0 Universal). See <extref xlink:actuate="onRequest" xlink:show="new" xlink:href="https://n2t.net/ark:/21198/r2q81b7n">LSC's Metadata Rights Statement</extref> for more information.</p></publicationstmt></filedesc><profiledesc><creation>This finding aid was produced using ArchivesSpace on <date>2026-12-09 10:50:20 -0800</date>.</creation><langusage>Finding aid is in English.</langusage><descrules>Describing Archives: A Content Standard</descrules></profiledesc></eadheader><archdesc level="collection">
+  <did>
+    <repository>
+      <corpname>UCLA Library Special Collections</corpname>
+    </repository>
+    <unittitle>City of Burbank underground water rights litigation records</unittitle>
+    <origination label="source">
       <persname role="dnr" rules="dacs" source="local">Woodburn, Merle L. </persname>
-    </controlaccess>
-    <dsc type="combined" id="dsc-1.2.11" score="0" C-ORDER="1" MAX-C-ORDER="1"/>
-  </archdesc>
+    </origination>
+    <unitid>LSC.1674</unitid>
+    <physdesc altrender="whole">
+      <extent altrender="materialtype spaceoccupied">26 linear feet</extent>
+      <extent altrender="carrier">(26 cartons)</extent>
+    </physdesc>
+    <unitdate calendar="gregorian" datechar="creation" normal="1940/1978" type="inclusive">1940-1978</unitdate>
+    <physloc id="aspace_6872165250eb2419472907e5b07637fe">Stored off-site. All requests to access special collections material must be made in advance using the request button located on this page.</physloc>
+    <langmaterial id="aspace_a06c042386f9e827f458a7fef0fffbec">Materials are in English.</langmaterial>
+  </did>
+  <accessrestrict id="aspace_1c52f08c28220753e236305760d9b50e">
+    <head>Conditions Governing Access</head>
+<p>Open for research. All requests to access special collections materials must be made in advance using the request button located on this page.</p>  </accessrestrict>
+  <userestrict id="aspace_73372fb7f311791471a2e8ee97d5d61d">
+    <head>Conditions Governing Reproduction and Use</head>
+<p>Copyright to portions of this collection has been assigned to the UCLA Library Special Collections. The library can grant permission to publish for materials to which it holds the copyright. All requests for permission to publish must be submitted in writing to Library Special Collections. Credit shall be given as follows: The Regents of the University of California on behalf of the UCLA Library Special Collections.</p>  </userestrict>
+  <acqinfo id="aspace_5559cc7f202c96d0b4e99e4eaa531fb9">
+    <head>Immediate Source of Acquisition</head>
+<p>Gift of Merle L. Woodburn, City Clerk, Burbank, CA, 1990.</p>  </acqinfo>
+  <odd id="aspace_495dfc68a06ea380598d2627e402183e">
+    <head>UCLA Catalog Record ID</head>
+<p>UCLA Catalog Record ID: <extref xlink:actuate="onRequest" xlink:show="new" xlink:href="https://search.library.ucla.edu/permalink/01UCS_LAL/trta7g/alma997095193606533">997095193606533</extref></p>  </odd>
+  <prefercite id="aspace_7683c3a119f3f901a8cfd5a2039e5beb">
+    <head>Preferred Citation</head>
+<p>[Identification of item], City of Burbank Underground Water Rights Litigation Records (Collection 1674). UCLA Library Special Collections, Charles E. Young Research Library, University of California, Los Angeles.</p>  </prefercite>
+  <processinfo id="aspace_5671fe06e56af216afd9d0029de187d6">
+    <head>Processing Information</head>
+<p>Collections are processed to a variety of levels depending on the work necessary to make them usable, their perceived user interest and research value, availability of staff and resources, and competing priorities. Library Special Collections provides a standard level of preservation and access for all collections and, when time and resources permit, conducts more intensive processing. These materials have been arranged and described according to national and local standards and best practices.</p><p>We are committed to providing ethical, inclusive, and anti-racist description of the materials we steward, and to remediating existing description of our materials that contains language that may be offensive or cause harm. We invite you to submit feedback about how our collections are described, and how they could be described more accurately, by filling out the form located on our website: <extref xlink:actuate="onRequest" xlink:show="new" xlink:href="https://n2t.net/ark:/21198/r2zs2tnj">Report Problematic Content and Description in UCLA's Library Collections and Archives.</extref></p>  </processinfo>
+  <bioghist id="aspace_26fe6f0a46d181b7583b74a5339d39c3">
+    <head>Administrative/Biographical History</head>
+<p>Burbank is an incorporated city 11 miles north of downtown Los Angeles, California, in the eastern San Fernando Valley; the city's name comes from Dr. David Burbank, a LA dentist who arrived in 1866 and became an early subdivider; the town of Burbank was founded in 1887 on part of the Providencia Rancho.</p>  </bioghist>
+  <scopecontent id="aspace_a7850ef98ff4ad24e04107e13e7e21ba">
+    <head>Scope and Contents</head>
+<p>Collection consists of court documents, correspondence, and historical research information related to litigation (1940-78) between the City of Los Angeles and the cities of Burbank, Glendale, and San Fernando over the rights to underground water.</p>  </scopecontent>
+  <controlaccess>
+    <persname role="dnr" rules="dacs" source="local">Woodburn, Merle L. </persname>
+  </controlaccess>
+  <dsc/>
+</archdesc>
 </ead>
