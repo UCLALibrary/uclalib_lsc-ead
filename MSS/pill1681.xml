@@ -1,173 +1,59 @@
-<?xml version='1.0' encoding='utf-8'?>
-<ead>
- 
- 
- 
- 
- 
- <eadheader repositoryencoding="iso15511" countryencoding="iso3166-1" dateencoding="iso8601" scriptencoding="iso15924" audience="internal" langencoding="iso639-2b" findaidstatus="edited-full-draft"><eadid xmlns:cdlpath="http://www.cdlib.org/path/" countrycode="us" identifier="ark:/13030/kt5c60204z" mainagencycode="CLU-SC" publicid="PUBLIC &quot;-//University of California, Los&#10;Angeles::Library::Dept. of Special Collections//TEXT&#10;(US::CLU-SC::1681::Arthur Francis Pillsbury Papers)//EN&quot; &quot;pill1681.xml&quot;&#10;" cdlpath:parent="ark:/13030/tf129008pn" cdlpath:grandparent="ark:/13030/tf8z09p95s">pill1681.xml</eadid><filedesc>
- <titlestmt>
- <titleproper>Finding Aid for the Arthur Francis Pillsbury Papers, ca. 1935-1991</titleproper><titleproper type="filing">Pillsbury (Arthur F.) Papers</titleproper>
- <author>Processed by Manuscripts Division staff; machine-readable finding aid created by Caroline Cubé</author>
- </titlestmt>
- <publicationstmt>
- <date calendar="gregorian" era="ce">© 2003</date>
- <p>The Regents of the University of California. All rights reserved.</p>
- </publicationstmt>
- </filedesc><profiledesc>
- <creation>Text rekeyed by Caroline Cubé from in-house paper finding aid, <date calendar="gregorian" era="ce">November 2003</date>. Machine-readable finding aid derived from rekeyed finding aid, encoding added via Notetab Pro. Online finding aid edited by Josh Fiala. Date of source: <date calendar="gregorian" era="ce">November 1991</date>.</creation>
- <langusage>Description is in <language>English.</language></langusage>
- </profiledesc><revisiondesc>
- <change>
- <date calendar="gregorian" era="ce" normal="20040323">March 23, 2004</date>
- <item>PUBLIC "-//University of California, Los
-Angeles::Library::Dept. of Special Collections//TEXT
-(US::CLU-SC::1681::Arthur Francis Pillsbury Papers)//EN" "pill1681.xml"
- converted from EAD 1.0 to 2002 by v1to02.cdl.xsl (2004-09-16).</item>
- </change>
- </revisiondesc></eadheader>
- <frontmatter>
- <titlepage>
- <titleproper>Finding Aid for the Arthur Francis Pillsbury Papers, ca. 1935-1991</titleproper>
- <num>Collection number: 1681</num>
- <publisher>UCLA Library, Department of Special Collections
-<lb/>Manuscripts Division
-<lb/><extptr linktype="simple" actuate="onload" show="embed"/><lb/>Los Angeles, CA</publisher>
- <list type="deflist">
- <defitem>
- <label>Processed by:</label>
- <item>Manuscripts Division staff, November 1991</item>
- </defitem>
- <defitem>
- <label>Encoded by:</label>
- <item>Caroline Cubé</item>
- </defitem>
- <defitem>
- <label>Online finding aid edited by:</label>
- <item>Josh Fiala, February 2004</item>
- </defitem>
- </list>
- <p>© 2003 The Regents of the University of California. All rights reserved.</p>
- </titlepage>
- </frontmatter>
- <archdesc level="collection" id="archdesc-1.3">
- <did id="did-1.8.1">
- <head>Descriptive Summary</head>
- <unittitle label="Title">Arthur Francis Pillsbury Papers, </unittitle>
-<unitdate calendar="gregorian" era="ce" type="inclusive">ca. 1935-1991</unitdate>
- <unitid countrycode="US" repositorycode="CLUSC" label="Collection number">1681</unitid>
- <origination label="Creator">
- <persname role="subject" source="lcnaf">Pillsbury, Arthur Francis, 1904- </persname>
- </origination>
- <physdesc label="Extent"><extent>21 boxes (10.5 linear ft.) </extent>
-<extent>4 cartons (4 linear ft.)</extent></physdesc>
- <repository label="Repository">
- <corpname>University of California, Los Angeles. Library. 
-<subarea>Dept. of Special Collections.</subarea></corpname>
- <address>
- <addressline>Los Angeles, California 90095-1575</addressline>
- </address>
- </repository>
- <abstract label="Abstract">Arthur Francis Pillsbury (b.1904) joined the UCLA faculty in 1934. He became chairman of the Department of Irrigation and Soil Sciences, head of the engineering systems division, and director of the Water Resources Center. His research in hydrology made him among the first to warn of the flood and erosion damage that results from brush fires. In 1977, he received a award from the American Society of Civil Engineers for his studies of drainage system engineering and environmental resources management. The collection consists of Pillsbury's research files, reprints, correspondence, teaching material, and related papers.</abstract>
- <physloc label="Physical location">Stored off-site at SRLF. Advance notice is required for access to the collection. Please contact the UCLA Library, Department of Special Collections Reference Desk for paging information.</physloc>
- <langmaterial label="Language">
- <language langcode="eng">English.</language>
- </langmaterial>
- </did>
- <descgrp type="admininfo" id="descgrp-1.8.2">
- <head>Administrative Information</head>
- <userestrict>
- <head>Restrictions on Use and Reproduction</head>
- <p>Property rights to the physical object belong to the UCLA Library, Department of Special Collections. Literary rights, including copyright, are retained by the creators and their heirs. It is the responsibility of the researcher to determine who holds the copyright and pursue the
-copyright owner or his or her heir for permission to publish where The UC Regents do not hold the copyright.</p>
- </userestrict>
- <accessrestrict>
- <head>Restrictions on Access</head>
- <p>COLLECTION STORED OFF-SITE AT SRLF: Advance notice required for access.</p>
- </accessrestrict>
- <acqinfo>
- <head>Provenance/Source of Acquisition</head>
- <p>This collection was transferred to the UCLA Department of Special Collections from the UCLA Water Resources Center Archives in 1991.</p>
- </acqinfo>
- <prefercite>
- <head>Preferred Citation</head>
- <p>[Identification of item], Arthur Francis Pillsbury Papers (Collection 1681). Department of Special Collections, Charles E. Young Research Library, University of California, Los Angeles.</p>
- </prefercite>
-<odd>
-<head>UCLA Catalog Record ID</head>
-<p> UCLA Catalog Record ID: <extref actuate="onrequest" show="new" href="http://catalog.library.ucla.edu/vwebv/holdingsInfo?bibId=2722822">2722822</extref></p>
-</odd>
- </descgrp>
- <bioghist id="bioghist-1.8.3">
- <head>Biography</head>
- <p>Pillsbury joined the UCLA faculty in 1934; he became chairman of the Department of Irrigation and Soil Sciences, head of the engineering systems division, and director of the Water Resources Center; consultant to the World Bank on behalf of the Food and Agriculture Organization of the United Nations on water quality programs for various nations; received a 1977 award from the American Society of Civil Engineers for his studies of drainage system engineering and environmental resources management; his research in hydrology made him among the first to warn of the flood and erosion damage that results from brush fires; died April 12, 1991, 86 years old. </p>
- </bioghist>
- <scopecontent id="scopecontent-1.8.4">
- <head>Scope and Content</head>
- <p>Collection consists of research files, reprints, correspondence, teaching material, and related papers of hydrologist and UCLA faculy member Arthur Francis Pillsbury. Includes materials related to the San Joaquin Valley 4-year study.</p>
- </scopecontent>
- <arrangement id="arrangement-1.8.5">
- <head>Organization and Arrangement</head>
- <p>Arranged in the following series: <list type="ordered"><item>Writings, correspondence, teaching material (Boxes 1-2).</item><item>Publications (Box 3).</item><item>Research files and correspondence (Boxes 4-7, 21, 23).</item><item>Reprints (Boxes 8-11).</item><item>San Joaquin Valley 4-year study (Boxes 11-20, 22).</item><item>Bennett plot flow charts (Boxes 24-25).</item></list></p>
- </arrangement>
- <controlaccess id="controlaccess-1.8.6">
- <head>Indexing Terms</head>
- <p>The following terms have been used to index the description of this collection in the library's online public access catalog.</p>
- <persname role="subject" source="lcnaf" encodinganalog="600">Pillsbury, Arthur Francis, 1904- --Archives.</persname>
- <corpname source="lcnaf" role="subject" encodinganalog="610">University of California, Los Angeles. Dept. of Irrigation and Soil Science--Faculty--Archival resources.</corpname>
- <corpname source="lcnaf" role="subject" encodinganalog="610">University of California (System). Water Resources Center.</corpname>
- <occupation source="lcsh" encodinganalog="650">Hydrologists--California--Los Angeles--Archival resources.</occupation>
- </controlaccess>
- <dsc type="in-depth" id="dsc-1.8.7" score="1" C-ORDER="1" MAX-C-ORDER="9">
- <head>Container List</head>
- <c01 level="file" id="c01-1.8.7.2" score="1" C-ORDER="2">
- <did>
- <container type="Box" label="Box">1</container>
- <unittitle>Papers, including writings, correspondence, teaching material.</unittitle>
- </did>
- </c01>
- <c01 level="file" id="c01-1.8.7.3" score="1" C-ORDER="3">
- <did>
- <container type="Box" label="Box">2</container>
- <unittitle>Correspondence, bibliographical [material], writings, etc.</unittitle>
- </did>
- </c01>
- <c01 level="file" id="c01-1.8.7.4" score="1" C-ORDER="4">
- <did>
- <container type="Box" label="Box">3</container>
- <unittitle>Publications.</unittitle>
- </did>
- </c01>
- <c01 level="file" id="c01-1.8.7.5" score="1" C-ORDER="5">
- <did>
- <container type="Box" label="Boxes">4-7, 23</container>
- <unittitle>Research files, correspondence, etc.</unittitle>
- </did>
- </c01>
- <c01 level="file" id="c01-1.8.7.6" score="1" C-ORDER="6">
- <did>
- <container type="Box" label="Boxes">8-11</container>
- <unittitle>Reprints.</unittitle>
- </did>
- </c01>
- <c01 level="file" id="c01-1.8.7.7" score="1" C-ORDER="7">
- <did>
- <container type="Box" label="Boxes">11-20, 22</container>
- <unittitle>San Joaquin Valley 4-year study.</unittitle>
- </did>
- </c01>
- <c01 level="file" id="c01-1.8.7.8" score="1" C-ORDER="8">
- <did>
- <container type="Box" label="Box">21</container>
- <unittitle>Research data.</unittitle>
- </did>
- </c01>
- <c01 level="file" id="c01-1.8.7.9" score="1" C-ORDER="9">
- <did>
- <container type="Box" label="Boxes">24-25</container>
- <unittitle>Bennett plot flow charts.</unittitle>
- </did>
- </c01>
- </dsc>
- </archdesc>
+<?xml version="1.0" encoding="utf-8"?>
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:isbn:1-931666-22-9 https://www.loc.gov/ead/ead.xsd"><eadheader countryencoding="iso3166-1" dateencoding="iso8601" findaidstatus="completed" langencoding="iso639-2b" repositoryencoding="iso15511"><eadid countrycode="US" mainagencycode="US-CLU-SC" url="https://www.oac.cdlib.org/findaid/ark:/13030/kt5c60204z/">pill1681.xml</eadid><filedesc><titlestmt><titleproper type="filing">Pillsbury (Arthur F.) Papers</titleproper><titleproper>Finding Aid for the Arthur Francis Pillsbury Papers <num>LSC.1681</num></titleproper><author>Finding aid prepared by Manuscripts Division staff; front matter and EAD XML finding aid created and edited by Caroline Cubé, 2026.</author></titlestmt><publicationstmt><publisher>UCLA Library Special Collections</publisher><p><date>Online finding aid last updated 2026 December 10.</date></p><address><addressline>Room A1713, Charles E. Young Research Library</addressline><addressline>Box 951575</addressline><addressline>Los Angeles, CA 90095-1575</addressline><addressline>Business Number: 310-825-4988</addressline><addressline>Fax Number: 310-206-1864</addressline><addressline>AskLSC@library.ucla.edu</addressline><addressline>URL: <extptr xlink:href="https://www.library.ucla.edu/visit/locations/library-special-collections/" xlink:show="new" xlink:title="https://www.library.ucla.edu/visit/locations/library-special-collections/" xlink:type="simple"/></addressline></address><p>Finding aid description and metadata in this record are licensed under a Creative Commons Public Domain Designation (CC0 1.0 Universal). See <extref xlink:actuate="onRequest" xlink:show="new" xlink:href="https://n2t.net/ark:/21198/r2q81b7n">LSC's Metadata Rights Statement</extref> for more information.</p></publicationstmt></filedesc><profiledesc><creation>This finding aid was produced using ArchivesSpace on <date>2026-12-10 13:50:04 -0800</date>.</creation><langusage>Finding aid is in <language>English.</language></langusage><descrules>Describing Archives: A Content Standard</descrules></profiledesc></eadheader><archdesc level="collection">
+  <did>
+    <repository>
+      <corpname>UCLA Library Special Collections</corpname>
+    </repository>
+    <unittitle>Arthur Francis Pillsbury papers</unittitle>
+    <origination label="Creator">
+      <persname rules="rda" source="naf">Pillsbury, Arthur Francis</persname>
+    </origination>
+    <unitid>LSC.1681</unitid>
+    <physdesc altrender="part">
+      <extent altrender="materialtype spaceoccupied">14.5 linear feet</extent>
+      <extent altrender="carrier">(21 boxes)</extent>
+    </physdesc>
+    <physdesc altrender="part">
+      <extent altrender="materialtype spaceoccupied">4 cartons</extent>
+    </physdesc>
+    <unitdate datechar="creation" normal="1935/1991" type="inclusive">circa 1935-1991</unitdate>
+    <abstract id="aspace_0f8498c35d9e4e6a8c3952d479de7aeb" label="Abstract">Arthur Francis Pillsbury (b.1904) joined the UCLA faculty in 1934. He became chairman of the Department of Irrigation and Soil Sciences, head of the engineering systems division, and director of the Water Resources Center. His research in hydrology made him among the first to warn of the flood and erosion damage that results from brush fires. In 1977, he received a award from the American Society of Civil Engineers for his studies of drainage system engineering and environmental resources management. The collection consists of Pillsbury's research files, reprints, correspondence, teaching material, and related papers.</abstract>
+    <physloc id="aspace_df1a888a82cf8f432b4a80b2ee2f1697" label="Physical location">Stored off-site. All requests to access special collections material must be made in advance using the request button located on this page.</physloc>
+    <langmaterial id="aspace_90dd2bcb4fa8a04eb1d843aa86440717">Materials are in English.</langmaterial>
+  </did>
+  <accessrestrict id="aspace_00eb7c42934386caa9bb945285f4a612">
+    <head>Restrictions on Access</head>
+<p>Open for research. All requests to access special collections materials must be made in advance using the request button located on this page.</p>  </accessrestrict>
+  <userestrict id="aspace_64a8c210865f39d72d34d9454895b6cc">
+    <head>Restrictions on Use and Reproduction</head>
+<p>Property rights to the objects belong to UCLA Library Special Collections. All other rights, including copyright, are retained by the creators and their heirs. It is the responsibility of the researcher to determine who holds the copyright and pursue the copyright owner or his or her heir for permission to publish where The UC Regents do not hold the copyright.</p>  </userestrict>
+  <acqinfo id="aspace_7156b6eff5b651f87a4f3602d88b5b98">
+    <head>Provenance/Source of Acquisition</head>
+<p>This collection was transferred to the UCLA Department of Special Collections from the UCLA Water Resources Center Archives in 1991.</p>  </acqinfo>
+  <odd id="aspace_4d85b9ee6c2b6fd14f9b8fda89ab14a4">
+    <head>UCLA Catalog Record ID</head>
+<p>UCLA Catalog Record ID: <extref xlink:actuate="onRequest" xlink:show="new" xlink:href="https://search.library.ucla.edu/permalink/01UCS_LAL/trta7g/alma9927228223606533">9927228223606533</extref></p>  </odd>
+  <prefercite id="aspace_098bf8ccc0ee081c96b55006e68eff0f">
+    <head>Preferred Citation</head>
+<p>[Identification of item], Arthur Francis Pillsbury Papers (Collection 1681). UCLA Library Special Collections, Charles E. Young Research Library, University of California, Los Angeles.</p>  </prefercite>
+  <processinfo id="aspace_1f12f9be2564e882c61f4e34bf2ba04a">
+    <head>Processing Information</head>
+<p>Collections are processed to a variety of levels depending on the work necessary to make them usable, their perceived user interest and research value, availability of staff and resources, and competing priorities. Library Special Collections provides a standard level of preservation and access for all collections and, when time and resources permit, conducts more intensive processing. These materials have been arranged and described according to national and local standards and best practices.</p><p>We are committed to providing ethical, inclusive, and anti-racist description of the materials we steward, and to remediating existing description of our materials that contains language that may be offensive or cause harm. We invite you to submit feedback about how our collections are described, and how they could be described more accurately, by filling out the form located on our website: <extref xlink:actuate="onRequest" xlink:show="new" xlink:href="https://n2t.net/ark:/21198/r2zs2tnj">Report Problematic Content and Description in UCLA Library Collections and Archives.</extref></p>  </processinfo>
+  <bioghist id="aspace_9abdeb3f765584ec946c7b35e4317fdc">
+    <head>Biography</head>
+<p>Pillsbury joined the UCLA faculty in 1934; he became chairman of the Department of Irrigation and Soil Sciences, head of the engineering systems division, and director of the Water Resources Center; consultant to the World Bank on behalf of the Food and Agriculture Organization of the United Nations on water quality programs for various nations; received a 1977 award from the American Society of Civil Engineers for his studies of drainage system engineering and environmental resources management; his research in hydrology made him among the first to warn of the flood and erosion damage that results from brush fires; died April 12, 1991, 86 years old.</p>  </bioghist>
+  <scopecontent id="aspace_d3c64d3fb318bb00d4d81f801089050c">
+    <head>Scope and Content</head>
+<p>Collection consists of research files, reprints, correspondence, teaching material, and related papers of hydrologist and UCLA faculy member Arthur Francis Pillsbury. Includes materials related to the San Joaquin Valley 4-year study.</p>  </scopecontent>
+  <arrangement id="aspace_e10a363a6a624e89aa4bdd536410bccb">
+    <head>Organization and Arrangement</head>
+<p>Arranged in the following series: <list type="ordered"><item>Writings, correspondence, teaching material (Boxes 1-2).</item><item>Publications (Box 3).</item><item>Research files and correspondence (Boxes 4-7, 21, 23).</item><item>Reprints (Boxes 8-11).</item><item>San Joaquin Valley 4-year study (Boxes 11-20, 22).</item><item>Bennett plot flow charts (Boxes 24-25).</item></list></p>  </arrangement>
+  <controlaccess>
+    <occupation source="lcsh">Hydrologists -- California -- Los Angeles -- Archives.</occupation>
+    <corpname rules="rda" source="local">University of California, Los Angeles. Department of Irrigation and Soil Science--Faculty</corpname>
+    <corpname rules="rda" source="naf">University of California (System). Water Resources Center</corpname>
+    <persname rules="rda" source="naf">Pillsbury, Arthur Francis -- Archives</persname>
+  </controlaccess>
+  <dsc><c01 id="aspace_ref11_i6s" level="file"><did><unittitle>Papers, including writings, correspondence, teaching material.</unittitle><container id="aspace_b3a1c12edca6df8150d9d9287996346b" label="Mixed Materials" type="box">1</container></did></c01><c01 id="aspace_ref12_azu" level="file"><did><unittitle>Correspondence, bibliographical [material], writings, etc.</unittitle><container id="aspace_170fad5848828bc013a6e02b54543e32" label="Mixed Materials" type="box">2</container></did></c01><c01 id="aspace_ref13_ufk" level="file"><did><unittitle>Publications.</unittitle><container id="aspace_86d31f1af93b369bd4c31d6788cd7a81" label="Mixed Materials" type="box">3</container></did></c01><c01 id="aspace_ref14_73y" level="file"><did><unittitle>Research files, correspondence, etc.</unittitle><container id="aspace_ee67334af9514c224aebed11b14f2d38" label="Mixed Materials" type="box">4-7, 23</container></did></c01><c01 id="aspace_ref15_lr0" level="file"><did><unittitle>Reprints.</unittitle><container id="aspace_3135d72f47357a07c537852a3e05ec03" label="Mixed Materials" type="box">8</container><container id="aspace_90d1da1d35c40fdb72d3fe28b6f27668" label="Mixed Materials" type="box">9</container><container id="aspace_c477c29e2f4c5c2fd7dcd49e49e20a29" label="Mixed Materials" type="box">10</container><container id="aspace_05e55c1baba4246e20b981800a62f7e3" label="Mixed Materials" type="box">11</container></did></c01><c01 id="aspace_ref16_szu" level="file"><did><unittitle>San Joaquin Valley 4-year study.</unittitle><container id="aspace_b1a4b4e7dcb8feb1143ab5746ccb4c4c" label="Mixed Materials" type="box">11-20, 22</container></did></c01><c01 id="aspace_ref17_jq0" level="file"><did><unittitle>Research data.</unittitle><container id="aspace_5a6c9ed15c869653b32e1f19754b3f12" label="Mixed Materials" type="box">21</container></did></c01><c01 id="aspace_ref18_npt" level="file"><did><unittitle>Bennett plot flow charts.</unittitle><container id="aspace_75b39022235ec742ec64601233d2c6c8" label="Mixed Materials" type="box">24</container><container id="aspace_564866e29e16c849df57a260a5ca9df8" label="Mixed Materials" type="box">25</container></did></c01></dsc>
+</archdesc>
 </ead>
