@@ -1,0 +1,553 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ead>
+<eadheader repositoryencoding="iso15511" countryencoding="iso3166-1" dateencoding="iso8601" scriptencoding="iso15924" audience="internal" langencoding="iso639-2b" findaidstatus="edited-full-draft">
+<eadid xmlns:cdlpath="http://www.cdlib.org/path/" countrycode="US" mainagencycode="CLU-SC" identifier="ark:/13030/kt800022nj" cdlpath:parent="ark:/13030/tf129008pn" cdlpath:grandparent="ark:/13030/tf8z09p95s">PUBLIC "-//University of California, Los
+Angeles::Library::Dept. of Special Collections//TEXT
+(US::CLU-SC::1684::Joseph Wilson McCutchan Papers)//EN" "mccu1684.xml"
+</eadid><filedesc><titlestmt>
+<titleproper>Finding Aid for the Joseph Wilson McCutchan Papers, ca. 1946-1981</titleproper>
+<titleproper type="filing">McCutchan (Joseph W.) Papers</titleproper>
+<author>Processed by Manuscripts Division staff; machine-readable finding aid created by Caroline Cubé and edited by Josh Fiala.</author>
+</titlestmt>
+<publicationstmt>
+<publisher>UCLA Library, Department of Special Collections</publisher>
+<address>
+ <addressline>Manuscripts Division</addressline>
+ <addressline>Room A1713, Charles E. Young Research Library</addressline>
+ <addressline>Box 951575</addressline>
+ <addressline>Los Angeles, CA 90095-1575</addressline>
+ <addressline>Email: spec-coll@library.ucla.edu</addressline>
+ <addressline>URL: http://www.library.ucla.edu/libraries/special/scweb/</addressline>
+</address>
+<date calendar="gregorian" era="ce">© 2005</date>
+<p>The Regents of the University of California. All rights reserved.</p>
+</publicationstmt>
+</filedesc>
+<profiledesc>
+<creation>Text rekeyed by Caroline Cubé from in-house paper finding aid, <date>February 2005</date>. Machine-readable finding aid derived from rekeyed finding aid, encoding added via Notetab Pro. Online finding aid edited by Josh Fiala. Date of source: <date>unknown</date>.</creation>
+<langusage>Description is in <language langcode="eng" scriptcode="latn">English.</language></langusage>
+<descrules>Finding aid prepared using <title>Describing Archives: a Content Standard</title></descrules>
+</profiledesc>
+</eadheader>
+<archdesc level="collection" id="archdesc-1.2">
+<did id="did-1.2.1">
+<head>Descriptive Summary</head>
+<unittitle label="Title">Joseph Wilson McCutchan Papers, </unittitle>
+<unitdate type="inclusive" normal="1946/1981">ca. 1946-1981</unitdate>
+<unitid label="Collection number" repositorycode="CLU-SC" countrycode="US">1684</unitid>
+<origination label="Creator"><persname role="subject" source="lcnaf">McCutchan, Joseph Wilson</persname></origination>
+<physdesc label="Extent"><extent>86 boxes (43 linear ft.)</extent></physdesc>
+<abstract label="Abstract">Joseph Wilson McCutchan (1917-1982) was a professor in the UCLA School of Engineering and Applied Science. He made contributions to the development of courses in design and thermodynamics, and gained prominence in area of saline water conversion. As head of the Saline Water Conversion Laboratory in 1960, he led a small pilot-plant group for the development of reverse osmosis (RO) using a UCLA-developed synthetic RO membrane and directed pilot-plant field tests toward the production of potable water from brackish water, sea water, and agricultural waste water. The collection consists of papers, reports, research, correspondence, and course work materials related to McCutchan's career at UCLA and as a researcher in reverse osmosis desalination.</abstract>
+<repository label="Repository">
+<corpname source="lcnaf">University of California, Los Angeles. Library.
+Department of Special Collections.</corpname>
+<address><addressline>Los Angeles, California 90095-1575</addressline></address>
+</repository>
+<physloc label="Physical location">Stored off-site at SRLF. Advance notice is required for access to the collection. Please contact the UCLA Library, Department of Special Collections Reference Desk for paging information.</physloc>
+</did>
+<descgrp type="admininfo" id="descgrp-1.2.2">
+<head>Administrative Information</head>
+<accessrestrict encodinganalog="506">
+<head>Restrictions on Access</head>
+<p>COLLECTION STORED OFF-SITE AT SRLF: Advance notice required for access.</p>
+</accessrestrict>
+<userestrict encodinganalog="540">
+<head>Restrictions on Use and Reproduction</head>
+<p>Property rights to the physical object belong to the UCLA Library,
+Department of Special Collections. Literary rights, including copyright,
+are retained by the creators and their heirs. It is the responsibility of
+the researcher to determine who holds the copyright and pursue the
+copyright owner or his or her heir for permission to publish where The UC
+Regents do not hold the copyright.</p>
+</userestrict>
+<acqinfo encodinganalog="541">
+<head>Provenance/Source of Acquisition</head>
+<p>Transferred by UCLA Water Resources Center Archives, 1991.</p>
+</acqinfo>
+<prefercite encodinganalog="544">
+<head>Preferred Citation</head>
+<p>[Identification of item], Joseph Wilson McCutchan Papers (Collection 1684). Department of Special Collections, Charles E. Young Research Library, UCLA.</p>
+</prefercite>
+<odd>
+<head>UCLA Catalog Record ID</head>
+<p> UCLA Catalog Record ID: <extref actuate="onrequest" show="new" href="http://catalog.library.ucla.edu/vwebv/holdingsInfo?bibId=2221368">2221368</extref></p>
+</odd>
+</descgrp>
+<bioghist encodinganalog="545" id="bioghist-1.2.3">
+<head>Biography</head>
+<p>McCutchan was born in Pawnee, Oklahoma, on December 24, 1917; BS in chemical engineering, University of Arkansas; MS in engineering, UCLA; appointed lecturer at UCLA in 1946 and remained there for the rest of his career; made contributions to the development of courses in design and thermodynamics; gained prominence in area of saline water conversion; as head of the Saline Water Conversion Laboratory in 1960, he led a small pilot-plant group for the development of reverse osmosis (RO) using a UCLA-developed synthetic RO membrane and directed pilot-plant field tests toward the production of potable water from brackish water, sea water, and agricultural waste water; spent sabbatical leaves in Washington, D.C. at the Office of Saline Water and Office of Water Research and Technology; consultant to U.S. Navy and Department of the Interior; died on October 15, 1982.</p>
+</bioghist>
+<scopecontent encodinganalog="520" id="scopecontent-1.2.4">
+<head>Scope and Content</head>
+<p>Collection consists of papers, reports, research, correspondence, and course work materials related to McCutchan's career as a professor in the UCLA School of Engineering and Applied Science and a researcher in reverse osmosis desalination. </p>
+</scopecontent>
+<controlaccess id="controlaccess-1.2.5">
+<head>Indexing Terms</head>
+<p>The following terms have been used to index the description of this collection in the library's online public access catalog.</p>
+<controlaccess>
+<head>Subjects</head>
+<persname role="subject" source="lcnaf" encodinganalog="600">McCutchan, Joseph Wilson--Archives.</persname>
+<corpname role="subject" source="lcnaf" encodinganalog="610">University of California, Los Angeles. School of Engineering and Applied Science--Faculty--Archives.</corpname>
+<subject source="lcsh" encodinganalog="650">Saline water conversion--Reverse osmosis process--Research.</subject>
+</controlaccess>
+</controlaccess>
+
+<dsc type="in-depth" id="dsc-1.2.6" score="1" C-ORDER="1" MAX-C-ORDER="76">
+<head>Container List</head>
+<c01 level="file" id="c01-1.2.6.2" score="1" C-ORDER="2">
+<did>
+<container type="box" label="Box ">1</container>
+<unittitle>McCutchan Report - membrane research.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.3" score="1" C-ORDER="3">
+<did>
+<container type="box" label="Box ">2</container>
+<unittitle>Membrane separation processes - Morro Bay.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.4" score="1" C-ORDER="4">
+<did>
+<container type="box" label="Box ">3</container>
+<unittitle>NARMCO - OWRT.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.5" score="1" C-ORDER="5">
+<did>
+<container type="box" label="Box ">4</container>
+<unittitle>OWRT - Peripheral canan.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.6" score="1" C-ORDER="6">
+<did>
+<container type="box" label="Box ">5</container>
+<unittitle>Permeability measurements - reverse osmosis.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.7" score="1" C-ORDER="7">
+<did>
+<container type="box" label="Box ">6</container>
+<unittitle>Reverse osmosis - Roswell test facility.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.8" score="1" C-ORDER="8">
+<did>
+<container type="box" label="Box ">7</container>
+<unittitle>Roswell test facility - solvent extraction.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.9" score="1" C-ORDER="9">
+<did>
+<container type="box" label="Box ">8</container>
+<unittitle>Solvents - UOP.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.10" score="1" C-ORDER="10">
+<did>
+<container type="box" label="Box ">9</container>
+<unittitle>Universal Water Corporation - Water Purification Systems Incorporated.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.11" score="1" C-ORDER="11">
+<did>
+<container type="box" label="Box ">10</container>
+<unittitle>Water desalination - W [files].</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.12" score="1" C-ORDER="12">
+<did>
+<container type="box" label="Box ">11</container>
+<unittitle>Notebooks, files A, B.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.13" score="1" C-ORDER="13">
+<did>
+<container type="box" label="Box ">12</container>
+<unittitle>Reverse osmosis.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.14" score="1" C-ORDER="14">
+<did>
+<container type="box" label="Box ">13</container>
+<unittitle>Reverse osmosis, files E, F, S.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.15" score="1" C-ORDER="15">
+<did>
+<container type="box" label="Boxes ">14-18, 20-25, 37-39</container>
+<unittitle>Files - various.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.16" score="1" C-ORDER="16">
+<did>
+<container type="box" label="Boxes ">19, 26-36, 40-46</container>
+<unittitle>Files</unittitle>
+</did>
+<c02 level="file" id="c02-1.2.6.16.2" score="1" C-ORDER="17">
+<did>
+<container type="box" label="Box ">19</container>
+<unittitle>S, W.</unittitle>
+</did>
+</c02>
+<c02 level="file" id="c02-1.2.6.16.3" score="1" C-ORDER="18">
+<did>
+<container type="box" label="Box ">26</container>
+<unittitle>- various, Chemisty 134C.</unittitle>
+</did>
+</c02>
+<c02 level="file" id="c02-1.2.6.16.4" score="1" C-ORDER="19">
+<did>
+<container type="box" label="Box ">27</container>
+<unittitle>Various, I - K.</unittitle>
+</did>
+</c02>
+<c02 level="file" id="c02-1.2.6.16.5" score="1" C-ORDER="20">
+<did>
+<container type="box" label="Box ">28</container>
+<unittitle>Various, L - M.</unittitle>
+</did>
+</c02>
+<c02 level="file" id="c02-1.2.6.16.6" score="1" C-ORDER="21">
+<did>
+<container type="box" label="Box ">29</container>
+<unittitle>M - P.</unittitle>
+</did>
+</c02>
+<c02 level="file" id="c02-1.2.6.16.7" score="1" C-ORDER="22">
+<did>
+<container type="box" label="Box ">30</container>
+<unittitle>P.</unittitle>
+</did>
+</c02>
+<c02 level="file" id="c02-1.2.6.16.8" score="1" C-ORDER="23">
+<did>
+<container type="box" label="Box ">31</container>
+<unittitle>P - S.</unittitle>
+</did>
+</c02>
+<c02 level="file" id="c02-1.2.6.16.9" score="1" C-ORDER="24">
+<did>
+<container type="box" label="Box ">32</container>
+<unittitle>O, S.</unittitle>
+</did>
+</c02>
+<c02 level="file" id="c02-1.2.6.16.10" score="1" C-ORDER="25">
+<did>
+<container type="box" label="Box ">33</container>
+<unittitle>V, W, Z.</unittitle>
+</did>
+</c02>
+<c02 level="file" id="c02-1.2.6.16.11" score="1" C-ORDER="26">
+<did>
+<container type="box" label="Box ">34</container>
+<unittitle>S.</unittitle>
+</did>
+</c02>
+<c02 level="file" id="c02-1.2.6.16.12" score="1" C-ORDER="27">
+<did>
+<container type="box" label="Box ">35</container>
+<unittitle>S, T.</unittitle>
+</did>
+</c02>
+<c02 level="file" id="c02-1.2.6.16.13" score="1" C-ORDER="28">
+<did>
+<container type="box" label="Box ">36</container>
+<unittitle>Various, U - W, Coalinga.</unittitle>
+</did>
+</c02>
+<c02 level="file" id="c02-1.2.6.16.14" score="1" C-ORDER="29">
+<did>
+<container type="box" label="Box ">40</container>
+<unittitle>Various, Clemson 1977, D.</unittitle>
+</did>
+</c02>
+<c02 level="file" id="c02-1.2.6.16.15" score="1" C-ORDER="30">
+<did>
+<container type="box" label="Box ">41</container>
+<unittitle>C, D.</unittitle>
+</did>
+</c02>
+<c02 level="file" id="c02-1.2.6.16.16" score="1" C-ORDER="31">
+<did>
+<container type="box" label="Box ">42</container>
+<unittitle>C - F.</unittitle>
+</did>
+</c02>
+<c02 level="file" id="c02-1.2.6.16.17" score="1" C-ORDER="32">
+<did>
+<container type="box" label="Box ">43</container>
+<unittitle>F.</unittitle>
+</did>
+</c02>
+<c02 level="file" id="c02-1.2.6.16.18" score="1" C-ORDER="33">
+<did>
+<container type="box" label="Box ">44</container>
+<unittitle>G.</unittitle>
+</did>
+</c02>
+<c02 level="file" id="c02-1.2.6.16.19" score="1" C-ORDER="34">
+<did>
+<container type="box" label="Box ">45</container>
+<unittitle>H - K.</unittitle>
+</did>
+</c02>
+<c02 level="file" id="c02-1.2.6.16.20" score="1" C-ORDER="35">
+<did>
+<container type="box" label="Box ">46</container>
+<unittitle>K - M.</unittitle>
+</did>
+</c02>
+</c01>
+<c01 level="file" id="c01-1.2.6.17" score="1" C-ORDER="36">
+<did>
+<container type="box" label="Box ">47</container>
+<unittitle>Reports, saline water research, Engineering 104D, student papers.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.18" score="1" C-ORDER="37">
+<did>
+<container type="box" label="Box ">48</container>
+<unittitle>Saline water reports, annual summary 1975-76, distribution lists, McCutchan files 1972-74.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.19" score="1" C-ORDER="38">
+<did>
+<container type="box" label="Box ">49</container>
+<unittitle>Reports - student &amp; other, Loeb files.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.20" score="1" C-ORDER="39">
+<did>
+<container type="box" label="Box ">50</container>
+<unittitle>Loeb files, contracts &amp; grants proposals, membrane files, desalination.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.21" score="1" C-ORDER="40">
+<did>
+<container type="box" label="Box ">51</container>
+<unittitle>Membrane files, osmosis distillation.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.22" score="1" C-ORDER="41">
+<did>
+<container type="box" label="Box ">52</container>
+<unittitle>Desalination files, Loeb - McCutchan - John.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.23" score="1" C-ORDER="42">
+<did>
+<container type="box" label="Box ">53</container>
+<unittitle>McCutchan - Nobe Files.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.24" score="1" C-ORDER="43">
+<did>
+<container type="box" label="Box ">54</container>
+<unittitle>McCutchan.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.25" score="1" C-ORDER="44">
+<did>
+<container type="box" label="Box ">55</container>
+<unittitle>Files M - P, concentration &amp; polarization.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.26" score="1" C-ORDER="45">
+<did>
+<container type="box" label="Box ">56</container>
+<unittitle>Concentration &amp; polarization, files S, T.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.27" score="1" C-ORDER="46">
+<did>
+<container type="box" label="Box ">57</container>
+<unittitle>Graduate course work.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.28" score="1" C-ORDER="47">
+<did>
+<container type="box" label="Box ">58</container>
+<unittitle>Graduate course work, research files.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.29" score="1" C-ORDER="48">
+<did>
+<container type="box" label="Box ">59</container>
+<unittitle>Engineering 284D, research files, articles.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.30" score="1" C-ORDER="49">
+<did>
+<container type="box" label="Box ">60</container>
+<unittitle>Subject research files, Engineering 284D.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.31" score="1" C-ORDER="50">
+<did>
+<container type="box" label="Box ">61</container>
+<unittitle>Final exams files, freezing subject files, reprints, notes.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.32" score="1" C-ORDER="51">
+<did>
+<container type="box" label="Box ">62</container>
+<unittitle>Engineering 284D, desalination.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.33" score="1" C-ORDER="52">
+<did>
+<container type="box" label="Boxes ">63-69</container>
+<unittitle>Files</unittitle>
+</did>
+<c02 level="file" id="c02-1.2.6.33.2" score="1" C-ORDER="53">
+<did>
+<container type="box" label="Box ">63</container>
+<unittitle>A, B.</unittitle>
+</did>
+</c02>
+<c02 level="file" id="c02-1.2.6.33.3" score="1" C-ORDER="54">
+<did>
+<container type="box" label="Box ">64</container>
+<unittitle>B, C.</unittitle>
+</did>
+</c02>
+<c02 level="file" id="c02-1.2.6.33.4" score="1" C-ORDER="55">
+<did>
+<container type="box" label="Box ">65</container>
+<unittitle>C, D.</unittitle>
+</did>
+</c02>
+<c02 level="file" id="c02-1.2.6.33.5" score="1" C-ORDER="56">
+<did>
+<container type="box" label="Box ">66</container>
+<unittitle>D, F.</unittitle>
+</did>
+</c02>
+<c02 level="file" id="c02-1.2.6.33.6" score="1" C-ORDER="57">
+<did>
+<container type="box" label="Box ">67</container>
+<unittitle>F, E.</unittitle>
+</did>
+</c02>
+<c02 level="file" id="c02-1.2.6.33.7" score="1" C-ORDER="58">
+<did>
+<container type="box" label="Box ">68</container>
+<unittitle>E, G, H.</unittitle>
+</did>
+</c02>
+<c02 level="file" id="c02-1.2.6.33.8" score="1" C-ORDER="59">
+<did>
+<container type="box" label="Box ">69</container>
+<unittitle>H, I.</unittitle>
+</did>
+</c02>
+</c01>
+<c01 level="file" id="c01-1.2.6.34" score="1" C-ORDER="60">
+<did>
+<container type="box" label="Box ">70</container>
+<unittitle>Reverse osmosis, desalination.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.35" score="1" C-ORDER="61">
+<did>
+<container type="box" label="Box ">71</container>
+<unittitle>Desalination, irrigation.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.36" score="1" C-ORDER="62">
+<did>
+<container type="box" label="Box ">72</container>
+<unittitle>Desalination, waste water.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.37" score="1" C-ORDER="63">
+<did>
+<container type="box" label="Box ">73</container>
+<unittitle>Waste water, Yuma Plant, reviews 1973-74, publications list.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.38" score="1" C-ORDER="64">
+<did>
+<container type="box" label="Box ">74</container>
+<unittitle>Reports.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.39" score="1" C-ORDER="65">
+<did>
+<container type="box" label="Box ">75</container>
+<unittitle>Sea water, Engineering 106A, reports.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.40" score="1" C-ORDER="66">
+<did>
+<container type="box" label="Box ">76</container>
+<unittitle>Sea water.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.41" score="1" C-ORDER="67">
+<did>
+<container type="box" label="Box ">77</container>
+<unittitle>Respiratory heat exchange, reports.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.42" score="1" C-ORDER="68">
+<did>
+<container type="box" label="Box ">78</container>
+<unittitle>Reports, Hessler material, saline abstracts.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.43" score="1" C-ORDER="69">
+<did>
+<container type="box" label="Box ">79</container>
+<unittitle>Desalination, heat tolerance in aircraft.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.44" score="1" C-ORDER="70">
+<did>
+<container type="box" label="Box ">80</container>
+<unittitle>Desalination, subject files, reprints.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.45" score="1" C-ORDER="71">
+<did>
+<container type="box" label="Box ">82</container>
+<unittitle>Sea water conversion, distillation.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.46" score="1" C-ORDER="72">
+<did>
+<container type="box" label="Box ">82</container>
+<unittitle>Water factory, Coalinga, bibliography, water pollution conference.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.47" score="1" C-ORDER="73">
+<did>
+<container type="box" label="Box ">83</container>
+<unittitle>Correspondence, notebooks, files 1969.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.48" score="1" C-ORDER="74">
+<did>
+<container type="box" label="Box ">84</container>
+<unittitle>Files 1968, Patents, Loeb, Dimplex insulation.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.49" score="1" C-ORDER="75">
+<did>
+<container type="box" label="Box ">85</container>
+<unittitle>Legal files, slides, film, photos, negs.</unittitle>
+</did>
+</c01>
+<c01 level="file" id="c01-1.2.6.50" score="1" C-ORDER="76">
+<did>
+<container type="box" label="Box ">86</container>
+<unittitle>Reliability tests.</unittitle>
+</did>
+</c01>
+</dsc>
+<relatedmaterial id="relatedmaterial-1.2.7">
+<head>Related Material</head>
+<p>Collection of Material about Irrigation and Soil Science (Collection 1679). Available at Department of Special Collections, UCLA.</p>
+</relatedmaterial>
+</archdesc>
+</ead>
