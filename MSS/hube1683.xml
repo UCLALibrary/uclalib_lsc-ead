@@ -1,345 +1,54 @@
-<?xml version='1.0' encoding='utf-8'?>
-<ead>
-<eadheader repositoryencoding="iso15511" countryencoding="iso3166-1" dateencoding="iso8601" scriptencoding="iso15924" audience="internal" langencoding="iso639-2b" findaidstatus="edited-full-draft">
-<eadid xmlns:cdlpath="http://www.cdlib.org/path/" countrycode="US" mainagencycode="CLU-SC" identifier="ark:/13030/kt7s20234n" cdlpath:parent="ark:/13030/tf129008pn" cdlpath:grandparent="ark:/13030/tf8z09p95s">PUBLIC "-//University of California, Los
-Angeles::Library::Dept. of Special Collections//TEXT
-(US::CLU-SC::1683::Martin R. Huberty Papers)//EN" "hube1683.xml"
-</eadid><filedesc><titlestmt>
-<titleproper>Finding Aid for the Martin R. Huberty Papers, ca. 1925-1960</titleproper>
-<titleproper type="filing">Huberty (Martin R.) Papers</titleproper>
-<author>Processed by Manuscripts Division staff; machine-readable finding aid created by Caroline Cubé and edited by Josh Fiala.</author>
-</titlestmt>
-<publicationstmt>
-<publisher>UCLA Library, Department of Special Collections</publisher>
-<address>
-  <addressline>Manuscripts Division</addressline>
-  <addressline>Room A1713, Charles E. Young Research Library</addressline>
-  <addressline>Box 951575</addressline>
-  <addressline>Los Angeles, CA 90095-1575</addressline>
-  <addressline>Email: spec-coll@library.ucla.edu</addressline>
-  <addressline>URL: http://www.library.ucla.edu/libraries/special/scweb/</addressline>
-</address>
-<date calendar="gregorian" era="ce">© 2005</date>
-<p>The Regents of the University of California. All rights reserved.</p>
-</publicationstmt>
-</filedesc>
-<profiledesc>
-<creation>Text rekeyed by Caroline Cubé from in-house paper finding aid, <date>April 2005</date>. Machine-readable finding aid derived from rekeyed finding aid, encoding added via Notetab Pro. Online finding aid edited by Josh Fiala. Date of source: <date>November 1991</date>.</creation>
-<langusage>Description is in <language langcode="eng" scriptcode="latn">English.</language></langusage>
-<descrules>Finding aid prepared using <title>Describing Archives: a Content Standard</title></descrules>
-</profiledesc>
-</eadheader>
-<archdesc level="collection" id="archdesc-1.2">
-<did id="did-1.2.1">
-<head>Descriptive Summary</head>
-<unittitle label="Title">Martin R. Huberty Papers, </unittitle>
-<unitdate type="inclusive" normal="1925/1960">ca. 1925-1960</unitdate>
-<unitid label="Collection number" repositorycode="CLU-SC" countrycode="US">1683</unitid>
-<origination label="Creator"><persname role="subject" source="lcnaf">Huberty, Martin R. (Martin Richard), b. 1894</persname></origination>
-<physdesc label="Extent">
-<extent>14 boxes (7 linear ft.)</extent>
-<extent>30 cartons (30 linear ft.)</extent>
-<extent>2 oversize boxes</extent></physdesc>
-<abstract label="Abstract">Martin R. Huberty (1894-1960) joined the staff of the Irrigation Division, College of Agriculture, Davis and Berkeley (1921), transferred to Riverside (1936), and to Los Angeles (1939) where held various positions including professor of irrigation engineering, chairman of the Department of irrigation and soil science, and acting dean of agriculture. He also served as director of the University of California's system-wide Water Resources Center (1957-60), helped establish the Water Resources Archives on the Berkeley campus, served in Rome as Senior Irrigation and Drainage Officer for the Food and Agriculture Organization (FAO) of the UN, and was a consultant to the UC Bureau of Reclamation, the Federal Emergency Relief Administration, the U.S. Geological Survey, the U.S. Bureau of Land Management, and the Federal Interagency Advisory Committee on Soils, Water and Fertilizer Research. The collection consists of teaching, research and committee materials, publications by Huberty and others, correspondence, notes, and photographs.</abstract>
-<repository label="Repository">
-<corpname source="lcnaf">University of California, Los Angeles. Library.
-Department of Special Collections.</corpname>
-<address>
-<addressline>Los Angeles, California 90095-1575</addressline>
-</address>
-</repository>
-<physloc label="Physical location">Stored off-site at SRLF. Advance notice is required for access to the collection. Please contact the UCLA Library, Department of Special Collections Reference Desk for paging information.</physloc>
-</did>
-<descgrp type="admininfo" id="descgrp-1.2.2">
-<head>Administrative Information</head>
-<accessrestrict encodinganalog="506">
-<head>Restrictions on Access</head>
-<p>PARTIALLY PROCESSED COLLECTION UNAVAILABLE FOR USE: Inquiries regarding these materials should be directed, in writing, to the Manuscripts Librarian, UCLA Department of Special Collections. </p>
-<p>COLLECTION STORED OFF-SITE AT SRLF: Advance notice required for access.</p>
-</accessrestrict>
-<userestrict encodinganalog="540">
-<head>Restrictions on Use and Reproduction</head>
-<p>Property rights to the physical object belong to the UCLA Library,
-Department of Special Collections. Literary rights, including copyright,
-are retained by the creators and their heirs. It is the responsibility of
-the researcher to determine who holds the copyright and pursue the
-copyright owner or his or her heir for permission to publish where The UC
-Regents do not hold the copyright.</p>
-</userestrict>
-<prefercite encodinganalog="544">
-<head>Preferred Citation</head>
-<p>[Identification of item], Martin R. Huberty Papers (Collection 1683). Department of Special Collections, Charles E. Young Research Library, UCLA.</p>
-</prefercite>
-<odd>
-<head>UCLA Catalog Record ID</head>
-<p> UCLA Catalog Record ID: <extref actuate="onrequest" show="new" href="http://catalog.library.ucla.edu/vwebv/holdingsInfo?bibId=4233179">4233179</extref></p>
-</odd>
-</descgrp>
-<bioghist encodinganalog="545" id="bioghist-1.2.3">
-<head>Biography</head>
-<p>Huberty was born on May 16, 1894 in San Andreas, California; BS in agriculture, UC Berkeley, 1920; professional degree of engineer, Stanford University, 1934; joined the staff of the Irrigation Division, College of Agriculture, Davis and Berkeley, 1921; transferred to Riverside in 1936 and to Los Angeles in 1939; was variously professor of irrigation engineering, chairman of the Department of irrigation and soil science, and acting dean of agriculture, UCLA; director of University of California system-wide Water Resources Center (1957-60), coordinating all water research within the University, including sea water reclamation, and helped establish the Water Resources Archives on the Berkeley campus; served in Rome as Senior Irrigation and Drainage Officer for the Food and Agriculture Organization (FAO) of the UN; was consultant to the UC Bureau of Reclamation, the Federal Emergency Relief Administration, the U.S. Geological Survey, the U.S. Bureau of Land Management, and the Federal Interagency Advisory Committee on Soils, Water and Fertilizer Research; wrote some 90 technical papers, and was senior editor and principal contributor of <title>Natural resources</title> (1959); he died on December 12, 1960. </p>
-</bioghist>
-<scopecontent encodinganalog="520" id="scopecontent-1.2.4">
-<head>Scope and Content</head>
-<p>Collection consists of teaching, research and committee materials, publications by Huberty and others, correspondence, notes, and photographs. </p>
-</scopecontent>
-<controlaccess id="controlaccess-1.2.5">
-<head>Indexing Terms</head>
-<p>The following terms have been used to index the description of this collection in the library's online public access catalog.</p>
-<controlaccess>
-<head>Subjects</head>
-<persname role="subject" source="lcnaf" encodinganalog="600">Huberty, Martin R. (Martin Richard), b. 1894--Archives. </persname>
-<corpname role="subject" source="lcnaf" encodinganalog="610">University of California, Los Angeles. Department of Irrigation and Soil Science--Faculty--Archival resources.</corpname>
-<corpname role="subject" source="lcnaf" encodinganalog="610">University of California (System). Water Resources Center--Officials and employees--Archival resources.</corpname>
-<occupation source="lcsh" encodinganalog="650">Irrigation engineers--California--Archival resources.</occupation>
-</controlaccess>
-</controlaccess>
-
-<dsc type="in-depth" id="dsc-1.2.6" score="1" C-ORDER="1" MAX-C-ORDER="41">
-<head>Container List</head>
-<c01 level="file" id="c01-1.2.6.2" score="1" C-ORDER="2">
-<did>
-<container type="box" label="Boxes ">2-3, 8, 22</container>
-<unittitle>Committees</unittitle>
-</did>
-<c02 level="file" id="c02-1.2.6.2.2" score="1" C-ORDER="3">
-<did>
-<container type="box" label="Box ">1</container>
-<unittitle>Committees, A - Z.</unittitle>
-</did>
-</c02>
-</c01>
-<c01 level="file" id="c01-1.2.6.3" score="1" C-ORDER="4">
-<did>
-<container type="box" label="Box ">3</container>
-<unittitle>Reports.</unittitle>
-</did>
-</c01>
-<c01 level="file" id="c01-1.2.6.4" score="1" C-ORDER="5">
-<did>
-<container type="box" label="Boxes ">21, 27</container>
-<unittitle>Publications.</unittitle>
-</did>
-<c02 level="file" id="c02-1.2.6.4.2" score="1" C-ORDER="6">
-<did>
-<container type="box" label="Boxes ">4-6, 19</container>
-<unittitle>MRH publications.</unittitle>
-</did>
-</c02>
-<c02 level="file" id="c02-1.2.6.4.3" score="1" C-ORDER="7">
-<did>
-<container type="box" label="Box ">23</container>
-<unittitle>Various publications and materials sent to Huberty, including Lowerdermilk [?].</unittitle>
-</did>
-</c02>
-</c01>
-<c01 level="file" id="c01-1.2.6.5" score="1" C-ORDER="8">
-<did>
-<container type="box" label="Boxes ">7, 26, 31-32</container>
-<unittitle>Miscellaneous.</unittitle>
-</did>
-</c01>
-<c01 level="file" id="c01-1.2.6.6" score="1" C-ORDER="9">
-<did>
-<container type="box" label="Boxes ">9-10, 19, 24-25, 28</container>
-<unittitle>Teaching.</unittitle>
-</did>
-</c01>
-<c01 level="file" id="c01-1.2.6.7" score="1" C-ORDER="10">
-<did>
-<container type="box" label="Boxes ">11, 18</container>
-<unittitle>Data reports.</unittitle>
-</did>
-</c01>
-<c01 level="file" id="c01-1.2.6.8" score="1" C-ORDER="11">
-<did>
-<container type="box" label="Boxes ">11, 18, 29</container>
-<unittitle>Various projects.</unittitle>
-</did>
-</c01>
-<c01 level="file" id="c01-1.2.6.9" score="1" C-ORDER="12">
-<did>
-<container type="box" label="Box ">11</container>
-<unittitle>Riverside citrus experiment stat. files.</unittitle>
-</did>
-</c01>
-<c01 level="file" id="c01-1.2.6.10" score="1" C-ORDER="13">
-<did>
-<container type="box" label="Box ">12</container>
-<unittitle>Department of Agriculture files.</unittitle>
-</did>
-<c02 level="file" id="c02-1.2.6.10.2" score="1" C-ORDER="14">
-<did>
-<container type="box" label="Box ">17</container>
-<unittitle>UCLA Department of Agriculture.</unittitle>
-</did>
-</c02>
-</c01>
-<c01 level="file" id="c01-1.2.6.11" score="1" C-ORDER="15">
-<did>
-<container type="box" label="Box ">13</container>
-<unittitle>Books.</unittitle>
-</did>
-</c01>
-<c01 level="file" id="c01-1.2.6.12" score="1" C-ORDER="16">
-<did>
-<container type="box" label="Box ">13</container>
-<unittitle>Central Valley project studies (crop irrigation).</unittitle>
-</did>
-</c01>
-<c01 level="file" id="c01-1.2.6.13" score="1" C-ORDER="17">
-<did>
-<container type="box" label="Boxes ">13, 33-37, 39-42, 44</container>
-<unittitle>Correspondence  </unittitle>
-</did>
-<c02 level="file" id="c02-1.2.6.13.2" score="1" C-ORDER="18">
-<did>
-<container type="box" label="Box ">14</container>
-<unittitle>Various and Sacramento Valley correspondence.</unittitle>
-</did>
-</c02>
-</c01>
-<c01 level="file" id="c01-1.2.6.14" score="1" C-ORDER="19">
-<did>
-<container type="box" label="Box ">13</container>
-<unittitle>1942 reports USDA.</unittitle>
-</did>
-</c01>
-<c01 level="file" id="c01-1.2.6.15" score="1" C-ORDER="20">
-<did>
-<container type="box" label="Box ">13</container>
-<unittitle>Bureau of Reclamation.</unittitle>
-</did>
-</c01>
-<c01 level="file" id="c01-1.2.6.16" score="1" C-ORDER="21">
-<did>
-<container type="box" label="Box ">14</container>
-<unittitle>CVPS material</unittitle>
-<unitdate type="inclusive" normal="1943/1944">1943-1944</unitdate>
-</did>
-</c01>
-<c01 level="file" id="c01-1.2.6.17" score="1" C-ORDER="22">
-<did>
-<container type="box" label="Box ">14</container>
-<unittitle>Yuma Mesa predevelopment committee (Gila Project).</unittitle>
-<unitdate type="inclusive" normal="1943"> 1943</unitdate>
-</did>
-</c01>
-<c01 level="file" id="c01-1.2.6.18" score="1" C-ORDER="23">
-<did>
-<container type="box" label="Boxes ">14, 31-32, 38, 46</container>
-<unittitle>Photographs.</unittitle>
-</did>
-<c02 level="file" id="c02-1.2.6.18.2" score="1" C-ORDER="24">
-<did>
-<container type="box" label="Box ">45</container>
-<unittitle>Photographs by Huberty.</unittitle>
-</did>
-</c02>
-<c02 level="file" id="c02-1.2.6.18.3" score="1" C-ORDER="25">
-<did>
-<container type="box" label="Box ">45</container>
-<unittitle>Framed photograph of Huberty.</unittitle>
-</did>
-</c02>
-</c01>
-<c01 level="file" id="c01-1.2.6.19" score="1" C-ORDER="26">
-<did>
-<container type="box" label="Box ">15</container>
-<unittitle>Antelope Valley projects.</unittitle>
-</did>
-</c01>
-<c01 level="file" id="c01-1.2.6.20" score="1" C-ORDER="27">
-<did>
-<container type="box" label="Box ">15</container>
-<unittitle>Coachella irrigation (including Sam Haits material?).</unittitle>
-</did>
-</c01>
-<c01 level="file" id="c01-1.2.6.21" score="1" C-ORDER="28">
-<did>
-<container type="box" label="Boxes ">16, 21, 32-37, 39-42, 44</container>
-<unittitle>Research files, research material, and research notes.</unittitle>
-</did>
-</c01>
-<c01 level="file" id="c01-1.2.6.22" score="1" C-ORDER="29">
-<did>
-<container type="box" label="Box ">20</container>
-<unittitle>Material / book "Natural Resources" by Huberty, Flack.</unittitle>
-</did>
-</c01>
-<c01 level="file" id="c01-1.2.6.23" score="1" C-ORDER="30">
-<did>
-<container type="box" label="Box ">29</container>
-<unittitle>Riverside citrus experimental station files.</unittitle>
-</did>
-</c01>
-<c01 level="file" id="c01-1.2.6.24" score="1" C-ORDER="31">
-<did>
-<container type="box" label="Box ">29</container>
-<unittitle>Irrigation.</unittitle>
-</did>
-<c02 level="file" id="c02-1.2.6.24.2" score="1" C-ORDER="32">
-<did>
-<container type="box" label="Box ">33</container>
-<unittitle>Irrigation notes.</unittitle>
-</did>
-</c02>
-</c01>
-<c01 level="file" id="c01-1.2.6.25" score="1" C-ORDER="33">
-<did>
-<container type="box" label="Box ">33</container>
-<unittitle>Sacramento Valley.</unittitle>
-</did>
-</c01>
-<c01 level="file" id="c01-1.2.6.26" score="1" C-ORDER="34">
-<did>
-<container type="box" label="Boxes ">34-37</container>
-<unittitle>Agriculture notes.</unittitle>
-</did>
-</c01>
-<c01 level="file" id="c01-1.2.6.27" score="1" C-ORDER="35">
-<did>
-<container type="box" label="Boxes ">34-37, 39-42, 44</container>
-<unittitle>Reprints.</unittitle>
-</did>
-</c01>
-<c01 level="file" id="c01-1.2.6.28" score="1" C-ORDER="36">
-<did>
-<container type="box" label="Box ">38</container>
-<unittitle>Card index.</unittitle>
-</did>
-</c01>
-<c01 level="file" id="c01-1.2.6.29" score="1" C-ORDER="37">
-<did>
-<container type="box" label="Box ">43</container>
-<unittitle>Flood pictures.</unittitle>
-<unitdate type="inclusive" normal="1936"> 1936</unitdate>
-</did>
-</c01>
-<c01 level="file" id="c01-1.2.6.30" score="1" C-ORDER="38">
-<did>
-<container type="box" label="Box ">45</container>
-<unittitle>Cost of water data.</unittitle>
-</did>
-</c01>
-<c01 level="file" id="c01-1.2.6.31" score="1" C-ORDER="39">
-<did>
-<container type="box" label="Box ">45</container>
-<unittitle>Holograph notes by Huberty.</unittitle>
-</did>
-</c01>
-<c01 level="file" id="c01-1.2.6.32" score="1" C-ORDER="40">
-<did>
-<container type="box" label="Box ">46</container>
-<unittitle>Huberty's personal Colorado River data.</unittitle>
-</did>
-</c01>
-<c01 level="file" id="c01-1.2.6.33" score="1" C-ORDER="41">
-<did>
-<container type="box" label="Box ">46</container>
-<unittitle>Negatives.</unittitle>
-</did>
-</c01>
-</dsc>
+<?xml version="1.0" encoding="utf-8"?>
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:isbn:1-931666-22-9 https://www.loc.gov/ead/ead.xsd"><eadheader countryencoding="iso3166-1" dateencoding="iso8601" findaidstatus="completed" langencoding="iso639-2b" repositoryencoding="iso15511"><eadid countrycode="US" mainagencycode="US-CLU-SC" url="https://oac.cdlib.org/findaid/ark:/13030/kt7s20234n/">hube1683.xml</eadid><filedesc><titlestmt><titleproper type="filing">Huberty (Martin R.) papers</titleproper><titleproper>Finding Aid for the Martin R. Huberty papers <num>LSC.1683</num></titleproper><author>Finding aid prepared by Manuscripts Division staff; machine-readable finding aid created by Caroline Cubé and edited by Josh Fiala.</author></titlestmt><publicationstmt><publisher>UCLA Library Special Collections</publisher><p><date>Online finding aid last updated 2026 December 10.</date></p><address><addressline>Room A1713, Charles E. Young Research Library</addressline><addressline>Box 951575</addressline><addressline>Los Angeles, CA 90095-1575</addressline><addressline>Business Number: 310-825-4988</addressline><addressline>Fax Number: 310-206-1864</addressline><addressline>AskLSC@library.ucla.edu</addressline><addressline>URL: <extptr xlink:href="https://www.library.ucla.edu/visit/locations/library-special-collections/" xlink:show="new" xlink:title="https://www.library.ucla.edu/visit/locations/library-special-collections/" xlink:type="simple"/></addressline></address><p>Finding aid description and metadata in this record are licensed under a Creative Commons Public Domain Designation (CC0 1.0 Universal). See <extref xlink:actuate="onRequest" xlink:show="new" xlink:href="https://n2t.net/ark:/21198/r2q81b7n">LSC's Metadata Rights Statement</extref> for more information.</p></publicationstmt></filedesc><profiledesc><creation>This finding aid was produced using ArchivesSpace on <date>2026-12-10 14:09:39 -0800</date>.</creation><langusage>Finding aid is in English.</langusage><descrules>Describing Archives: A Content Standard</descrules></profiledesc></eadheader><archdesc level="collection">
+  <did>
+    <repository>
+      <corpname>UCLA Library Special Collections</corpname>
+    </repository>
+    <unittitle>Martin R. Huberty papers</unittitle>
+    <origination label="Creator">
+      <persname rules="aacr" source="naf">Huberty, Martin R. (Martin Richard)</persname>
+    </origination>
+    <unitid>LSC.1683</unitid>
+    <physdesc altrender="part">
+      <extent altrender="materialtype spaceoccupied">7 linear feet</extent>
+      <extent altrender="carrier">(14 boxes)</extent>
+    </physdesc>
+    <physdesc altrender="part">
+      <extent altrender="materialtype spaceoccupied">30 linear feet</extent>
+      <extent altrender="carrier">(30 cartons)</extent>
+    </physdesc>
+    <physdesc altrender="part">
+      <extent altrender="materialtype spaceoccupied">2 oversize boxes</extent>
+    </physdesc>
+    <unitdate datechar="creation" normal="1925/1960" type="inclusive">circa 1925-1960</unitdate>
+    <abstract id="aspace_3053c6e8ebc6628f05d9a990a0a32cf2" label="Abstract">Martin R. Huberty (1894-1960) joined the staff of the Irrigation Division, College of Agriculture, Davis and Berkeley (1921), transferred to Riverside (1936), and to Los Angeles (1939) where held various positions including professor of irrigation engineering, chairman of the Department of irrigation and soil science, and acting dean of agriculture. He also served as director of the University of California's system-wide Water Resources Center (1957-60), helped establish the Water Resources Archives on the Berkeley campus, served in Rome as Senior Irrigation and Drainage Officer for the Food and Agriculture Organization (FAO) of the UN, and was a consultant to the UC Bureau of Reclamation, the Federal Emergency Relief Administration, the U.S. Geological Survey, the U.S. Bureau of Land Management, and the Federal Interagency Advisory Committee on Soils, Water and Fertilizer Research. The collection consists of teaching, research and committee materials, publications by Huberty and others, correspondence, notes, and photographs.</abstract>
+    <physloc id="aspace_acfce6ffa181521a48030acad0a13d67" label="Physical location">Stored off-site. All requests to access special collections material must be made in advance using the request button located on this page.</physloc>
+    <langmaterial id="aspace_7cb9f8236ab2487d9c5769f685a134e6">Materials are in English.</langmaterial>
+  </did>
+  <accessrestrict id="aspace_1cb9fb90e0f6042c01ebf59b7f2bf319">
+    <head>Restrictions on Access</head>
+<p>Portions of collection unprocessed. Some material is unavailable for access. Please contact Special Collections reference (AskLSC@library.ucla.edu) for more information.</p>  </accessrestrict>
+  <userestrict id="aspace_bdaf6a6f751ac073105dac4a66c33a0c">
+    <head>Restrictions on Use and Reproduction</head>
+<p>Property rights to the objects belong to UCLA Library Special Collections. All other rights, including copyright, are retained by the creators and their heirs. It is the responsibility of the researcher to determine who holds the copyright and pursue the copyright owner or his or her heir for permission to publish where The UC Regents do not hold the copyright.</p>  </userestrict>
+  <prefercite id="aspace_fc71a66b6b3038532b5f22f83ad967c2">
+    <head>Preferred Citation</head>
+<p>[Identification of item], Martin R. Huberty papers (Collection 1683). UCLA Library Special Collections, Charles E. Young Research Library, University of California, Los Angeles.</p>  </prefercite>
+  <odd id="aspace_f8394263ab9e7e7def14b2dd3299b571">
+    <head>UCLA Catalog Record ID</head>
+<p>UCLA Catalog Record ID: <extref xlink:actuate="onRequest" xlink:show="new" xlink:href="https://search.library.ucla.edu/permalink/01UCS_LAL/trta7g/alma9942331793606533">9942331793606533</extref></p><p>We are committed to providing ethical, inclusive, and anti-racist description of the materials we steward, and to remediating existing description of our materials that contains language that may be offensive or cause harm. We invite you to submit feedback about how our collections are described, and how they could be described more accurately, by filling out the form located on our website: <extref xlink:actuate="onRequest" xlink:show="new" xlink:href="https://n2t.net/ark:/21198/r2zs2tnj">Report Problematic Content and Description in UCLA Library Collections and Archives.</extref></p>  </odd>
+  <bioghist id="aspace_45698bf7db1ad3edafbe14ca1282b9ef">
+    <head>Biography</head>
+<p>Huberty was born on May 16, 1894 in San Andreas, California; BS in agriculture, UC Berkeley, 1920; professional degree of engineer, Stanford University, 1934; joined the staff of the Irrigation Division, College of Agriculture, Davis and Berkeley, 1921; transferred to Riverside in 1936 and to Los Angeles in 1939; was variously professor of irrigation engineering, chairman of the Department of irrigation and soil science, and acting dean of agriculture, UCLA; director of University of California system-wide Water Resources Center (1957-1960), coordinating all water research within the University, including sea water reclamation, and helped establish the Water Resources Archives on the Berkeley campus; served in Rome as Senior Irrigation and Drainage Officer for the Food and Agriculture Organization (FAO) of the UN; was consultant to the UC Bureau of Reclamation, the Federal Emergency Relief Administration, the U.S. Geological Survey, the U.S. Bureau of Land Management, and the Federal Interagency Advisory Committee on Soils, Water and Fertilizer Research; wrote some 90 technical papers, and was senior editor and principal contributor of <title>Natural resources</title> (1959); he died on December 12, 1960.</p>  </bioghist>
+  <scopecontent id="aspace_777ec5ef108b3b266d9e2d279a0c86ff">
+    <head>Scope and Content</head>
+<p>Collection consists of teaching, research and committee materials, publications by Huberty and others, correspondence, notes, and photographs.</p>  </scopecontent>
+  <controlaccess>
+    <occupation source="lcsh">Irrigation engineers -- California -- Archives.</occupation>
+    <corpname rules="rda" source="local">University of California (System). Water Resources Center--Officials and employees -- Archives</corpname>
+    <corpname rules="rda" source="local">University of California, Los Angeles. Department of Irrigation and Soil Science--Faculty -- Archives</corpname>
+    <persname source="naf">Huberty, Martin R. (Martin Richard), 1894- --Archives.</persname>
+  </controlaccess>
+  <dsc><c01 id="aspace_ref9_b55" level="file"><did><unittitle>Committees</unittitle><container altrender="record carton, SLF equiv" id="aspace_e5901776d77c302a1f4b67d587c4fe6b" label="Mixed Materials [F0000973529]" type="box">2</container><container altrender="record carton, SLF equiv" id="aspace_669714e10d4ebb1f7d1f3360720d708e" label="Mixed Materials [F0000973792]" type="box">3</container><container altrender="record carton, SLF equiv" id="aspace_7a0dfc433db54b02e289a503f58b5bd7" label="Mixed Materials [F0000973867]" type="box">8</container><container altrender="record carton, SLF equiv" id="aspace_6025cf09dbf55bcbc671019b1ce689b8" label="Mixed Materials [F0000974378]" type="box">22</container></did><c02 id="aspace_ref10_zs0" level="file"><did><unittitle>Committees, A - Z.</unittitle><container altrender="record carton, SLF equiv" id="aspace_0e839d8abc5d32bd402c4c0236a2e8d7" label="Mixed Materials [F0000973511]" type="box">1</container></did></c02></c01><c01 id="aspace_ref11_s6n" level="file"><did><unittitle>Reports.</unittitle><container altrender="record carton, SLF equiv" id="aspace_aa890f46c7ec370d0e65cd617045ba58" label="Mixed Materials [F0000973792]" type="box">3</container></did></c01><c01 id="aspace_ref12_9qq" level="file"><did><unittitle>Publications.</unittitle><container altrender="record carton, SLF equiv" id="aspace_b09e2fb9495ed1a63334e9e573ab4a5e" label="Mixed Materials [F0000974360]" type="box">21</container><container altrender="record carton, SLF equiv" id="aspace_914f8aec527d4b4cd7bd71050dc302d3" label="Mixed Materials [F0000975102]" type="box">27</container></did><c02 id="aspace_ref13_i1b" level="file"><did><unittitle>MRH publications.</unittitle><container altrender="record carton, SLF equiv" id="aspace_3ef07ee8c3966fd443bd21f212ebfbda" label="Mixed Materials [F0000973800]" type="box">4</container><container altrender="record carton, SLF equiv" id="aspace_e08935850b7a53d247510625b860fb18" label="Mixed Materials [F0000973826]" type="box">5</container><container altrender="record carton, SLF equiv" id="aspace_83c6bf7fd7c2ecb61f839485d6ad3a6b" label="Mixed Materials [F0000973834]" type="box">6</container><container altrender="record carton, SLF equiv" id="aspace_34218a00534f6da3a6337ccd7eb59315" label="Mixed Materials [F0000974337]" type="box">19</container></did></c02><c02 id="aspace_ref14_700" level="file"><did><unittitle>Various publications and materials sent to Huberty, including Lowerdermilk [?].</unittitle><container altrender="document box, SLF equiv" id="aspace_5c52832c5d7ff507b157c66632bd81dc" label="Mixed Materials [F0000974725]" type="box">23</container></did></c02></c01><c01 id="aspace_ref15_7yv" level="file"><did><unittitle>Miscellaneous.</unittitle><container altrender="record carton, SLF equiv" id="aspace_a6002404dedc43e1bbd20f81c7929fc0" label="Mixed Materials [F0000973859]" type="box">7</container><container altrender="record carton, SLF equiv" id="aspace_09f05e8e4e82304e6dd665ae35f096bb" label="Mixed Materials [F0000975086]" type="box">26</container><container altrender="document box, SLF equiv" id="aspace_b8cc1d84d1e7372ccf78118378b9dfd2" label="Mixed Materials [F0000965533]" type="box">31</container><container altrender="document box, SLF equiv" id="aspace_a1050d8e55c6970bf6667148a7d55914" label="Mixed Materials [F0000965566]" type="box">32</container></did></c01><c01 id="aspace_ref16_oe3" level="file"><did><unittitle>Teaching.</unittitle><container altrender="record carton, SLF equiv" id="aspace_c9dc77bd655becbafccd35bf112e6691" label="Mixed Materials [F0000973883]" type="box">9</container><container altrender="record carton, SLF equiv" id="aspace_24f796c7a82735d8f9d7e30dea110136" label="Mixed Materials [F0000973891]" type="box">10</container><container altrender="record carton, SLF equiv" id="aspace_10e479674675687c28ae37bbf55da463" label="Mixed Materials [F0000974337]" type="box">19</container><container altrender="record carton, SLF equiv" id="aspace_ed7b4d3510a2074f0255c54397d709f2" label="Mixed Materials [F0000975052]" type="box">24</container><container altrender="record carton, SLF equiv" id="aspace_b18bfc70d4986b3a1b8d1ead01101b00" label="Mixed Materials [F0000975078]" type="box">25</container><container altrender="record carton, SLF equiv" id="aspace_180385e823fa4ba5225271bdd0e49a5e" label="Mixed Materials [F0000975110]" type="box">28</container></did></c01><c01 id="aspace_ref17_kgx" level="file"><did><unittitle>Data reports.</unittitle><container altrender="record carton, SLF equiv" id="aspace_f74ed66daae83857548ec1d38073f9f2" label="Mixed Materials [F0000973917]" type="box">11</container><container altrender="record carton, SLF equiv" id="aspace_a0758516ec729c5e06c54e7ff9426570" label="Mixed Materials [F0000974311]" type="box">18</container></did></c01><c01 id="aspace_ref18_euz" level="file"><did><unittitle>Various projects.</unittitle><container altrender="record carton, SLF equiv" id="aspace_a67a4ad1d6d68ca88c9e7af0d4ca0b48" label="Mixed Materials [F0000973917]" type="box">11</container><container altrender="record carton, SLF equiv" id="aspace_bea138202c9c61f2a041fdee7c887b68" label="Mixed Materials [F0000974311]" type="box">18</container><container altrender="record carton, SLF equiv" id="aspace_88b6b8a1f82506165a9c841cecb9efbd" label="Mixed Materials [F0000975136]" type="box">29</container></did></c01><c01 id="aspace_ref19_s2t" level="file"><did><unittitle>Riverside citrus experiment stat. files.</unittitle><container altrender="record carton, SLF equiv" id="aspace_14704ed0cd29521c209deeabf5839499" label="Mixed Materials [F0000973917]" type="box">11</container></did></c01><c01 id="aspace_ref20_rzg" level="file"><did><unittitle>Department of Agriculture files.</unittitle><container altrender="record carton, SLF equiv" id="aspace_f78d591c043806ede7c5b17399a2c8cb" label="Mixed Materials [F0000973925]" type="box">12</container></did><c02 id="aspace_ref21_jbk" level="file"><did><unittitle>UCLA Department of Agriculture.</unittitle><container altrender="record carton, SLF equiv" id="aspace_458333468107e4a1ebf285a823fd2d1b" label="Mixed Materials [F0000974303]" type="box">17</container></did></c02></c01><c01 id="aspace_ref22_4tt" level="file"><did><unittitle>Books.</unittitle><container altrender="record carton, SLF equiv" id="aspace_4a8891b8bc7dc561fb3f86693125b24f" label="Mixed Materials [F0000974246]" type="box">13</container></did></c01><c01 id="aspace_ref23_jbk" level="file"><did><unittitle>Central Valley project studies (crop irrigation).</unittitle><container altrender="record carton, SLF equiv" id="aspace_976f9f6d19db3033ee988279de82eace" label="Mixed Materials [F0000974246]" type="box">13</container></did></c01><c01 id="aspace_ref24_w0a" level="file"><did><unittitle>Correspondence</unittitle><container altrender="record carton, SLF equiv" id="aspace_d3a9bb6551c53a1d0e26ea6373680910" label="Mixed Materials [F0000974246]" type="box">13</container><container altrender="document box, SLF equiv" id="aspace_0d0824841b5c490d595da001ea983ca1" label="Mixed Materials [F0000965590]" type="box">33</container><container altrender="document box, SLF equiv" id="aspace_f45929f5126adc52b615dfbcc0c11880" label="Mixed Materials [F0000965665]" type="box">34</container><container altrender="document box, SLF equiv" id="aspace_2a3ad646884184851810687122ab9a24" label="Mixed Materials [F0000965673]" type="box">35</container><container altrender="document box, SLF equiv" id="aspace_0614190f331115718f6572374dd39f31" label="Mixed Materials [F0000965681]" type="box">36</container><container altrender="document box, SLF equiv" id="aspace_ba3c24b068621c49645dc75805b2e5c4" label="Mixed Materials [F0000965699]" type="box">37</container><container altrender="document box, SLF equiv" id="aspace_7e30682acdecc437662bebd81d2b5cb4" label="Mixed Materials [F0000965715]" type="box">39</container><container altrender="document box, SLF equiv" id="aspace_cb2a5a182244a1588e75590913f55c23" label="Mixed Materials [F0000965723]" type="box">40</container><container altrender="document box, SLF equiv" id="aspace_6210f24f626cf3af4955432870766aee" label="Mixed Materials [F0000965731]" type="box">41</container><container altrender="document box, SLF equiv" id="aspace_a1c7a119ac5f6dafa7a8df4754e4cc09" label="Mixed Materials [F0000965749]" type="box">42</container><container altrender="document box, SLF equiv" id="aspace_35b6b7abe06a365010bb890c9bcf4250" label="Mixed Materials [F0000965756]" type="box">44</container></did><c02 id="aspace_ref25_4e6" level="file"><did><unittitle>Various and Sacramento Valley correspondence.</unittitle><container altrender="record carton, SLF equiv" id="aspace_630b37172d1a15b6eedf5dc8486474a1" label="Mixed Materials [F0000974253]" type="box">14</container></did></c02></c01><c01 id="aspace_ref26_a1a" level="file"><did><unittitle>1942 reports USDA.</unittitle><container altrender="record carton, SLF equiv" id="aspace_aaaacb59380b3bcbd26361f2e5ecca28" label="Mixed Materials [F0000974246]" type="box">13</container></did></c01><c01 id="aspace_ref27_5ll" level="file"><did><unittitle>Bureau of Reclamation.</unittitle><container altrender="record carton, SLF equiv" id="aspace_a30ee428943ea7d951994bc9e87f48cc" label="Mixed Materials [F0000974246]" type="box">13</container></did></c01><c01 id="aspace_ref28_bjx" level="file"><did><unittitle>CVPS material</unittitle><unitdate datechar="creation" normal="1943/1944" type="inclusive">1943-1944</unitdate><container altrender="record carton, SLF equiv" id="aspace_902fa6c67bfbb1ba849d50929e860103" label="Mixed Materials [F0000974253]" type="box">14</container></did></c01><c01 id="aspace_ref29_28t" level="file"><did><unittitle>Yuma Mesa predevelopment committee (Gila Project).</unittitle><unitdate datechar="creation" normal="1943/1943" type="inclusive">1943</unitdate><container altrender="record carton, SLF equiv" id="aspace_37c087ef4a1b0ca0582280fabff0583e" label="Mixed Materials [F0000974253]" type="box">14</container></did></c01><c01 id="aspace_ref30_wcz" level="file"><did><unittitle>Photographs.</unittitle><container altrender="record carton, SLF equiv" id="aspace_41071f337e2f5c102526d1ab5dd6b3a3" label="Mixed Materials [F0000974253]" type="box">14</container><container altrender="document box, SLF equiv" id="aspace_7b498306f2f6664511af1772d7d8f174" label="Mixed Materials [F0000965533]" type="box">31</container><container altrender="document box, SLF equiv" id="aspace_b52753f44842bdfc0fdc88d76bed3999" label="Mixed Materials [F0000965566]" type="box">32</container><container altrender="document box, SLF equiv" id="aspace_53b6ddb523478b5104edb16aaa6c6eaf" label="Mixed Materials [F0000965707]" type="box">38</container><container altrender="document box, SLF equiv" id="aspace_cb290497c3b4805fb4fbd1a48da39bbf" label="Mixed Materials [F0000965764]" type="box">46</container></did><c02 id="aspace_ref31_190" level="file"><did><unittitle>Photographs by Huberty.</unittitle><container altrender="document box, SLF equiv" id="aspace_4a2971b981fade053df2b91a1d7beb1c" label="Mixed Materials [F0000972174]" type="box">45</container></did></c02><c02 id="aspace_ref32_5sl" level="file"><did><unittitle>Framed photograph of Huberty.</unittitle><container altrender="document box, SLF equiv" id="aspace_9c88837473ff7cc94abc76ba4aba9f49" label="Mixed Materials [F0000972174]" type="box">45</container></did></c02></c01><c01 id="aspace_ref33_07o" level="file"><did><unittitle>Antelope Valley projects.</unittitle><container altrender="record carton, SLF equiv" id="aspace_567f0e1f402c0a810e95b97fd23f49ce" label="Mixed Materials [F0000974279]" type="box">15</container></did></c01><c01 id="aspace_ref34_98t" level="file"><did><unittitle>Coachella irrigation (including Sam Haits material?).</unittitle><container altrender="record carton, SLF equiv" id="aspace_c483ca100d9e7c7b0856ea861c9905cc" label="Mixed Materials [F0000974279]" type="box">15</container></did></c01><c01 id="aspace_ref35_ns2" level="file"><did><unittitle>Research files, research material, and research notes.</unittitle><container altrender="record carton, SLF equiv" id="aspace_d02dc539ca51648ee4269c6584cc1987" label="Mixed Materials [F0000974287]" type="box">16</container><container altrender="record carton, SLF equiv" id="aspace_8eddd2336d7c3a1727e4dc257c59e0fa" label="Mixed Materials [F0000974360]" type="box">21</container><container altrender="document box, SLF equiv" id="aspace_88b6fde74566e717bde1987305cce826" label="Mixed Materials [F0000965566]" type="box">32</container><container altrender="document box, SLF equiv" id="aspace_60030e67182550536480239f62017e75" label="Mixed Materials [F0000965590]" type="box">33</container><container altrender="document box, SLF equiv" id="aspace_a6a1c02bfc1382c49831a49ca74096c6" label="Mixed Materials [F0000965665]" type="box">34</container><container altrender="document box, SLF equiv" id="aspace_a05bc332d7b16dac483b3685c887d7cd" label="Mixed Materials [F0000965673]" type="box">35</container><container altrender="document box, SLF equiv" id="aspace_5290662ae4291eb9ec98acd0c6cd377d" label="Mixed Materials [F0000965681]" type="box">36</container><container altrender="document box, SLF equiv" id="aspace_9956a5ce4c5bb471d841cc61607dbc6b" label="Mixed Materials [F0000965699]" type="box">37</container><container altrender="document box, SLF equiv" id="aspace_e21e7530129c10086b3c8d81139002b3" label="Mixed Materials [F0000965715]" type="box">39</container><container altrender="document box, SLF equiv" id="aspace_8453d288e5747561204b05c92b05e26c" label="Mixed Materials [F0000965723]" type="box">40</container><container altrender="document box, SLF equiv" id="aspace_87cfd5e242c19ef8a30698397c6b8278" label="Mixed Materials [F0000965731]" type="box">41</container><container altrender="document box, SLF equiv" id="aspace_3e2cd8d4e6370b9407c149cfe27bfb1f" label="Mixed Materials [F0000965749]" type="box">42</container><container altrender="document box, SLF equiv" id="aspace_3b636e7ad84c3719c28552acb61d52d8" label="Mixed Materials [F0000965756]" type="box">44</container></did></c01><c01 id="aspace_ref36_hr5" level="file"><did><unittitle>Material / book "Natural Resources" by Huberty, Flack.</unittitle><container altrender="record carton, SLF equiv" id="aspace_144ca0f68cb2715a7d5c2479a8009879" label="Mixed Materials [F0000974345]" type="box">20</container></did></c01><c01 id="aspace_ref37_uvb" level="file"><did><unittitle>Riverside citrus experimental station files.</unittitle><container altrender="record carton, SLF equiv" id="aspace_e375687788a5dc02b55c0d483b4045c5" label="Mixed Materials [F0000975136]" type="box">29</container></did></c01><c01 id="aspace_ref38_9gy" level="file"><did><unittitle>Irrigation.</unittitle><container altrender="record carton, SLF equiv" id="aspace_b75c2d0b34b43d2f1008e86ada70667f" label="Mixed Materials [F0000975136]" type="box">29</container></did><c02 id="aspace_ref39_0f6" level="file"><did><unittitle>Irrigation notes.</unittitle><container altrender="document box, SLF equiv" id="aspace_f3b7636ae5df37e11488d53a84be7499" label="Mixed Materials [F0000965590]" type="box">33</container></did></c02></c01><c01 id="aspace_ref40_iy0" level="file"><did><unittitle>Sacramento Valley.</unittitle><container altrender="document box, SLF equiv" id="aspace_21a925a0dd49bfdaf4590ae130041049" label="Mixed Materials [F0000965590]" type="box">33</container></did></c01><c01 id="aspace_ref41_7pq" level="file"><did><unittitle>Agriculture notes.</unittitle><container altrender="document box, SLF equiv" id="aspace_6e20ac3e423820552ae565d6892e9d3e" label="Mixed Materials [F0000965665]" type="box">34</container><container altrender="document box, SLF equiv" id="aspace_4b448385035e1e1a4ef72631ee4e5d52" label="Mixed Materials [F0000965673]" type="box">35</container><container altrender="document box, SLF equiv" id="aspace_820263796b9b89758f01847c02e4b089" label="Mixed Materials [F0000965681]" type="box">36</container><container altrender="document box, SLF equiv" id="aspace_b1023ffb58c8cbe1ee81897b72f81a9a" label="Mixed Materials [F0000965699]" type="box">37</container></did></c01><c01 id="aspace_ref42_26g" level="file"><did><unittitle>Reprints.</unittitle><container altrender="document box, SLF equiv" id="aspace_10380870d259d0396149591975e571dd" label="Mixed Materials [F0000965665]" type="box">34</container><container altrender="document box, SLF equiv" id="aspace_6194cb742908f0e8a10c477444346883" label="Mixed Materials [F0000965673]" type="box">35</container><container altrender="document box, SLF equiv" id="aspace_e1ba0640a313ccd3c2ca08c5b308b82d" label="Mixed Materials [F0000965681]" type="box">36</container><container altrender="document box, SLF equiv" id="aspace_77d9eb732cf72dc2f0bb9526a084c64c" label="Mixed Materials [F0000965699]" type="box">37</container><container altrender="document box, SLF equiv" id="aspace_d2f4bac93aa823e667f419a9a824a50f" label="Mixed Materials [F0000965715]" type="box">39</container><container altrender="document box, SLF equiv" id="aspace_59e7cfe5634cfe07361b532fe2a9cd0a" label="Mixed Materials [F0000965723]" type="box">40</container><container altrender="document box, SLF equiv" id="aspace_f3b2d6e83d418e39814c4bca49bf65f6" label="Mixed Materials [F0000965731]" type="box">41</container><container altrender="document box, SLF equiv" id="aspace_a285fa25ba89f0823e3a9064763dff92" label="Mixed Materials [F0000965749]" type="box">42</container><container altrender="document box, SLF equiv" id="aspace_2c6e983cec39ef9cf2aadc9ee88bbb7b" label="Mixed Materials [F0000965756]" type="box">44</container></did></c01><c01 id="aspace_ref43_845" level="file"><did><unittitle>Card index.</unittitle><container altrender="document box, SLF equiv" id="aspace_4bbd217f7b729bf63eeca75948598a70" label="Mixed Materials [F0000965707]" type="box">38</container></did></c01><c01 id="aspace_ref44_xik" level="file"><did><unittitle>Flood pictures.</unittitle><unitdate datechar="creation" normal="1936/1936" type="inclusive">1936</unitdate><container altrender="document box, SLF equiv" id="aspace_49caed077aeef18389cfb9ba2a614bca" label="Mixed Materials [F0000973388]" type="box">43</container></did></c01><c01 id="aspace_ref45_lov" level="file"><did><unittitle>Cost of water data.</unittitle><container altrender="document box, SLF equiv" id="aspace_8f7ba06b9977a27cb3c62b401206af47" label="Mixed Materials [F0000972174]" type="box">45</container></did></c01><c01 id="aspace_ref46_6nb" level="file"><did><unittitle>Holograph notes by Huberty.</unittitle><container altrender="document box, SLF equiv" id="aspace_ec88975b8d16742731d9b563c4397abd" label="Mixed Materials [F0000972174]" type="box">45</container></did></c01><c01 id="aspace_ref47_q11" level="file"><did><unittitle>Huberty's personal Colorado River data.</unittitle><container altrender="document box, SLF equiv" id="aspace_f1e1d40e9f6701664198e7c1f2f12f81" label="Mixed Materials [F0000965764]" type="box">46</container></did></c01><c01 id="aspace_ref48_pft" level="file"><did><unittitle>Negatives.</unittitle><container altrender="document box, SLF equiv" id="aspace_821eb01aef0e0d15b1297cf151690ab8" label="Mixed Materials [F0000965764]" type="box">46</container></did></c01></dsc>
 </archdesc>
 </ead>
